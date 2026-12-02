@@ -8,7 +8,7 @@ trilha: Automação de processos
 servico: Automação de processos empresariais
 tipo_servico: Automação de processos
 publico: Pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-10-30
+atualizado: 2026-12-02
 ---
 
 # Automação de processos para pequenas e médias empresas

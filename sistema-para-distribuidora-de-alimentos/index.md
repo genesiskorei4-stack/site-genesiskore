@@ -8,7 +8,7 @@ trilha: Distribuidora de alimentos
 servico: Sistema sob medida para distribuidora de alimentos
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras de alimentos que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-10-30
+atualizado: 2026-12-02
 ---
 
 # Sistema para distribuidora de alimentos, com o lucro de cada venda

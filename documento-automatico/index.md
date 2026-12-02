@@ -8,7 +8,7 @@ trilha: Documento automático
 servico: Geração automática de certificado, laudo e recibo
 tipo_servico: Automação de documentos sob medida
 publico: Empresas de serviço e de varejo de alto valor que emitem um documento por atendimento
-atualizado: 2026-11-13
+atualizado: 2026-12-02
 ---
 
 # Certificado, laudo e recibo gerados automaticamente, na hora em que o trabalho termina

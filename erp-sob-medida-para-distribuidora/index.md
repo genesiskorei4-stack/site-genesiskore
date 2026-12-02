@@ -9,7 +9,7 @@ tipo_pagina: Article
 servico: Sistema sob medida para distribuidora por cima do ERP
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras e atacadistas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-11-13
+atualizado: 2026-12-02
 ---
 
 # ERP sob medida para distribuidora: quando vale fazer um

@@ -8,7 +8,7 @@ trilha: Ficha de cliente e peças
 servico: Ficha de cliente e controle de peças fora da vitrine
 tipo_servico: Sistema sob medida para varejo de alto valor
 publico: Joalherias, relojoarias e lojas de luxo com mais de uma vendedora
-atualizado: 2026-11-13
+atualizado: 2026-12-02
 ---
 
 # Ficha de cliente e controle de peças fora da vitrine, para joalheria e loja de luxo

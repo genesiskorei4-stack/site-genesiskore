@@ -5,7 +5,7 @@ Case · Logística e frotas
 
 # Rastro: frota e pneus sob controle
 
-Atualizado em 15/11/2026.
+Atualizado em 02/12/2026.
 
 > Zero trabalho manual entre a medição e a decisão de cada pneu.
 

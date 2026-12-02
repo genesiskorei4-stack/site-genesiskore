@@ -5,7 +5,7 @@ Case · Autenticação de peças de luxo
 
 # AUTH: a operação inteira num sistema só
 
-Atualizado em 13/11/2026.
+Atualizado em 02/12/2026.
 
 > 500% mais capacidade de avaliação, sem contratar mais gente.
 

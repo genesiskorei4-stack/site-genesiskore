@@ -453,8 +453,7 @@ def sitemap(lastmods):
             entradas.append(f'  <url>\n    <loc>{url}</loc><lastmod>{data}</lastmod>{linhas}\n  </url>')
         else:
             entradas.append(f'  <url><loc>{url}</loc><lastmod>{data}</lastmod></url>')
-    for extra in ('llms.txt', 'index.md'):
-        entradas.append(f'  <url><loc>{BASE}{extra}</loc><lastmod>{lastmods.get(BASE + extra, "2026-10-30")}</lastmod></url>')
+    # 02/12/2026: o llms.txt e o index.md saíram daqui. Mapa do site é lista de página, e os dois não são página.
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + '\n'.join(entradas) + '\n</urlset>\n')

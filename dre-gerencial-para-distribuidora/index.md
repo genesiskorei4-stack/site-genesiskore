@@ -6,7 +6,7 @@ descricao: Como montar o DRE gerencial de uma distribuidora: a ordem das linhas,
 etiqueta: Gestão financeira
 trilha: DRE gerencial para distribuidora
 tipo_pagina: Article
-atualizado: 2026-10-30
+atualizado: 2026-12-02
 ---
 
 # DRE gerencial para distribuidora: como montar e modelo para baixar

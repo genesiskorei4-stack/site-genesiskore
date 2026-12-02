@@ -8,7 +8,7 @@ trilha: Sistema de pedidos B2B
 servico: Sistema de pedidos B2B sob medida
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras, atacados e fabricantes que vendem para lojistas e revendas
-atualizado: 2026-10-30
+atualizado: 2026-12-02
 ---
 
 # Sistema de pedidos B2B para lojistas, revendas e representantes

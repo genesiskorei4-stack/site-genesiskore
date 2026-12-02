@@ -6,7 +6,7 @@ descricao: O que perguntar antes de contratar uma empresa de software sob medida
 etiqueta: Sistemas sob medida
 trilha: Como escolher empresa de software sob medida
 tipo_pagina: Article
-atualizado: 2026-11-13
+atualizado: 2026-12-02
 ---
 
 # Como escolher uma empresa de software sob medida

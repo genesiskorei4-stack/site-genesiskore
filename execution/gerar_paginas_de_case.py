@@ -11,7 +11,7 @@ limpa=lambda s: re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',s)).strip()
 TITULO={'auth':'Case AUTH: sistema para autenticar peças de luxo','cca':'Case Fazenda CCA: aplicativo de gestão da fazenda','rastro':'Case Rastro: aplicativo de frota e pneus','gmf':'Case GMF Gráfica: sistema de pedidos da gráfica'}
 ATUALIZADO='2026-11-13'
 # 15/11/2026: a página da Rastro ganhou o vídeo do aplicativo e as funções que faltavam, então a data dela anda sozinha.
-ATUALIZADO_CASE={'rastro':'2026-11-15','gmf':'2026-11-18'}
+ATUALIZADO_CASE={'auth':'2026-12-02','cca':'2026-12-02','rastro':'2026-12-02','gmf':'2026-12-02'}
 # 18/11/2026: a GMF entrou nos cases neste dia, e a data de publicação dela é essa.
 PUBLICADO_CASE={'gmf':'2026-11-18'}
 # A GMF não tem registro de como a gráfica trabalhava antes: o texto de "Antes" fala do problema de uma

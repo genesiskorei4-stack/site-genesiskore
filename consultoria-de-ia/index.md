@@ -8,7 +8,7 @@ trilha: Consultoria de IA
 servico: Consultoria de IA para pequenas e médias empresas
 tipo_servico: Consultoria de inteligência artificial para empresas
 publico: Donos de pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-11-13
+atualizado: 2026-12-02
 ---
 
 # Consultoria de IA para o seu negócio

@@ -8,7 +8,7 @@ trilha: Consultoria financeira
 servico: Consultoria financeira para pequenas e médias empresas
 tipo_servico: Consultoria de gestão financeira
 publico: Donos de pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-10-30
+atualizado: 2026-12-02
 ---
 
 # Consultoria financeira para o dono que vende bem e não sabe quanto sobra

@@ -5,7 +5,7 @@ Case · Gráfica e comunicação visual
 
 # GMF Gráfica: cada pedido no seu passo
 
-Atualizado em 18/11/2026.
+Atualizado em 02/12/2026.
 
 > 1 link para o cliente acompanhar o próprio pedido, sem ligar para a gráfica.
 

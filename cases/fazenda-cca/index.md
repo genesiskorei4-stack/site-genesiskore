@@ -5,7 +5,7 @@ Case · Agro e pecuária
 
 # Fazenda CCA: a fazenda inteira num aplicativo só
 
-Atualizado em 13/11/2026.
+Atualizado em 02/12/2026.
 
 > Zero dificuldade para a equipe: tudo pelo celular, direto do pasto.
 

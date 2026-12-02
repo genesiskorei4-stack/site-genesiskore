@@ -8,7 +8,7 @@ trilha: Cobrança automática
 servico: Régua de cobrança automática com baixa
 tipo_servico: Automação de cobrança sob medida
 publico: Pequenas e médias empresas que vendem a prazo e faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-11-13
+atualizado: 2026-12-02
 ---
 
 # Cobrança automática de clientes, com aviso antes do vencimento e baixa quando paga

@@ -8,7 +8,7 @@ trilha: Lucro por produto
 servico: Painel de lucro por produto a partir das notas fiscais
 tipo_servico: Painel financeiro sob medida
 publico: Pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-10-30
+atualizado: 2026-12-02
 ---
 
 # Painel de lucro por produto, cliente e canal, lido das notas fiscais

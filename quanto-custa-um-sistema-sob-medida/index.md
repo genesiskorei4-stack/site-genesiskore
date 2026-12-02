@@ -1,12 +1,12 @@
 ---
 gerar: sim
-titulo: Quanto custa um sistema sob medida em 2026 | GenesisKore
+titulo: Quanto custa um sistema sob medida em 2027 | GenesisKore
 titulo_curto: Quanto custa um sistema sob medida | GenesisKore
 descricao: Preço sob consulta: o que pesa no valor de um sistema sob medida, o que entra na implementação e na mensalidade e o que perguntar ao comparar propostas.
 etiqueta: Preço
 trilha: Quanto custa
 tipo_pagina: Article
-atualizado: 2026-11-13
+atualizado: 2026-12-02
 ---
 
 # Quanto custa um sistema sob medida para empresa
