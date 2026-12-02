@@ -2068,13 +2068,11 @@ body.travado {
 }
 
 .js .comparacao.revelar .comparacao-linha {
-    opacity: 0;
     transform: translateY(12px);
-    transition: opacity 0.7s ease, transform 0.8s var(--ease);
+    transition: transform 0.8s var(--ease);
 }
 
 .js .comparacao.revelar.visivel .comparacao-linha {
-    opacity: 1;
     transform: none;
 }
 
@@ -2537,23 +2535,23 @@ body.travado {
 
 /* ------------------------------------------------------------ entrada suave das seções */
 
+/* 02/12/2026: o texto nasce visível e só o movimento espera a rolagem. Antes a seção começava transparente, e
+   quem desenha a página sem rolar (o Google, um leitor de tela, uma prévia) via a maior parte dela em branco. */
 .js .revelar {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s ease, transform 0.9s var(--ease);
+    transform: translateY(18px);
+    transition: transform 0.9s var(--ease);
     transition-delay: var(--atraso, 0s);
 }
 
 .js .revelar.visivel {
-    opacity: 1;
     transform: none;
 }
 
 /* Os cartões que mudam de borda no mouse não podem perder essa transição */
 .js .cartao.revelar,
 .js .compromisso.revelar {
-    transition: opacity 0.8s ease, transform 0.9s var(--ease), border-color 0.45s var(--ease);
-    transition-delay: var(--atraso, 0s), var(--atraso, 0s), 0s;
+    transition: transform 0.9s var(--ease), border-color 0.45s var(--ease);
+    transition-delay: var(--atraso, 0s), 0s;
 }
 
 /* Fora da tela, nada fica girando à toa */
