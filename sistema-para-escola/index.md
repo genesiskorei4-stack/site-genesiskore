@@ -9,7 +9,7 @@ servico: Sistema sob medida para escolas e cursos
 tipo_servico: Desenvolvimento de software sob medida
 publico: Escolas particulares e cursos que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma escola, em traço branco sobre azul: o prédio com relógio, a secretaria, o ônibus escolar e o responsável chegando com o aluno.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # A matrícula entra sozinha e a mensalidade também
@@ -69,6 +69,12 @@ Atende. A matrícula, a cobrança e o aviso funcionam do mesmo jeito, mudando s�
 
 ### Quanto custa um sistema para escola?
 O preço é sob consulta, porque cada escola tem o próprio calendário e as próprias regras. Ele vem fechado na proposta, em três opções, depois da conversa de diagnóstico, que não custa nada.
+
+### A escola já tem sistema de gestão com nota e boletim, mas a matrícula e a rematrícula ainda dependem da secretaria pedindo documento a cada família: dá para automatizar só essa parte?
+Dá. A matrícula passa a ser feita pelo site, com os documentos enviados por link e a lista do que falta para cada família, e a rematrícula avisa sozinha quem ainda não fez. O sistema de gestão escolar continua com nota, frequência e boletim.
+
+### Um sistema sob medida para escola guarda dado de criança e de adolescente: como fica a LGPD?
+A lei trata esse dado com regra mais dura ([LGPD, artigo 14](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)). Cada cliente da GenesisKore tem o próprio banco de dados, separado dos outros, e cada pessoa da equipe vê só o que a função dela pede.
 
 ## Quer conversar?
 

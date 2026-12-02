@@ -9,7 +9,7 @@ servico: Sistema sob medida para lojas e varejo
 tipo_servico: Desenvolvimento de software sob medida
 publico: Lojas e varejo de alto valor que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma loja, em traço branco sobre azul: a fachada com toldo e vitrines, o manequim, uma cliente na calçada e a moto da entrega.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # O cliente para de perguntar cadê o meu pedido
@@ -73,6 +73,12 @@ Cada cliente da GenesisKore tem o próprio banco de dados, separado dos outros, 
 
 ### Quanto custa um sistema para loja?
 O preço é sob consulta, porque cada sistema é feito para a loja. Ele vem fechado na proposta, em três opções, depois da conversa de diagnóstico, que não custa nada.
+
+### Minha loja já tem sistema de caixa e de estoque, mas a encomenda, o ajuste e o conserto ficam no caderno e no WhatsApp: preciso de outro sistema de loja?
+Não. Para caixa, nota e estoque o sistema pronto resolve, e a gente não constrói outro. O sob medida entra no processo próprio que ele não acompanha: a encomenda, o ajuste, a peça que vai e volta e o cliente que precisa ver em que pé está.
+
+### Os clientes da loja perguntam pelo WhatsApp se a peça já ficou pronta: dá para avisar sozinho, sem pôr um robô para conversar com eles?
+Dá. Cada pedido tem um link que abre no celular com cada passo da peça, e o aviso de pronto sai por e-mail ou WhatsApp na hora em que a etapa termina. Robô que conversa com o cliente a GenesisKore não faz.
 
 ## Quer conversar?
 

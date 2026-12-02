@@ -9,7 +9,7 @@ servico: Sistema sob medida para imobiliárias
 tipo_servico: Desenvolvimento de software sob medida
 publico: Imobiliárias e administradoras de aluguel que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma imobiliária em ação, em traço branco sobre azul: um prédio, duas casas, a placa de aluga, o corretor com o interessado e o carro.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # Do anúncio ao repasse sem planilha no meio
@@ -69,6 +69,12 @@ Não. Ele recebe um link que abre no navegador do celular.
 
 ### Quanto custa um sistema para imobiliária?
 O preço é sob consulta, porque cada imobiliária trabalha de um jeito. Ele vem fechado na proposta, em três opções, depois da conversa de diagnóstico, que não custa nada.
+
+### A imobiliária já usa um sistema pronto com CRM e administração de aluguel, mas o repasse ao proprietário tem regra própria e é feito na planilha: vale um sistema sob medida?
+Vale quando o pronto não acompanha o jeito da imobiliária, como um repasse com regra própria ou um tipo de contrato que ele não tem. O repasse sai calculado, com cada desconto escrito, e o extrato vai ao proprietário no mesmo dia. Se o sistema que você usa já faz o que precisa, fique com ele.
+
+### Os interessados chegam pelos portais de anúncio e a visita é marcada por telefone, com muito vai e vem: dá para automatizar sem robô de WhatsApp?
+Dá. O interessado do portal cai direto na fila do corretor, com o imóvel, o contato e o horário em que chegou, e escolhe sozinho um horário livre para a visita. Os dois recebem a confirmação e o lembrete. Robô que conversa com o interessado a GenesisKore não faz.
 
 ## Quer conversar?
 

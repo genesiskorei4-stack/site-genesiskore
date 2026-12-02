@@ -9,7 +9,7 @@ servico: Automação para escritórios de serviço
 tipo_servico: Automação de processos
 publico: Escritórios de advocacia, contabilidade e engenharia que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de um escritório de dois andares em corte, em traço branco sobre azul: as mesas da equipe, o quadro de prazos, a estante, a recepção, o arquivo e a sala de reunião.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # O escritório anda sem você conferir cada prazo
@@ -79,6 +79,12 @@ Sim. A GenesisKore atende o Brasil inteiro, a distância ou indo até o escritó
 
 ### Quanto custa automatizar um escritório?
 O preço é sob consulta, porque cada automação é feita para o escritório. Ele vem fechado na proposta, em três opções, depois da conversa de diagnóstico, que não custa nada. O que pesa no preço está em [quanto custa um sistema sob medida](https://genesiskore.com/quanto-custa-um-sistema-sob-medida/).
+
+### O escritório já usa um software jurídico ou contábil, mas o trabalho ainda passa por e-mail, planilha e WhatsApp: vale automatizar sob medida ou é melhor ficar só com o software?
+Se o software já faz a tarefa e a equipe usa, fique com ele, e a gente diz isso na primeira conversa. A automação sob medida faz sentido quando o trabalho tem o jeito do seu escritório e passa por mais de um sistema: o software, o e-mail, a planilha e o WhatsApp.
+
+### Num escritório de contabilidade que todo mês pede documento a dezenas de clientes, dá para o pedido e o lembrete saírem sozinhos e eu ver o que ainda falta?
+Dá. O pedido mensal de documento sai para cada cliente, quem ainda não mandou recebe o lembrete sozinho, e o escritório vê a conferência do que chegou e do que falta.
 
 ## Quer saber o que vale automatizar no seu escritório?
 

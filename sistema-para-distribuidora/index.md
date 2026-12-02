@@ -9,7 +9,7 @@ servico: Sistema sob medida para distribuidora e atacado
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras e atacadistas que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma distribuidora, em traço branco sobre azul: o escritório, o galpão com as docas, a empilhadeira e o caminhão saindo para a entrega.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # Cada pedido vira nota e você vê quanto sobrou
@@ -87,6 +87,12 @@ O preço é sob consulta, porque cada sistema é sob medida. Ele vem fechado na 
 
 ### A GenesisKore atende distribuidora fora de São Paulo?
 Sim. A GenesisKore atende o Brasil inteiro, a distância ou indo até a distribuidora quando precisa.
+
+### Tenho uma distribuidora com vendedores na rua que mandam pedido pelo WhatsApp e uso o Bling ou o Omie: dá para o pedido entrar sozinho sem trocar de ERP?
+Dá. O vendedor lança o pedido no celular, ou o lojista num portal com a tabela de preço dele, e o pedido vai direto para o ERP que você já usa, sem ninguém digitar de novo. O ERP continua sendo o lugar da nota e do estoque.
+
+### Sei quanto a distribuidora faturou no mês, mas não quanto sobrou por produto, cliente e vendedor depois do frete: um sistema sob medida mostra isso?
+Mostra. O painel lê as notas de venda e de compra, com o frete do CT-e, e mostra o lucro por produto, cliente, vendedor e canal. Mais em [painel de lucro por produto](https://genesiskore.com/lucro-por-produto/).
 
 ## Quer conversar?
 

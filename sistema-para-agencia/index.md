@@ -9,7 +9,7 @@ servico: Sistema sob medida para agências e empresas de eventos
 tipo_servico: Desenvolvimento de software sob medida
 publico: Agências e empresas de eventos que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de um evento sendo montado, em traço branco sobre azul: o palco com treliça e luzes, o telão com o cronograma, as mesas e a van do fornecedor chegando.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # Cada evento no prazo e cada fornecedor no lugar
@@ -71,6 +71,12 @@ Sim. A GenesisKore atende o Brasil inteiro, a distância ou indo até a agência
 
 ### Quanto custa um sistema para agência de eventos?
 O preço é sob consulta, porque cada agência trabalha de um jeito. Ele vem fechado na proposta, em três opções, depois da conversa de diagnóstico, que não custa nada.
+
+### Minha agência faz vários eventos por mês e o orçamento de cada fornecedor fica numa planilha diferente: dá para ver a margem de cada evento no dia em que ele fecha?
+Dá. O orçamento por fornecedor, a margem da agência e a proposta ao cliente saem do mesmo lugar, e a margem de cada evento aparece no dia em que ele fecha, e não semanas depois.
+
+### Faço poucos eventos por mês com uma ferramenta de projetos e uma planilha: vale contratar um sistema sob medida para a agência?
+Provavelmente não. Se a ferramenta pronta e uma planilha bem feita dão conta, fique com elas, e a gente diz isso na primeira conversa. O sob medida entra quando o mesmo trabalho se repete em todo evento e passa por ferramentas que não conversam entre si.
 
 ## Quer conversar?
 

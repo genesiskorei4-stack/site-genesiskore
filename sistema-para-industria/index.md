@@ -9,7 +9,7 @@ servico: Sistema sob medida para indústrias
 tipo_servico: Desenvolvimento de software sob medida
 publico: Indústrias pequenas que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma indústria, em traço branco sobre azul: os silos, a fábrica com chaminé e a linha de produção em corte, com a prensa, a esteira, o braço robótico e o palete pronto.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # A fábrica produz o que vendeu e você sabe quanto custou
@@ -73,6 +73,12 @@ Dá, se as notas de compra e a ficha técnica estiverem no sistema. O custo pass
 
 ### Quanto custa um sistema para indústria?
 O preço é sob consulta, porque cada fábrica tem um caminho diferente. Ele vem fechado na proposta, em três opções, depois da conversa de diagnóstico, que não custa nada.
+
+### Tenho uma indústria com ERP, mas a ordem de produção e a compra de insumo ainda são feitas na planilha: dá para a ordem sair do pedido sem trocar o ERP?
+Dá. A ordem de produção sai do pedido, com a ficha técnica de cada produto e a quantidade certa de cada insumo, e o sistema avisa o que comprar antes de faltar. Ele conversa com o ERP que a fábrica já usa. Se o seu ERP já tem ordem de produção e ficha técnica e a equipe usa, fique com ele.
+
+### Quando o preço do insumo sobe, como saber qual produto da fábrica deixou de dar lucro sem refazer a planilha de custo?
+O custo de cada produto é lido das notas de compra. Quando o insumo sobe, o custo sobe junto, e você vê na hora qual produto deixou de dar lucro.
 
 ## Quer conversar?
 

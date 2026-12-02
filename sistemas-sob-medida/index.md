@@ -9,7 +9,7 @@ servico: Desenvolvimento de sistema sob medida
 tipo_servico: Desenvolvimento de software sob medida
 publico: Pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo do caminho de uma demanda, em traço branco sobre azul: o cliente pede pelo celular, o sistema da empresa registra, e saem a proposta, a tarefa da equipe e a cobrança paga.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # Do primeiro pedido ao dinheiro na conta, sem depender de alguém lembrar
@@ -96,6 +96,12 @@ Sim. A GenesisKore fica em São Paulo e atende o Brasil inteiro. A conversa, a p
 
 ### O meu setor não está na lista. A GenesisKore atende assim mesmo?
 Atendem, se o trabalho se repete todo dia do mesmo jeito. Os setores com página própria estão na entrada do site, como o [sistema para distribuidora](https://genesiskore.com/sistema-para-distribuidora/) e, no varejo de alto valor, a [ficha de cliente para joalheria](https://genesiskore.com/ficha-de-cliente-para-joalheria/). Quase todo sistema que a gente fez começou de um problema que não estava em lista nenhuma. Clínica e empresa de saúde ficam de fora.
+
+### Minha empresa fatura perto de R$ 150 mil por mês e controla pedido, nota e cobrança entre o Bling, a planilha e o WhatsApp: vale um sistema sob medida ou é melhor ajustar o que já tenho?
+Depende de o que você já paga resolver. Se o Bling, o Omie ou a ferramenta atual dão conta, um sistema sob medida sai mais caro que o problema, e a gente diz isso na primeira conversa. Ele vale quando o pedido precisa entrar uma vez e seguir sozinho, virando nota, cobrança e aviso ao cliente, junto com o ERP, a planilha, o e-mail e o WhatsApp que a empresa já usa.
+
+### Não sei se o problema da minha empresa é falta de sistema ou falta de número para decidir: por onde começo?
+Pela pergunta certa. Se o trabalho se repete todo dia do mesmo jeito, é sistema. Se o problema é não saber se a empresa está ganhando dinheiro, quem entra é a [Consultoria de gestão](https://genesiskore.com/consultoria/), e não um sistema. Na conversa de diagnóstico, que não custa nada, a gente diz qual dos dois serve, ou nenhum.
 
 ## Quer conversar?
 

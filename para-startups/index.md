@@ -9,7 +9,7 @@ servico: Sistemas sob medida e consultoria de IA para startups
 tipo_servico: Desenvolvimento de software sob medida
 publico: Startups e fundadores, com ou sem receita, de 1 a 50 pessoas
 desenho: Desenho ilustrativo de uma startup em corte, em traço branco sobre azul: o escritório aberto com o quadro de tarefas, o telão da receita recorrente, a mesa com notebooks e as ferramentas ligadas entre si.
-atualizado: 2026-11-25
+atualizado: 2026-12-02
 ---
 
 # Mais clientes todo mês sem crescer a planilha
@@ -66,6 +66,12 @@ Pode conversar, e a gente diz com franqueza se vale. Muitas vezes o que serve ne
 
 ### Quanto custa um sistema sob medida para startup?
 O preço é sob consulta, porque depende do tamanho do que vai ser feito. Ele vem fechado na proposta, em três opções, depois da conversa, que não custa nada.
+
+### Minha startup ainda tem pouca receita e usa Asaas ou Stripe, um CRM gratuito e planilha: já é hora de um sistema sob medida?
+Em geral, não. No começo a ferramenta pronta resolve quase tudo, e a gente fala isso na conversa, sem proposta. O sistema sob medida faz sentido quando a startup já tem um processo próprio que se repete todo dia e as ferramentas prontas não conversam entre si.
+
+### O investidor pede receita recorrente, cancelamento e inadimplência todo mês e eu monto isso à mão: dá para ter num painel só?
+Dá. Os números do mês ficam num painel só: receita recorrente, cancelamento, inadimplência e o que mais o seu investidor pergunta.
 
 ## Quer conversar?
 
