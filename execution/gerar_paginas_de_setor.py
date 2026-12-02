@@ -419,6 +419,8 @@ def montar(chave, pasta, meta, md):
         'inLanguage': 'pt-BR',
         'isPartOf': {'@id': BASE + '#site'},
         'publisher': {'@id': BASE + '#organizacao'},
+        # 02/12/2026: quem responde pelo texto. Os sócios estão descritos em /sobre/.
+        'author': {'@id': BASE + '#organizacao'},
         'dateModified': atualizado,
         'breadcrumb': {'@id': url + '#trilha'},
         'about': {'@id': url + '#servico'},
