@@ -68,13 +68,13 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 
 ## Perguntas
 
-### O escritório precisa trocar de software?
+### O escritório precisa trocar de software para automatizar o trabalho?
 Não. A automação trabalha junto com o software jurídico ou contábil, o e-mail e a planilha que vocês já usam.
 
-### O documento sai sem ninguém revisar?
+### O documento do escritório sai automático, sem ninguém revisar?
 Só se vocês quiserem. O padrão da casa é que documento que pesa passe pela aprovação de quem assina antes de sair.
 
-### Vocês atendem escritório fora de São Paulo?
+### A GenesisKore atende escritório fora de São Paulo?
 Sim. A GenesisKore atende o Brasil inteiro, a distância ou indo até o escritório quando precisa, em português, inglês e espanhol.
 
 ### Quanto custa automatizar um escritório?

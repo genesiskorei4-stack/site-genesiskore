@@ -40,16 +40,16 @@ Com uma vendedora só e poucas peças fora da loja, uma planilha bem cuidada res
 
 ## Perguntas
 
-### Funciona no celular da vendedora?
+### A ficha de cliente da joalheria funciona no celular da vendedora?
 Funciona. A ficha abre no navegador do celular, e cada pessoa vê só as clientes que atende, se a loja quiser assim.
 
-### Os dados das clientes ficam seguros?
+### Os dados das clientes da joalheria ficam seguros?
 Cada loja tem o próprio banco de dados, separado dos outros, e o acesso é por pessoa. Tudo dentro da LGPD.
 
-### Dá para ligar com o sistema de estoque que a loja já usa?
+### Dá para ligar a ficha de cliente com o sistema de estoque que a joalheria já usa?
 Em geral, sim. Isso é visto na conversa de diagnóstico, antes da proposta.
 
-### Quanto tempo leva?
+### Quanto tempo leva para a ficha de cliente entrar em uso?
 O prazo vem escrito na proposta.
 
 ## Quer tirar a loja da cabeça da equipe?

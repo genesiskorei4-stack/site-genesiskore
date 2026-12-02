@@ -96,19 +96,19 @@ Quando a análise mostra que um sistema resolve parte do problema, os Sistemas s
 
 ## Perguntas
 
-### Qual a diferença entre a Consultoria e os Sistemas?
+### Qual a diferença entre a Consultoria de gestão e os Sistemas sob medida da GenesisKore?
 
 Os Sistemas sob medida tiram da equipe a tarefa que se repete todo dia. A Consultoria de gestão dá ao dono o número para decidir: margem, caixa, processo, mercado. Na conversa a gente diz qual dos dois faz sentido, ou se nenhum.
 
-### A Consultoria substitui o meu contador?
+### A Consultoria de gestão substitui o meu contador?
 
 Não. O contador cuida do fisco: escrituração, imposto e obrigações. A Consultoria transforma esses números em decisão e trabalha junto com ele.
 
-### Preciso contratar os dois?
+### Preciso contratar a Consultoria e o sistema juntos?
 
 Não. Cada um é contratado sozinho. Quando a análise mostra que um sistema resolve parte do problema, a gente fala, e a decisão é sua.
 
-### Quanto custa?
+### Quanto custa a Consultoria de gestão?
 
 Não existe tabela. O valor vem na proposta, junto com o escopo e o prazo por escrito, depois da primeira conversa, que não custa nada.
 

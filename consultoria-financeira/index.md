@@ -60,7 +60,7 @@ Não existe tabela. O valor vem na proposta, com o escopo e o prazo por escrito,
 ### Preciso de um sistema para ter o DRE gerencial?
 Não. A Consultoria monta o DRE com os números que a empresa já tem. Se o fechamento todo mês der trabalho demais à mão, um [painel de lucro por produto](https://genesiskore.com/lucro-por-produto/) lido das notas fiscais faz a parte repetitiva, e a decisão é sua.
 
-### Quanto tempo leva?
+### Quanto tempo leva uma consultoria financeira?
 Depende do escopo, e o prazo vem escrito na proposta. As entregas saem em fases, com status toda semana.
 
 ## Quer saber quanto sobra de verdade?

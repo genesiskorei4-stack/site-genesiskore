@@ -62,13 +62,13 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 
 ## Perguntas
 
-### Preciso trocar de ERP?
+### A indústria precisa trocar de ERP para ter um sistema sob medida?
 Não. O sistema trabalha junto com o ERP que a fábrica usa, lendo e escrevendo nele.
 
 ### O encarregado vai ter de usar computador no chão de fábrica?
 Não precisa. A tela abre no celular e mostra só o que ele atualiza: a etapa de cada ordem.
 
-### Dá para saber o custo real de cada produto?
+### Dá para saber o custo real de cada produto que a indústria fabrica?
 Dá, se as notas de compra e a ficha técnica estiverem no sistema. O custo passa a acompanhar o preço do insumo na última compra, e você vê a margem de cada produto e de cada pedido.
 
 ### Quanto custa um sistema para indústria?

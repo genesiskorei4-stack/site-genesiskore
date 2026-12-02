@@ -55,13 +55,13 @@ Se a distribuidora fatura bem abaixo de R$ 150 mil por mês, ou se o problema so
 ### A GenesisKore faz ERP do zero?
 Não costuma fazer. A nota e o fiscal ficam num ERP pronto, e a GenesisKore constrói o que ele não faz do seu jeito, ligado a ele.
 
-### Funciona com Bling, Omie e Tiny?
+### O sistema sob medida funciona com Bling, Omie e Tiny?
 Sim. O sistema lê e escreve no ERP que você já usa, e a nota continua saindo de lá.
 
-### O que muda com a reforma tributária?
+### O que muda no sistema da distribuidora com a reforma tributária?
 Em janeiro de 2027 a CBS entra no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). O ERP emite a nota com os campos novos, e o sistema lê esses campos para a conta da margem. A regra de cada produto é com o seu contador.
 
-### Quanto custa?
+### Quanto custa um ERP sob medida para distribuidora?
 O preço vem fechado, em três opções que mudam pelo tamanho do que vai ser feito, depois da conversa de diagnóstico, que não custa nada. O que pesa no preço está em [quanto custa um sistema sob medida](https://genesiskore.com/quanto-custa-um-sistema-sob-medida/).
 
 ## Quer uma segunda opinião?

@@ -52,7 +52,7 @@ Para sistema sob medida, estar na mesma cidade ajuda na primeira conversa e no d
 ### Quanto custa um sistema sob medida?
 Depende de quantos processos o sistema cobre, com quantos sistemas ele conversa e quantas pessoas usam. O que pesa no preço está em [quanto custa um sistema sob medida](https://genesiskore.com/quanto-custa-um-sistema-sob-medida/).
 
-### Freelancer ou empresa?
+### Freelancer ou empresa para fazer um sistema sob medida?
 Freelancer serve para tarefa curta e bem definida. Para sistema que a empresa vai usar todo dia, pese quem corrige falha quando ele estiver de férias.
 
 ### Como a GenesisKore trabalha?

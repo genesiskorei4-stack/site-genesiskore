@@ -9,15 +9,15 @@ Atualizado em 15/11/2026.
 
 > Zero trabalho manual entre a medição e a decisão de cada pneu.
 
-## Como era antes?
+## Como a Rastro controlava os pneus da frota antes do aplicativo?
 
 Centenas de pneus controlados no olho, sem histórico. Resultado: troca antes da hora e pneu falhando na estrada.
 
-## O que a GenesisKore fez?
+## O que a GenesisKore fez para a Rastro?
 
 Um aplicativo para a Rastro cuidar da frota de caminhões e do estoque de pneus dos clientes dela, que são transportadoras. Um controle muito mais fino, e rastreável do começo ao fim.
 
-## O que o sistema faz?
+## O que o aplicativo da Rastro faz?
 
 ### Cada pneu com história
 
@@ -33,7 +33,7 @@ Todo mês chega o relatório dizendo o que trocar e o que rodiziar.
 
 O aplicativo de pneus que a GenesisKore construiu para a Rastro. Dados de exemplo.
 
-## O que mais o aplicativo faz?
+## O que mais o aplicativo da Rastro faz?
 
 ### Mapa do caminhão
 
@@ -63,7 +63,7 @@ Primeiro o que precisa de ação. Depois o gasto do mês contra o anterior, o cu
 
 A transportadora recebe um endereço para ver o relatório da frota dela, que vale por 30 dias.
 
-## Como um projeto assim começa?
+## Como começa um projeto de aplicativo sob medida como o da Rastro?
 
 Com uma conversa de diagnóstico, que não custa nada. Você conta como o trabalho acontece hoje, e a gente diz o que vale automatizar e o que não vale. A proposta vem com preço fechado, em três opções, e o sistema entra em uso por partes, começando pela que mais pesa. O passo a passo está na página dos [Sistemas sob medida](https://genesiskore.com/sistemas-sob-medida/).
 

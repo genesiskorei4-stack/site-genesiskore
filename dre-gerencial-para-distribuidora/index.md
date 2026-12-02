@@ -67,7 +67,7 @@ A margem bruta tira só o custo da mercadoria. A margem de contribuição tira t
 ### Como fica o DRE no Simples Nacional?
 O DAS entra todo na linha de imposto sobre a venda, e a linha de IRPJ e CSLL fica zerada, porque eles já estão no DAS.
 
-### Vocês montam o DRE gerencial para mim?
+### A GenesisKore monta o DRE gerencial da minha distribuidora?
 Montamos. Na [consultoria financeira](https://genesiskore.com/consultoria-financeira/), o DRE gerencial dos últimos 12 meses é refeito junto com o seu contador, com a margem por produto, cliente e canal e o caixa projetado.
 
 ## Quer o DRE da sua distribuidora pronto?

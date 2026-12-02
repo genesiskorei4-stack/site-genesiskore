@@ -79,13 +79,13 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 ### Preciso trocar de ERP para ter um sistema sob medida?
 Não. O sistema trabalha junto com o Bling, o Omie, o Tiny ou o ERP que você usa, lendo e escrevendo nele.
 
-### O vendedor vai ter de aprender um aplicativo novo?
+### O vendedor da distribuidora vai ter de aprender um aplicativo novo?
 Só se valer a pena. Quando tem tela, ela abre no celular e mostra só o que o vendedor usa: o cliente, a tabela de preço e o pedido.
 
 ### Quanto custa um sistema para distribuidora?
 O preço é sob consulta, porque cada sistema é sob medida. Ele vem fechado na proposta, em três opções, depois da conversa de diagnóstico, que não custa nada. O que pesa no preço está em [quanto custa um sistema sob medida](https://genesiskore.com/quanto-custa-um-sistema-sob-medida/).
 
-### Vocês atendem distribuidora fora de São Paulo?
+### A GenesisKore atende distribuidora fora de São Paulo?
 Sim. A GenesisKore atende o Brasil inteiro, a distância ou indo até a distribuidora quando precisa.
 
 ## Quer conversar?

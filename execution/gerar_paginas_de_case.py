@@ -16,8 +16,18 @@ ATUALIZADO_CASE={'rastro':'2026-11-15','gmf':'2026-11-18'}
 PUBLICADO_CASE={'gmf':'2026-11-18'}
 # A GMF não tem registro de como a gráfica trabalhava antes: o texto de "Antes" fala do problema de uma
 # gráfica rápida, e o título da seção diz isso. E ela não foi para produção, então o verbo é construiu (27/10/2026).
-TITULO_ANTES={'gmf':'Qual é o problema de uma gráfica rápida?'}
-TITULO_FEZ={'gmf':'O que a GenesisKore construiu?'}
+# 02/12/2026: cada título diz de quem e de que sistema fala, para a pergunta ficar em pé sozinha (varredura para o
+# core update de dezembro de 2026, que mira perguntas mais longas e completas).
+TITULO_ANTES={'auth':'Como a AUTH autenticava peças de luxo antes do sistema?',
+              'cca':'Como a Fazenda CCA controlava a fazenda antes do aplicativo?',
+              'rastro':'Como a Rastro controlava os pneus da frota antes do aplicativo?',
+              'gmf':'Qual é o problema de uma gráfica rápida com os pedidos?'}
+TITULO_FEZ={'auth':'O que a GenesisKore fez para a AUTH?','cca':'O que a GenesisKore fez para a Fazenda CCA?',
+            'rastro':'O que a GenesisKore fez para a Rastro?','gmf':'O que a GenesisKore construiu para a GMF Gráfica?'}
+O_QUE_FAZ={'auth':'O que o sistema da AUTH faz?','cca':'O que o aplicativo da Fazenda CCA faz?',
+           'rastro':'O que o aplicativo da Rastro faz?','gmf':'O que o sistema de pedidos da GMF Gráfica faz?'}
+COMO_COMECA={'auth':'Como começa um projeto de sistema sob medida como o da AUTH?','cca':'Como começa um projeto de aplicativo sob medida como o da Fazenda CCA?',
+             'rastro':'Como começa um projeto de aplicativo sob medida como o da Rastro?','gmf':'Como começa um projeto de sistema sob medida como o da GMF Gráfica?'}
 CASES={'auth':('auth','AUTH','Sistema sob medida para autenticação de peças de luxo'),
        'cca':('fazenda-cca','Fazenda CCA','Aplicativo de gestão de fazenda de gado feito sob medida'),
        'rastro':('rastro','Rastro','Aplicativo sob medida para controle de frota e de pneus'),
@@ -79,7 +89,7 @@ for cid,(slug,nome,tit) in CASES.items():
         <p><video class="video-pc video-auto" muted loop playsinline disablepictureinpicture preload="none" poster="/tela-rastro.webp" width="1280" height="720" style="max-width:100%;height:auto;background:#f9f8f4" aria-label="Vídeo sem som do aplicativo da Rastro: o mapa de pneus do caminhão, a medição pelo celular, as carcaças na recapadora e o painel do mês"><source src="/tela-rastro.mp4" type="video/mp4"><source src="/tela-rastro.webm" type="video/webm"></video><video class="video-cel video-auto" muted loop playsinline disablepictureinpicture preload="none" poster="/tela-rastro-vertical.webp" width="720" height="1280" style="max-width:100%;height:auto;background:#f9f8f4" aria-label="Vídeo sem som do aplicativo da Rastro: o mapa de pneus do caminhão, a medição pelo celular, as carcaças na recapadora e o painel do mês"><source src="/tela-rastro-vertical.mp4" type="video/mp4"><source src="/tela-rastro-vertical.webm" type="video/webm"></video></p>
         <p class="suave">O aplicativo de pneus que a GenesisKore construiu para a Rastro. Dados de exemplo.</p>
 
-        <h2>O que mais o aplicativo faz?</h2>
+        <h2>O que mais o aplicativo da Rastro faz?</h2>
         <section class="produto">
             <h3>Mapa do caminhão</h3>
             <p>Cada posição mostra o sulco medido e quanto falta até a troca, em verde, amarelo ou vermelho. Quando um lado gasta mais que o outro, o aplicativo sugere o rodízio.</p>
@@ -117,7 +127,7 @@ for cid,(slug,nome,tit) in CASES.items():
         <p><video class="video-pc video-auto" muted loop playsinline disablepictureinpicture preload="none" poster="/tela-gmf.webp" width="1280" height="720" style="max-width:100%;height:auto;background:#0a0e1a" aria-label="Vídeo sem som do sistema da GMF Gráfica: o quadro de pedidos, o acompanhamento do cliente pelo celular, o pedido aberto e o caixa dos próximos 30 dias"><source src="/tela-gmf.mp4" type="video/mp4"><source src="/tela-gmf.webm" type="video/webm"></video><video class="video-cel video-auto" muted loop playsinline disablepictureinpicture preload="none" poster="/tela-gmf-vertical.webp" width="720" height="1280" style="max-width:100%;height:auto;background:#0a0e1a" aria-label="Vídeo sem som do sistema da GMF Gráfica: o quadro de pedidos, o acompanhamento do cliente pelo celular, o pedido aberto e o caixa dos próximos 30 dias"><source src="/tela-gmf-vertical.mp4" type="video/mp4"><source src="/tela-gmf-vertical.webm" type="video/webm"></video></p>
         <p class="suave">O sistema de pedidos que a GenesisKore construiu para a GMF Gráfica Rápida. Dados de exemplo.</p>
 
-        <h2>O que mais o sistema faz?</h2>
+        <h2>O que mais o sistema da GMF Gráfica faz?</h2>
         <section class="produto">
             <h3>Arte com versão e aprovação</h3>
             <p>Cada arquivo de arte fica no pedido, com o número da versão. A arte só segue para a impressão depois de aprovada.</p>
@@ -195,16 +205,16 @@ for cid,(slug,nome,tit) in CASES.items():
         <p class="suave">Atualizado em {"/".join(reversed(ATUALIZADO_CASE.get(cid,ATUALIZADO).split("-")))}.</p>
         <blockquote>{num} {resto}</blockquote>{fonte}{extra}
 
-        <h2>{TITULO_ANTES.get(cid,"Como era antes?")}</h2>
+        <h2>{TITULO_ANTES[cid]}</h2>
         <p>{antes}</p>
 
-        <h2>{TITULO_FEZ.get(cid,"O que a GenesisKore fez?")}</h2>
+        <h2>{TITULO_FEZ[cid]}</h2>
         <p>{fez}</p>
 
-        <h2>O que o sistema faz?</h2>
+        <h2>{O_QUE_FAZ[cid]}</h2>
 {lis}{insta}{mais_rastro}
 
-        <h2>Como um projeto assim começa?</h2>
+        <h2>{COMO_COMECA[cid]}</h2>
         <p>Com uma conversa de diagnóstico, que não custa nada. Você conta como o trabalho acontece hoje, e a gente diz o que vale automatizar e o que não vale. A proposta vem com preço fechado, em três opções, e o sistema entra em uso por partes, começando pela que mais pesa. O passo a passo está na página dos <a href="/sistemas-sob-medida/">Sistemas sob medida</a>.</p>
         <a class="botao" href="/conversar/">Quero conversar</a>
 

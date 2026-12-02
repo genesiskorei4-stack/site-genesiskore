@@ -58,13 +58,13 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 
 ## Perguntas
 
-### Funciona com os portais de anúncio?
+### O sistema da imobiliária funciona com os portais de anúncio?
 O caminho é receber o contato que o portal manda para a imobiliária, por e-mail ou pela integração que o portal oferece. Na conversa a gente confere como chega o seu.
 
-### Preciso trocar o sistema que já uso?
+### Preciso trocar o sistema que a imobiliária já usa?
 Na maioria das vezes, não. O sob medida cobre o que o seu sistema não faz do seu jeito e conversa com ele.
 
-### O proprietário precisa baixar um aplicativo?
+### O proprietário do imóvel precisa baixar um aplicativo?
 Não. Ele recebe um link que abre no navegador do celular.
 
 ### Quanto custa um sistema para imobiliária?

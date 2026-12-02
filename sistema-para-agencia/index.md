@@ -60,13 +60,13 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 
 ## Perguntas
 
-### O fornecedor vai ter de se cadastrar em algum sistema?
+### O fornecedor da agência vai ter de se cadastrar em algum sistema?
 Não. Ele recebe um link, confirma o que foi combinado e pronto.
 
-### Dá para usar no dia do evento, sem computador?
+### Dá para usar o sistema da agência no dia do evento, sem computador?
 Dá. O cronograma e a lista de fornecedores abrem no celular de quem está no local.
 
-### Vocês atendem agência fora de São Paulo?
+### A GenesisKore atende agência fora de São Paulo?
 Sim. A GenesisKore atende o Brasil inteiro, a distância ou indo até a agência quando precisa.
 
 ### Quanto custa um sistema para agência de eventos?

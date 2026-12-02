@@ -9,15 +9,15 @@ Atualizado em 18/11/2026.
 
 > 1 link para o cliente acompanhar o próprio pedido, sem ligar para a gráfica.
 
-## Qual é o problema de uma gráfica rápida?
+## Qual é o problema de uma gráfica rápida com os pedidos?
 
 Pedido de gráfica passa por orçamento, sinal, arte, revisão com o cliente, impressão e acabamento. Espalhado entre WhatsApp e papel, ninguém sabe em que passo cada um está, e o cliente liga para perguntar.
 
-## O que a GenesisKore construiu?
+## O que a GenesisKore construiu para a GMF Gráfica?
 
 Construímos o sistema de pedidos da GMF Gráfica Rápida, do jeito que uma gráfica trabalha. Comercial, arte, produção e financeiro olham o mesmo pedido, cada um na sua parte.
 
-## O que o sistema faz?
+## O que o sistema de pedidos da GMF Gráfica faz?
 
 ### Quadro de pedidos
 
@@ -33,7 +33,7 @@ O que entra e o que sai nas próximas semanas, a partir dos pedidos e dos gastos
 
 O sistema de pedidos que a GenesisKore construiu para a GMF Gráfica Rápida. Dados de exemplo.
 
-## O que mais o sistema faz?
+## O que mais o sistema da GMF Gráfica faz?
 
 ### Arte com versão e aprovação
 
@@ -59,7 +59,7 @@ A ficha de cada cliente com os pedidos dele, a agenda com o prazo de cada pedido
 
 Gastos, fluxo de caixa e o cálculo do preço de cada produto.
 
-## Como um projeto assim começa?
+## Como começa um projeto de sistema sob medida como o da GMF Gráfica?
 
 Com uma conversa de diagnóstico, que não custa nada. Você conta como o trabalho acontece hoje, e a gente diz o que vale automatizar e o que não vale. A proposta vem com preço fechado, em três opções, e o sistema entra em uso por partes, começando pela que mais pesa. O passo a passo está na página dos [Sistemas sob medida](https://genesiskore.com/sistemas-sob-medida/).
 

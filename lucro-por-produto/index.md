@@ -54,13 +54,13 @@ O painel é sistema: ele junta os números e mostra, todo dia, sem trabalho manu
 ### Preciso de Power BI para ter um painel de lucro por produto?
 Não. O painel é feito sob medida e abre no navegador e no celular. Se a empresa já usa Power BI, os dados podem ir para ele também.
 
-### E se eu só tiver o PDF da nota?
+### Dá para ter o lucro por produto se eu só tiver o PDF da nota?
 O PDF (o DANFE) não é a nota, é a impressão dela. A chave de 44 dígitos impressa nele permite achar o XML.
 
-### O painel calcula imposto?
+### O painel de lucro por produto calcula imposto?
 Ele lê o imposto que já está na nota, inclusive os campos do IBS e da CBS da reforma tributária. Regra tributária e apuração continuam com o seu contador.
 
-### Quanto tempo leva?
+### Quanto tempo leva para o painel de lucro por produto ficar pronto?
 Depende do que vai ser feito, e o prazo vem escrito na proposta. A primeira parte a entrar em uso quase sempre é o próprio painel de margem, porque ele não muda a rotina da equipe.
 
 ## Quer ver o lucro de cada produto?

@@ -88,13 +88,13 @@ Depende do que vai ser feito. O sistema entra em uso por partes, e o prazo de ca
 ### Quanto custa um sistema sob medida?
 O preço é sob consulta, porque depende do tamanho do que vai ser feito. A proposta vem em três opções com preço fechado, com a implementação paga uma vez e a mensalidade que mantém o sistema no ar. O que pesa no preço está em [quanto custa um sistema sob medida](https://genesiskore.com/quanto-custa-um-sistema-sob-medida/).
 
-### Preciso trocar o ERP que já uso?
+### Preciso trocar o ERP que já uso para ter um sistema sob medida?
 Na maioria das vezes, não. O sistema lê e escreve no ERP que você já tem e cobre só o que ele não faz do seu jeito.
 
-### Vocês atendem fora de São Paulo?
+### A GenesisKore atende empresas fora de São Paulo?
 Sim. A GenesisKore fica em São Paulo e atende o Brasil inteiro. A conversa, a proposta e o acompanhamento acontecem a distância, e a gente vai até a empresa quando precisa. O atendimento é em português, inglês ou espanhol.
 
-### O meu setor não está na lista. Vocês atendem assim mesmo?
+### O meu setor não está na lista. A GenesisKore atende assim mesmo?
 Atendem, se o trabalho se repete todo dia do mesmo jeito. Os setores com página própria estão na entrada do site, como o [sistema para distribuidora](https://genesiskore.com/sistema-para-distribuidora/) e, no varejo de alto valor, a [ficha de cliente para joalheria](https://genesiskore.com/ficha-de-cliente-para-joalheria/). Quase todo sistema que a gente fez começou de um problema que não estava em lista nenhuma. Clínica e empresa de saúde ficam de fora.
 
 ## Quer conversar?

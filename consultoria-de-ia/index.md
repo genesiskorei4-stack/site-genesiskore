@@ -82,19 +82,19 @@ Nesse caso, quem fez o mapa senta com quem constrói os [Sistemas sob medida](ht
 ### O que é uma consultoria de IA?
 É um trabalho curto para descobrir onde a inteligência artificial ajuda a sua empresa, deixar a IA configurada com o jeito dela e ensinar a equipe. São quatro etapas: entender, mapear, montar o kit e dar a aula, com retorno 30 dias depois.
 
-### Quais ferramentas de IA vocês usam?
+### Quais ferramentas de IA a GenesisKore usa na consultoria?
 As que fizerem sentido para a empresa: Claude, ChatGPT, Gemini, o Copilot do Office ou a IA que já vem no sistema que vocês usam. Se a ferramenta que você já paga resolve, a gente configura essa e não indica outra.
 
 ### Preciso de um sistema depois da consultoria de IA?
 Não. Muitas tarefas se resolvem com a IA de prateleira bem configurada, e o kit é feito para isso. Quando alguma tarefa pede sistema, ela aparece no mapa com o motivo, e vira proposta à parte só se você quiser.
 
-### Meus dados ficam seguros?
+### Os dados da minha empresa ficam seguros na consultoria de IA?
 O kit vai na conta da empresa, não na conta pessoal de ninguém, e vem com as regras do que não colar na IA. Os conectores começam só com permissão de leitura. Tudo dentro da LGPD.
 
-### Quanto custa?
+### Quanto custa uma consultoria de IA para pequena e média empresa?
 Não existe tabela. O valor vem na proposta, em três opções de escopo, depois da primeira conversa, que não custa nada. A assinatura da ferramenta de IA é à parte, no nome da empresa.
 
-### Quanto tempo leva?
+### Quanto tempo leva uma consultoria de IA?
 Em geral, três semanas, e o prazo da opção escolhida vem escrito na proposta.
 
 ## Quer saber o que a IA faz na sua empresa?

@@ -69,13 +69,13 @@ Se a empresa fatura bem abaixo de R$ 150 mil por mês, ou se o Bling, o Omie ou 
 
 ## Perguntas
 
-### Por que a proposta vem em três opções?
+### Por que a proposta de um sistema sob medida vem em três opções?
 Para você escolher o tamanho do passo. A primeira resolve a dor principal, a do meio resolve a dor principal e mais duas, e a de cima cobre a operação inteira. O preço de cada uma vem fechado.
 
-### Tem mensalidade mesmo depois de pronto?
+### O sistema sob medida tem mensalidade mesmo depois de pronto?
 Tem. Ela cobre hospedagem, monitoramento, correção e suporte, e o custo dos serviços de terceiros que o sistema usa. Sem ela o sistema fica sem ninguém de olho.
 
-### Dá para saber o preço antes da conversa?
+### Dá para saber o preço de um sistema sob medida antes da conversa?
 Não. O preço é sob consulta, porque depende do que vai ser feito. Ele vem fechado na proposta, depois da conversa de diagnóstico, que não custa nada e não obriga a nada.
 
 ## Quer saber o preço do seu caso?

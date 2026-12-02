@@ -48,13 +48,13 @@ Uma empresa de automação faz sentido quando o processo tem regra do seu negóc
 
 ## Perguntas
 
-### Vocês fazem robô que responde cliente no WhatsApp?
+### A GenesisKore faz robô que responde cliente no WhatsApp?
 Não. Aviso e notificação por WhatsApp a gente faz, como o pedido que saiu ou a cobrança que vence. Robô que conversa com o cliente, não.
 
-### Vocês usam n8n?
+### A GenesisKore usa n8n para automatizar processos?
 Sim, entre outras ferramentas. O n8n roda num servidor nosso, e o cliente não precisa contratar nem aprender nada dele.
 
-### A minha equipe vai ter de aprender um sistema novo?
+### A minha equipe vai ter de aprender um sistema novo para automatizar um processo?
 Só se valer a pena. Muitas vezes a automação trabalha por trás do que vocês já usam. Quando tem tela nova, ela é feita para o trabalho daquela pessoa e abre no celular.
 
 ### Quanto custa automatizar um processo?

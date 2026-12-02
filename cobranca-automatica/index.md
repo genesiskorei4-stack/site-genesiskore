@@ -42,16 +42,16 @@ Se a empresa emite boleto por um serviço como Asaas, Conta Azul ou Omie, ele j�
 
 ## Perguntas
 
-### A cobrança sai pelo WhatsApp?
+### A cobrança automática sai pelo WhatsApp?
 Pode sair, como aviso. A mensagem vai com o valor e a data, e a resposta do cliente chega para uma pessoa da sua equipe.
 
-### Precisa trocar o sistema financeiro?
+### Precisa trocar o sistema financeiro para ter cobrança automática?
 Não. A régua lê os títulos de onde eles já estão.
 
-### E o cliente que sempre paga atrasado, mas paga?
+### Como a cobrança automática trata o cliente que sempre paga atrasado, mas paga?
 A régua pode ter regra por cliente: quem tem histórico bom recebe menos lembretes, e quem atrasa sempre entra antes na lista da equipe.
 
-### Quanto tempo leva?
+### Quanto tempo leva para a cobrança automática entrar em uso?
 Depende de onde estão os títulos e de como o pagamento é confirmado. O prazo vem escrito na proposta.
 
 ## Quer parar de cobrar de memória?

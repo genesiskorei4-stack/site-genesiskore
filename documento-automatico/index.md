@@ -40,16 +40,16 @@ Se a empresa emite poucos documentos por semana, um modelo bem feito e uma pesso
 
 ## Perguntas
 
-### Serve para laudo técnico, com foto e medição?
+### O documento automático serve para laudo técnico, com foto e medição?
 Serve. O modelo é o da empresa, e os campos são os que o laudo pede.
 
-### O documento tem validade jurídica?
+### O documento gerado automaticamente tem validade jurídica?
 O sistema gera o documento e guarda o registro de quem emitiu e quando. Se o seu caso pede assinatura digital com certificado, ela entra no projeto.
 
-### Dá para manter o visual do documento de hoje?
+### Dá para manter o visual do documento que a empresa usa hoje?
 Dá. O modelo atual é o ponto de partida.
 
-### Quanto tempo leva?
+### Quanto tempo leva para o documento sair automático?
 O prazo vem escrito na proposta, e a geração do documento costuma ser a primeira parte a entrar em uso.
 
 ## Quer que o documento saia sozinho?

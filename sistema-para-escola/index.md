@@ -58,13 +58,13 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 
 ## Perguntas
 
-### Preciso trocar o sistema de gestão escolar?
+### Preciso trocar o sistema de gestão escolar para ter um sistema sob medida?
 Não. O sob medida cuida da matrícula, da cobrança e do aviso, e conversa com o sistema que a escola já usa quando ele permite.
 
-### Os pais precisam baixar um aplicativo?
+### Os pais dos alunos precisam baixar um aplicativo?
 Não. Eles recebem um link que abre no navegador do celular.
 
-### Atende curso livre, idioma e pré-vestibular?
+### O sistema para escola atende curso livre, idioma e pré-vestibular?
 Atende. A matrícula, a cobrança e o aviso funcionam do mesmo jeito, mudando só o que o curso pede.
 
 ### Quanto custa um sistema para escola?

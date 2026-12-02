@@ -38,16 +38,16 @@ Se você vende um catálogo padrão, para clientes com a mesma regra de preço, 
 
 ## Perguntas
 
-### O portal funciona com o meu ERP?
+### O portal de pedidos B2B funciona com o meu ERP?
 Sim. O pedido vai para o Bling, o Omie, o Tiny ou o ERP que você usa, e o estoque e a nota voltam de lá.
 
-### O lojista precisa instalar aplicativo?
+### O lojista precisa instalar aplicativo para fazer pedido no portal?
 Não. O portal abre no navegador do celular ou do computador, com login próprio para cada cliente.
 
-### Dá para ter preço diferente para cada cliente?
+### Dá para ter preço diferente para cada cliente no portal de pedidos?
 Sim. Cada CNPJ vê a própria tabela, o próprio desconto e a própria condição de pagamento.
 
-### Quanto tempo leva?
+### Quanto tempo leva para o portal de pedidos B2B entrar em uso?
 Depende do que vai ser feito, e o prazo vem escrito na proposta. O portal entra em uso por partes, com preço fechado antes de começar.
 
 ## Quer parar de digitar pedido?

@@ -49,16 +49,16 @@ Em janeiro de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei C
 
 ## Perguntas
 
-### Funciona com o emissor de nota que eu já uso?
+### O sistema da distribuidora de alimentos funciona com o emissor de nota que eu já uso?
 Sim. O sistema lê o XML que o Bling, o Omie, o Tiny ou o seu emissor já geram. Se só chegou o PDF da nota (o DANFE), a chave impressa nele permite achar o XML.
 
-### E o custo que não passa por nota, como entrega própria?
+### Como entra no lucro o custo que não passa por nota, como a entrega própria?
 Entra por um campo pequeno, preenchido à mão. A nota continua sendo a base, e o campo cobre só o que ela não traz.
 
-### Dá para ver o lucro por ponto de venda?
+### Dá para ver o lucro por ponto de venda na distribuidora de alimentos?
 Sim. É o que o painel da empresa de alimentos mostra: o lucro de cada venda, por produto e por ponto de venda.
 
-### Quanto custa?
+### Quanto custa um sistema para distribuidora de alimentos?
 O preço vem fechado, em três opções que mudam pelo tamanho do que vai ser feito, depois da conversa de diagnóstico, que não custa nada.
 
 ## Quer conversar?

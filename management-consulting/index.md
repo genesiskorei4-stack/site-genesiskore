@@ -107,19 +107,19 @@ When the analysis shows that a system solves part of the problem, the Custom Sys
 
 ## Questions
 
-### What is the difference between the Consulting and the Custom Systems?
+### What is the difference between GenesisKore's Management Consulting and Custom Systems?
 
 The Custom Systems take the task that repeats every day off the team's hands. The Management Consulting gives the owner the number to decide: margin, cash, process, market. In the first conversation we say which of the two makes sense, or neither.
 
-### Does the Consulting replace my accountant?
+### Does the Management Consulting replace my accountant?
 
 No. The accountant takes care of tax: bookkeeping, taxes and filings. The Consulting turns those numbers into decisions and works alongside the accountant.
 
-### Do I need to hire both?
+### Do I need to hire both the Consulting and a Custom System?
 
 No. Each one is hired on its own. When the analysis shows that a system solves part of the problem, we say so, and the decision is yours.
 
-### Which AI tools do you work with?
+### Which AI tools does GenesisKore work with?
 
 Whichever fits the company: Claude, ChatGPT, Gemini, Microsoft Copilot or the AI already built into the software you use. If the tool you already pay for does the job, we set that one up and do not recommend another.
 
@@ -127,7 +127,7 @@ Whichever fits the company: Claude, ChatGPT, Gemini, Microsoft Copilot or the AI
 
 No. Many tasks are solved by off-the-shelf AI that is set up well, and the kit is built for that. When a task does call for a system, the map says why, and it becomes a separate proposal only if you want one.
 
-### How much does it cost?
+### How much does GenesisKore's Management Consulting cost?
 
 There is no price list. The price comes in the proposal, together with the scope and the deadline in writing, after the first conversation, which costs nothing.
 

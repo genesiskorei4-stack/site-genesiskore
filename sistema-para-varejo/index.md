@@ -62,13 +62,13 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 
 ## Perguntas
 
-### Preciso trocar o sistema de caixa da loja?
+### Preciso trocar o sistema de caixa da loja para ter um sistema sob medida?
 Não. O sistema sob medida cobre o que o de caixa não faz, como a encomenda, o ajuste e o andamento, e conversa com ele quando faz sentido.
 
-### O cliente precisa baixar um aplicativo?
+### O cliente da loja precisa baixar um aplicativo?
 Não. Ele recebe um link que abre no navegador do celular, sem cadastro.
 
-### Os dados dos meus clientes ficam seguros?
+### Os dados dos clientes da loja ficam seguros?
 Cada cliente da GenesisKore tem o próprio banco de dados, separado dos outros, dentro da LGPD. Quem acessa o quê é definido por perfil, e a vendedora vê só o que a função dela pede.
 
 ### Quanto custa um sistema para loja?

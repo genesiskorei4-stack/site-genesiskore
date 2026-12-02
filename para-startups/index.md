@@ -61,10 +61,10 @@ Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta,
 ### Startup sem receita pode contratar?
 Pode conversar, e a gente diz com franqueza se vale. Muitas vezes o que serve nessa fase é a Consultoria de IA ou uma ferramenta pronta bem configurada, e não um sistema.
 
-### O sistema acompanha o crescimento?
+### O sistema acompanha o crescimento da startup?
 É feito para isso. Ele começa pelo módulo que mais pesa e ganha módulos novos quando a operação pede, cada um com proposta própria.
 
-### Quanto custa?
+### Quanto custa um sistema sob medida para startup?
 O preço é sob consulta, porque depende do tamanho do que vai ser feito. Ele vem fechado na proposta, em três opções, depois da conversa, que não custa nada.
 
 ## Quer conversar?
