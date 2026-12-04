@@ -62,12 +62,14 @@ Quando o problema é não saber se a empresa está ganhando dinheiro, quem entra
 
 ### Consultoria de IA para o seu negócio (o produto principal da Consultoria)
 
-Todo mundo fala de IA. Pouca gente sabe o que ela faz dentro da própria empresa. A equipe entende como a sua empresa trabalha, mostra quais tarefas a IA pode assumir e deixa a IA configurada com o jeito da empresa. Em geral, três semanas.
+Todo mundo fala de IA. Pouca gente sabe o que ela faz dentro da própria empresa. A equipe levanta como a sua empresa trabalha, confere vendo o trabalho acontecer e mostra onde a IA cabe na operação. Em geral, três semanas.
 
-1. **Entender a empresa.** A semana de cada área vira uma lista de tarefas: quem faz, quanto tempo leva, em que ferramenta.
-2. **Onde a IA entra.** Cada tarefa ganha um destino: IA de prateleira (Claude, ChatGPT, Gemini, o Copilot do Office), automação simples ou sistema sob medida. E a lista do que não comprar.
-3. **O kit pronto.** O arquivo da empresa que a IA lê antes de cada conversa, assistentes prontos por tarefa, skills do Claude (ou GPTs no ChatGPT), conectores com Drive, Gmail e agenda, a biblioteca de pedidos testados e as regras de uso seguro, dentro da LGPD.
-4. **Aula e retorno.** Duas horas ao vivo com a equipe, nas tarefas reais da semana, e um retorno 30 dias depois para medir o que pegou.
+1. **Entender a empresa.** Os processos e quem responde por cada um, o caminho do cliente, os sistemas em uso e exemplos reais de documentos. Uma tarefa de cada área é assistida, e a equipe mede uma semana de trabalho.
+2. **Onde a IA cabe.** Cada tarefa ganha um destino: IA de prateleira (Claude, ChatGPT, Gemini, o Copilot do Office), automação simples ou sistema sob medida. E a lista do que não comprar.
+3. **O kit pronto.** Skills do Claude (ou GPTs no ChatGPT), agentes, assistentes prontos por tarefa, as ferramentas recomendadas, conectores, plugins e APIs, a biblioteca de pedidos testados e as regras de uso seguro, dentro da LGPD.
+4. **A apresentação.** O que foi montado, uma tarefa feita ao vivo, a economia em horas e em dinheiro e o comparativo de custo.
+5. **A aula.** Duas horas ao vivo com a equipe, com módulos base e o módulo da operação da empresa.
+6. **O retorno.** Trinta dias depois, para medir o que pegou.
 
 Se a ferramenta que você já paga resolve, a gente configura essa e não indica outra. A tarefa que pedir sistema aparece no mapa, e vira proposta à parte só se você quiser. Página: https://genesiskore.com/consultoria-de-ia/
 
@@ -82,7 +84,9 @@ Se a ferramenta que você já paga resolve, a gente configura essa e não indica
 
 A primeira conversa não custa nada, e a proposta traz escopo e prazo por escrito. Contabilidade fiscal, jurídico e marketing ficam de fora. Quem faz o diagnóstico senta à mesa com quem constrói o sistema.
 
-Página: https://genesiskore.com/consultoria/ (em inglês: https://genesiskore.com/management-consulting/)
+Página: https://genesiskore.com/consultoria/ (em inglês: https://genesiskore.com/management-consulting/, em espanhol: https://genesiskore.com/es/consultoria/)
+
+O site também pode ser lido em inglês (https://genesiskore.com/en/) e em espanhol (https://genesiskore.com/es/).
 
 Cases por inteiro: https://genesiskore.com/cases/auth/ · https://genesiskore.com/cases/fazenda-cca/ · https://genesiskore.com/cases/rastro/ · https://genesiskore.com/cases/gmf/
 

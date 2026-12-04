@@ -613,6 +613,55 @@ h3 {
     display: none;
 }
 
+/* Seletor de idioma (04/12/2026): PT, EN e ES. No computador fica no topo; no celular, dentro do menu. */
+.idiomas {
+    display: none;
+    gap: 2px;
+}
+
+.idiomas a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    min-height: 44px;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    opacity: 0.7;
+}
+
+.idiomas a:hover,
+.idiomas a[aria-current] {
+    opacity: 1;
+}
+
+.idiomas a[aria-current] {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.menu-celular .idiomas-cel {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.menu-celular .idiomas-cel a {
+    display: inline-flex;
+    text-transform: uppercase;
+    min-width: 48px;
+    min-height: 48px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-family: var(--mono);
+    font-size: 0.8125rem;
+    letter-spacing: 0.08em;
+    line-height: 1;
+}
+
 .topo-cta {
     background: var(--branco);
     border-color: var(--branco);
@@ -2748,6 +2797,11 @@ body.travado {
     .menu-largo a.ativo::after {
         transform: scaleX(1);
         transform-origin: left;
+    }
+
+    .topo-linha > .idiomas {
+        display: flex;
+        margin-right: 14px;
     }
 
     .botao-menu,

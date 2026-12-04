@@ -17,16 +17,18 @@ For companies with revenue from about R$ 150 thousand per month, in distribution
 
 “Everybody talks about AI. I have no idea what it would do in here.”
 
-What you get A map of which tasks AI can take over in your company, and which ones call for automation or a system. The AI set up the way your company works, a live class with your team and a follow-up 30 days later. With Claude, ChatGPT, Gemini or Microsoft Copilot. Usually three weeks.
+What you get A map of where AI fits in your operation, and what calls for automation or a system. The AI set up the way your company works (skills, agents and connectors), a presentation with the savings in hours and in money, a live class with your team and a follow-up 30 days later. With Claude, ChatGPT, Gemini or Microsoft Copilot. Usually three weeks.
 
 What is usually missing is not a tool. The AI does not know the company, and the team does not know which task to use it for.
 
-### The four steps
+### The six steps
 
-- **Understand the company.** A ninety-minute conversation with the owner and a shorter one with up to two people from the team. Each area's week becomes a list of tasks: who does it, how long it takes and in which tool.
-- **Where AI comes in.** Each task gets a destination: off-the-shelf AI solves it, a simple automation solves it, or it calls for a custom system. You get the map, ranked by hours saved for the effort, and the list of what not to buy.
-- **The AI ready to use.** Our team builds the AI kit in your company's account and tests each assistant on real tasks.
-- **Class and follow-up.** A two-hour live class with you and the team, recorded, using the kit on that week's work. Thirty days later, one hour to measure what was used and adjust what did not stick.
+- **Understand the company.** A short written request, a ninety-minute conversation with the owner and a shorter one with up to two people from the team. Then we watch one task from each area being done, and the team writes down for a week how long the tasks take.
+- **Where AI fits.** Each task gets a destination: off-the-shelf AI solves it, a simple automation solves it, or it calls for a custom system. You get the map, ranked by hours saved for the effort, and the list of what not to buy.
+- **The AI ready to use.** Our team builds the AI kit in your company's account (skills, agents, assistants and connectors) and tests each piece on real tasks.
+- **The presentation.** One hour with you and your partner: what was built, one of your tasks done live, the savings in hours and in money and the cost comparison.
+- **The class.** Two hours live with you and the team, recorded, using the kit on that week's work.
+- **The follow-up.** Thirty days later, one hour to measure what was used and adjust what did not stick.
 
 ### What comes in the AI kit
 

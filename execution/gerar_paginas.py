@@ -15,6 +15,14 @@ De onde sai cada coisa:
   que está na tela (o Google pede que seja igual).
 - `sitemap.xml` é refeito com toda página que é canônica dela mesma, e só ela.
 
+Três idiomas (04/12/2026): o português mora na raiz, o inglês em /en/ e o espanhol em /es/. Uma página
+traduzida é um `en/<pasta>/index.md` ou `es/<pasta>/index.md` com `gerar: sim`, `lingua: en|es` e
+`original: <pasta em português>` (ou `original: inicio` para a entrada do idioma). Daí saem sozinhos o
+hreflang das três versões, o seletor PT, EN e ES do topo e o mapa do site. Mudou o texto em português,
+mude também as traduções. As quatro páginas em inglês que já existiam na raiz (about, contact, privacy e
+management-consulting) guardam o endereço e estão em PARES_A_MAO. Página nova em /en/ ou /es/ também
+entra nas três listas de endereços do vercel.json e na seção "English and Spanish" do llms.txt.
+
 O Markdown aceito é o pedaço que as páginas usam: #, ##, ###, parágrafo, lista com - ou 1.,
 **negrito**, [link](endereço) e > citação.
 """
@@ -46,8 +54,41 @@ TOPO = {
            [('/#sistemas', 'Sistemas'), ('/consultoria/', 'Consultoria'), ('/#cases', 'Resultados'),
             ('/#como-funciona', 'Como funciona'), ('/#perguntas', 'Perguntas')]),
     'en': ('Skip to content', 'GenesisKore, home page', 'Pages', 'Talk to us',
-           [('/management-consulting/', 'Consulting'), ('/about/', 'About'), ('/contact/', 'Contact')]),
+           [('/en/custom-systems/', 'Systems'), ('/management-consulting/', 'Consulting'), ('/en/ai-consulting/', 'AI Consulting'),
+            ('/about/', 'About'), ('/contact/', 'Contact')]),
+    'es': ('Saltar al contenido', 'GenesisKore, página de inicio', 'Páginas', 'Conversar',
+           [('/es/sistemas-a-medida/', 'Sistemas'), ('/es/consultoria/', 'Consultoría'), ('/es/consultoria-de-ia/', 'Consultoría de IA'),
+            ('/es/sobre/', 'Quiénes somos'), ('/es/contacto/', 'Contacto')]),
 }
+# Três idiomas (04/12/2026). O português mora na raiz, o espanhol em /es/ e o inglês em /en/, menos as quatro
+# páginas em inglês que já existiam na raiz (about, contact, privacy, management-consulting) e guardam o endereço.
+LINGUAS = ('pt', 'en', 'es')
+HTML_LANG = {'pt': 'pt-BR', 'en': 'en', 'es': 'es'}
+OG_LOCALE = {'pt': 'pt_BR', 'en': 'en_US', 'es': 'es_ES'}
+INICIO = {'pt': '/', 'en': '/en/', 'es': '/es/'}
+CONVERSAR = {'pt': '/conversar/', 'en': '/contact/', 'es': '/es/contacto/'}
+NOME_LINGUA = {'pt': 'Português', 'en': 'English', 'es': 'Español'}
+ROTULO_IDIOMA = {'pt': 'Idioma', 'en': 'Language', 'es': 'Idioma'}
+MESES = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+         'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']}
+TEXTO = {
+    'pt': {'inicio': 'Início', 'md': 'Versão em Markdown para agentes de IA', 'fixa': 'Quero meu diagnóstico', 'pais': 'Brasil'},
+    'en': {'inicio': 'Home', 'md': 'Markdown version for AI agents', 'fixa': 'Talk to us', 'pais': 'Brazil'},
+    'es': {'inicio': 'Inicio', 'md': 'Versión en Markdown para agentes de IA', 'fixa': 'Quiero conversar', 'pais': 'Brasil'},
+}
+# Páginas escritas à mão que são a mesma em dois idiomas. As geradas dizem de quem são tradução no cabeçalho
+# do Markdown (`original: <pasta em português>`, ou `original: inicio` para a página de entrada do idioma).
+PARES_A_MAO = {'consultoria': {'en': '/management-consulting/'}, 'sobre': {'en': '/about/'},
+               'contato': {'en': '/contact/'}, 'privacidade': {'en': '/privacy/'}}
+
+
+def atualizado_em(data, lingua):
+    a, m, d = data.split('-')
+    if lingua == 'en':
+        return f'Updated on {MESES["en"][int(m) - 1]} {int(d)}, {a}.'
+    if lingua == 'es':
+        return f'Actualizado el {int(d)} de {MESES["es"][int(m) - 1]} de {a}.'
+    return f'Atualizado em {d}/{m}/{a}.'
 REDES = [('mailto:contato@genesiskore.com', 'contato@genesiskore.com'),
          ('https://www.instagram.com/genesiskore/', 'Instagram @genesiskore'),
          ('https://www.tiktok.com/@genesiskore', 'TikTok @genesiskore'),
@@ -62,8 +103,13 @@ COLUNAS = {
                              ('/sistema-para-substituir-planilhas/', 'Substituir planilhas'), ('/consultoria-de-ia/', 'Consultoria de IA'),
                              ('/consultoria-financeira/', 'Consultoria financeira'), ('/dre-gerencial-para-distribuidora/', 'DRE gerencial (modelo)')]),
            ('Contato', REDES)],
-    'en': [('Pages', [('/', 'Home'), ('/management-consulting/', 'Consulting'), ('/about/', 'About'), ('/contact/', 'Contact'), ('/privacy/', 'Privacy')]),
+    'en': [('Pages', [('/en/', 'Home'), ('/en/custom-systems/', 'Custom systems'), ('/management-consulting/', 'Management consulting'),
+                      ('/en/ai-consulting/', 'AI Consulting'), ('/about/', 'About'), ('/contact/', 'Contact'), ('/privacy/', 'Privacy')]),
            ('Contact', REDES)],
+    'es': [('Páginas', [('/es/', 'Inicio'), ('/es/sistemas-a-medida/', 'Sistemas a medida'), ('/es/consultoria/', 'Consultoría de gestión'),
+                        ('/es/consultoria-de-ia/', 'Consultoría de IA'), ('/es/sobre/', 'Quiénes somos'), ('/es/contacto/', 'Contacto'),
+                        ('/es/privacidad/', 'Privacidad')]),
+           ('Contacto', REDES)],
 }
 RODAPE_FIM = {
     'pt': ('A empresa cresceu e ainda depende de você.',
@@ -71,6 +117,8 @@ RODAPE_FIM = {
            [('/consultoria/', 'Consultoria'), ('/sobre/', 'Sobre'), ('/contato/', 'Contato'), ('/privacidade/', 'Privacidade')]),
     'en': ('Custom systems and management consulting.',
            '© 2026 GenesisKore. Custom systems and management consulting.', []),
+    'es': ('Sistemas a medida y consultoría de gestión.',
+           '© 2026 GenesisKore. Sistemas a medida y consultoría de gestión.', []),
 }
 
 
@@ -81,8 +129,10 @@ MENU_CELULAR = {
     'pt': ('Menu', 'Seções', [('/#sistemas', 'Sistemas sob medida'), ('/#consultoria', 'Consultoria de gestão'),
                               ('/#calculadora', 'Calculadora'), ('/#cases', 'Resultados'), ('/#como-funciona', 'Como funciona'),
                               ('/#compromissos', 'Compromissos'), ('/#perguntas', 'Perguntas')], 'Quero conversar'),
-    'en': ('Menu', 'Pages', [('/', 'Home'), ('/management-consulting/', 'Consulting'), ('/about/', 'About'),
-                             ('/contact/', 'Contact'), ('/privacy/', 'Privacy')], 'Talk to us'),
+    'en': ('Menu', 'Pages', [('/en/', 'Home'), ('/en/custom-systems/', 'Custom systems'), ('/management-consulting/', 'Consulting'),
+                             ('/en/ai-consulting/', 'AI Consulting'), ('/about/', 'About'), ('/contact/', 'Contact')], 'Talk to us'),
+    'es': ('Menú', 'Páginas', [('/es/', 'Inicio'), ('/es/sistemas-a-medida/', 'Sistemas a medida'), ('/es/consultoria/', 'Consultoría'),
+                               ('/es/consultoria-de-ia/', 'Consultoría de IA'), ('/es/sobre/', 'Quiénes somos'), ('/es/contacto/', 'Contacto')], 'Quiero conversar'),
 }
 # O estilo do menu mora no molde (consultoria/index.html) e no ESTILO das páginas de setor. Os dois usam este texto,
 # e o main() confere que o molde está com ele, para os dois menus não andarem cada um para um lado.
@@ -103,70 +153,102 @@ MENU_CSS = ('.menu-cel>summary{list-style:none;width:44px;height:44px;margin-rig
             'font:500 13px var(--letra);letter-spacing:.14em}'
             '.menu-cel-painel p{margin-top:auto;padding-top:28px;font:500 12px var(--mono);letter-spacing:.08em;color:rgba(255,255,255,.6)}'
             '@media (min-width:1024px){.menu-cel{display:none}}'
+            # Seletor de idioma (04/12/2026): no computador fica no topo, no celular dentro do menu.
+            '.idiomas{display:none;gap:2px}'
+            '.idiomas a{display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:44px;'
+            'font:500 12px var(--mono);letter-spacing:.08em;color:#fff;text-decoration:none;opacity:.7}'
+            '.idiomas a:hover,.idiomas a[aria-current]{opacity:1}'
+            '.idiomas a[aria-current]{text-decoration:underline;text-underline-offset:6px}'
+            '@media (min-width:1024px){.topo>.idiomas{display:flex}}'
+            '.menu-cel-painel .idiomas{display:flex;gap:8px;margin-top:20px}'
+            '.menu-cel-painel .idiomas a{min-width:48px;min-height:48px;border:1px solid rgba(255,255,255,.3);font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase}'
             '@media (prefers-reduced-motion:reduce){.menu-cel-icone i{transition:none}}')
 
 
-def menu_celular(lingua='pt', conversar='/conversar/'):
+def seletor(lingua, idiomas=None):
+    """Os três idiomas. Quando a página não tem tradução, o link leva à entrada daquele idioma."""
+    idiomas = idiomas or {}
+    links = ''
+    for l in LINGUAS:
+        atual = ' aria-current="true"' if l == lingua else ''
+        links += f'<a href="{idiomas.get(l, INICIO[l])}" hreflang="{HTML_LANG[l]}" lang="{HTML_LANG[l]}" title="{NOME_LINGUA[l]}"{atual}>{l.upper()}</a>'
+    return f'<nav class="idiomas" aria-label="{ROTULO_IDIOMA[lingua]}">{links}</nav>'
+
+
+def menu_celular(lingua='pt', conversar=None, idiomas=None):
     rotulo, rotulo_nav, itens, cta = MENU_CELULAR[lingua]
     links = ''.join(f'<a href="{h}">{t}</a>' for h, t in itens)
     return (f'<details class="menu-cel"><summary><span class="sr">{rotulo}</span><span class="menu-cel-icone" aria-hidden="true"><i></i><i></i></span></summary>'
-            f'<nav class="menu-cel-painel" aria-label="{rotulo_nav}">{links}<a class="menu-cel-botao" href="{conversar}">{cta}</a>'
-            f'<p>contato@genesiskore.com</p></nav></details>')
+            f'<nav class="menu-cel-painel" aria-label="{rotulo_nav}">{links}<a class="menu-cel-botao" href="{conversar or CONVERSAR[lingua]}">{cta}</a>'
+            f'{seletor(lingua, idiomas)}<p>contato@genesiskore.com</p></nav></details>')
 
 
-def topo(lingua='pt', conversar='/conversar/'):
+def topo(lingua='pt', conversar=None, idiomas=None):
     pular, rotulo, rotulo_nav, cta, menu = TOPO[lingua]
+    conversar = conversar or CONVERSAR[lingua]
     links = ''.join(f'<a href="{h}">{t}</a>' for h, t in menu)
     return (f'    <a class="pular" href="#conteudo">{pular}</a>\n'
             f'    <header class="topo">\n'
-            f'        <a href="/" class="marca" aria-label="{rotulo}"><img src="/logo.webp" alt="" width="36" height="40"><span>GenesisKore</span></a>\n'
+            f'        <a href="{INICIO[lingua]}" class="marca" aria-label="{rotulo}"><img src="/logo.webp" alt="" width="36" height="40"><span>GenesisKore</span></a>\n'
             f'        <nav class="menu" aria-label="{rotulo_nav}">{links}</nav>\n'
+            f'        {seletor(lingua, idiomas)}\n'
             f'        <a class="topo-cta" href="{conversar}">{cta}</a>\n'
-            f'        {menu_celular(lingua, conversar)}\n'
+            f'        {menu_celular(lingua, conversar, idiomas)}\n'
             f'    </header>')
 
 
-def rodape(lingua='pt', outro_idioma=None):
-    """outro_idioma: (endereço, hreflang) da mesma página no outro idioma, quando ela existe."""
+def rodape(lingua='pt', idiomas=None):
+    """idiomas: {'pt': endereço, 'en': endereço, 'es': endereço} da mesma página nos outros idiomas."""
     frase, direitos, fim = RODAPE_FIM[lingua]
+    idiomas = idiomas or {}
     colunas = ''
     for titulo, links in COLUNAS[lingua]:
         itens = ''.join(f'                <li><a href="{h}"{REL if h.startswith("https") else ""}>{t}</a></li>\n' for h, t in links)
         colunas += (f'            <ul class="rodape-links" aria-label="{titulo}">\n'
                     f'                <li class="rodape-titulo">{titulo}</li>\n{itens}            </ul>\n')
     links = [f'<a href="{h}">{t}</a>' for h, t in fim]
-    if outro_idioma:
-        h, lang = outro_idioma
-        links.append(f'<a href="{h}" hreflang="{lang}" lang="{lang}">{"English" if lang == "en" else "Português"}</a>')
+    for l in LINGUAS:
+        if l != lingua:
+            links.append(f'<a href="{idiomas.get(l, INICIO[l])}" hreflang="{HTML_LANG[l]}" lang="{HTML_LANG[l]}">{NOME_LINGUA[l]}</a>')
     return (f'    <footer class="rodape">\n'
             f'        <div class="rodape-grade">\n'
             f'            <div>\n'
-            f'                <a href="/" class="marca" aria-label="{TOPO[lingua][1]}"><img src="/logo.webp" alt="" width="32" height="36" loading="lazy"><span>GenesisKore</span></a>\n'
+            f'                <a href="{INICIO[lingua]}" class="marca" aria-label="{TOPO[lingua][1]}"><img src="/logo.webp" alt="" width="32" height="36" loading="lazy"><span>GenesisKore</span></a>\n'
             f'                <p>{frase}</p>\n'
             f'            </div>\n{colunas}'
             f'        </div>\n'
-            f'        <p class="rodape-fim">{direitos}{" " + " · ".join(links) if links else ""}</p>\n'
+            f'        <p class="rodape-fim">{direitos} {" · ".join(links)}</p>\n'
             f'    </footer>')
+
+
+def alternativos(idiomas, recuo='    '):
+    """As linhas de hreflang do <head>. Sem tradução, nenhuma linha."""
+    if not idiomas or len(idiomas) < 2:
+        return ''
+    linhas = [f'{recuo}<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{BASE[:-1]}{idiomas[l]}">\n' for l in LINGUAS if l in idiomas]
+    linhas.append(f'{recuo}<link rel="alternate" hreflang="x-default" href="{BASE[:-1]}{idiomas.get("pt", INICIO["pt"])}">\n')
+    return ''.join(linhas)
 
 
 # Páginas escritas à mão: o texto é delas, mas o estilo, o topo e o rodapé vêm do molde acima.
 MOLDE_A_MAO = ('consultoria', 'management-consulting', 'sobre', 'about', 'contato', 'contact', 'privacidade', 'privacy', '404.html')
 
 
-def vestir(pagina, estilo, trocar_estilo=True):
+def vestir(pagina, estilo, trocar_estilo=True, idiomas=None):
     """Põe o estilo, o topo e o rodapé do molde numa página pronta, sem tocar no <main>."""
     lingua = 'en' if '<html lang="en">' in pagina else 'pt'
     rod = re.search(r'\n    <footer\b.*?\n    </footer>', pagina, re.S)
-    outro = re.search(r'href="([^"]+)" hreflang="(en|pt-BR)"', rod.group(0)) if rod else None
-    outro = ('/' + re.sub(r'^(\.\./|/)', '', outro.group(1)), outro.group(2)) if outro else None
     if trocar_estilo:
         pagina = re.sub(r'<style>.*?</style>', lambda m: f'<style>{estilo}</style>', pagina, count=1, flags=re.S)
     pagina = pagina.replace('<meta name="theme-color" content="#000000">', '<meta name="theme-color" content="#120A8F">')
     if 'inter-tight-latin.woff2" as="font"' not in pagina:
         pagina = pagina.replace('    <style>', PRELOAD + '    <style>', 1)
-    pagina = re.sub(r'\n    (?:<a class="pular"[^\n]*\n    )?<header\b.*?\n    </header>', lambda m: '\n' + topo(lingua), pagina, count=1, flags=re.S)
+    if idiomas:
+        pagina = re.sub(r'    <link rel="alternate" hreflang="[^"]+" href="[^"]+">\n', '', pagina)
+        pagina = re.sub(r'(    <link rel="canonical" href="[^"]+">\n)', lambda m: m.group(1) + alternativos(idiomas), pagina, count=1)
+    pagina = re.sub(r'\n    (?:<a class="pular"[^\n]*\n    )?<header\b.*?\n    </header>', lambda m: '\n' + topo(lingua, idiomas=idiomas), pagina, count=1, flags=re.S)
     if rod:
-        pagina = pagina.replace(rod.group(0), '\n' + rodape(lingua, outro), 1)
+        pagina = pagina.replace(rod.group(0), '\n' + rodape(lingua, idiomas), 1)
     return pagina.replace('<main>', '<main id="conteudo">', 1)
 
 
@@ -193,6 +275,41 @@ def cabecalho(md):
             k, v = linha.split(':', 1)
             dados[k.strip()] = v.strip()
     return dados, md[m.end():]
+
+
+def pastas_geradas():
+    """Toda pasta com index.md de `gerar: sim`: as da raiz, a entrada de cada idioma e as de /en/ e /es/."""
+    candidatas = sorted(os.listdir(RAIZ))
+    for l in ('en', 'es'):
+        if os.path.isdir(os.path.join(RAIZ, l)):
+            candidatas += sorted(l + '/' + p for p in os.listdir(os.path.join(RAIZ, l)))
+    saida = []
+    for pasta in candidatas:
+        fonte = os.path.join(RAIZ, pasta, 'index.md')
+        if os.path.isfile(fonte):
+            dados, _ = cabecalho(open(fonte, encoding='utf-8').read())
+            if dados.get('gerar') == 'sim':
+                saida.append((pasta, dados))
+    return saida
+
+
+def versoes():
+    """{pasta em português: {'pt': endereço, 'en': endereço, 'es': endereço}}. A página inicial é a chave 'inicio'."""
+    grupos = {'inicio': {'pt': '/'}}
+    for pt, pares in PARES_A_MAO.items():
+        grupos[pt] = {'pt': f'/{pt}/', **pares}
+    for pasta, dados in pastas_geradas():
+        if dados.get('original'):
+            grupos.setdefault(dados['original'], {'pt': f'/{dados["original"]}/'})[dados.get('lingua', 'pt')] = f'/{pasta}/'
+    return grupos
+
+
+def idiomas_de(endereco, grupos=None):
+    """As versões da página deste endereço ('/sobre/', '/en/ai-consulting/'), ou None quando ela só existe num idioma."""
+    for grupo in (grupos or versoes()).values():
+        if endereco in grupo.values() and len(grupo) > 1:
+            return grupo
+    return None
 
 
 def em_linha(t):
@@ -297,9 +414,12 @@ def leia_tambem(pasta):
     return '\n        <h2>Leia também</h2>\n        <ul class="leia-tambem">\n' + '\n'.join(itens) + '\n        </ul>'
 
 
-def montar(pasta, md, estilo):
+def montar(pasta, md, estilo, grupos=None):
     dados, corpo = cabecalho(md)
     url = BASE + pasta + '/'
+    lingua = dados.get('lingua', 'pt')
+    txt = TEXTO[lingua]
+    idiomas = idiomas_de(f'/{pasta}/', grupos)
     partes = blocos(corpo)
     h1 = next(c for t, c in partes if t == 'h1')
 
@@ -307,7 +427,7 @@ def montar(pasta, md, estilo):
     perguntas, dentro, pergunta = [], False, None
     for t, c in partes:
         if t == 'h2':
-            dentro = c.lower().startswith('perguntas')
+            dentro = c.lower().startswith(('perguntas', 'preguntas', 'questions'))
         elif dentro and t == 'h3':
             pergunta = c
         elif dentro and pergunta and t == 'p':
@@ -324,7 +444,7 @@ def montar(pasta, md, estilo):
             else:
                 corpo_html.append(f'\n        <{t}>{em_linha(c)}</{t}>')
         elif t == 'p':
-            botao = re.fullmatch(r'\[([^\]]+)\]\((/conversar/[^)]*)\)', c)
+            botao = re.fullmatch(r'\[([^\]]+)\]\((/conversar/[^)]*|/contact/|/es/contacto/)\)', c)
             if botao:
                 corpo_html.append(f'        <a class="botao" href="{html.escape(botao.group(2))}">{html.escape(botao.group(1))}</a>')
             else:
@@ -342,8 +462,7 @@ def montar(pasta, md, estilo):
     corpo_html.append(leia_tambem(pasta))
     atualizado = dados.get('atualizado', '')
     if atualizado:
-        a, m_, d = atualizado.split('-')
-        corpo_html.insert(2, f'        <p class="suave">Atualizado em {d}/{m_}/{a}.</p>')
+        corpo_html.insert(2, f'        <p class="suave">{atualizado_em(atualizado, lingua)}</p>')
 
     grafo = [ORGANIZACAO, {
         '@type': dados.get('tipo_pagina', 'WebPage'),
@@ -351,7 +470,7 @@ def montar(pasta, md, estilo):
         'url': url,
         'name': dados['titulo'],
         'description': dados['descricao'],
-        'inLanguage': 'pt-BR',
+        'inLanguage': HTML_LANG[lingua],
         'isPartOf': {'@id': BASE + '#site'},
         'publisher': {'@id': BASE + '#organizacao'},
         # 02/12/2026: quem responde pelo texto. Os sócios estão descritos em /sobre/.
@@ -361,10 +480,8 @@ def montar(pasta, md, estilo):
     }, {
         '@type': 'BreadcrumbList',
         '@id': url + '#trilha',
-        'itemListElement': [
-            {'@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': BASE},
-            {'@type': 'ListItem', 'position': 2, 'name': dados.get('trilha', texto_puro(h1)), 'item': url},
-        ],
+        'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': txt['inicio'], 'item': BASE[:-1] + INICIO[lingua]}]
+        + ([] if f'/{pasta}/' == INICIO[lingua] else [{'@type': 'ListItem', 'position': 2, 'name': dados.get('trilha', texto_puro(h1)), 'item': url}]),
     }]
     if dados.get('servico'):
         servico = {
@@ -374,7 +491,7 @@ def montar(pasta, md, estilo):
             'serviceType': dados.get('tipo_servico', dados['servico']),
             'url': url,
             'provider': {'@id': BASE + '#organizacao'},
-            'areaServed': {'@type': 'Country', 'name': 'Brasil'},
+            'areaServed': {'@type': 'Country', 'name': txt['pais']},
             'description': dados['descricao'],
         }
         if dados.get('publico'):
@@ -391,7 +508,7 @@ def montar(pasta, md, estilo):
     titulo = html.escape(dados['titulo'])
     descricao = html.escape(dados['descricao'])
     return f'''<!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="{HTML_LANG[lingua]}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -401,10 +518,10 @@ def montar(pasta, md, estilo):
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <meta name="theme-color" content="#120A8F">
     <link rel="canonical" href="{url}">
-    <link rel="alternate" type="text/markdown" href="{url}index.md" title="Versão em Markdown para agentes de IA">
-    <meta property="og:type" content="website">
+    <link rel="alternate" type="text/markdown" href="{url}index.md" title="{txt['md']}">
+{alternativos(idiomas)}    <meta property="og:type" content="website">
     <meta property="og:url" content="{url}">
-    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale" content="{OG_LOCALE[lingua]}">
     <meta property="og:site_name" content="GenesisKore">
     <meta property="og:title" content="{html.escape(dados.get('titulo_curto', dados['titulo']))}">
     <meta property="og:description" content="{descricao}">
@@ -418,14 +535,14 @@ def montar(pasta, md, estilo):
     <style>{estilo}</style>
 </head>
 <body>
-{topo()}
+{topo(lingua, idiomas=idiomas)}
     <main id="conteudo">
 {chr(10).join(corpo_html)}
     </main>
-{rodape()}
+{rodape(lingua, idiomas)}
     <!-- Contagem de visitas sem cookie e sem IP. -->
     <script src="/contagem.js" defer></script>
-    <a class="conversa-fixa" href="/conversar/">Quero meu diagnóstico</a>
+    <a class="conversa-fixa" href="{CONVERSAR[lingua]}">{txt['fixa']}</a>
 </body>
 </html>
 '''
@@ -439,6 +556,9 @@ def sitemap(lastmods):
     casos = os.path.join(RAIZ, 'cases')
     if os.path.isdir(casos):
         pastas += sorted('cases/' + p for p in os.listdir(casos) if os.path.isfile(os.path.join(casos, p, 'index.html')))
+    for l in ('en', 'es'):
+        if os.path.isdir(os.path.join(RAIZ, l)):
+            pastas += sorted(l + '/' + p for p in os.listdir(os.path.join(RAIZ, l)) if os.path.isfile(os.path.join(RAIZ, l, p, 'index.html')))
     for pasta in pastas:
         rel = (pasta + '/' if pasta else '') + 'index.html'
         pagina = ler(rel)
@@ -446,7 +566,7 @@ def sitemap(lastmods):
         canonica = re.search(r'rel="canonical" href="([^"]+)"', pagina)
         if not canonica or canonica.group(1) != url or 'noindex' in pagina[:3000]:
             continue
-        pares = re.findall(r'rel="alternate" hreflang="(pt-BR|en)" href="([^"]+)"', pagina)
+        pares = re.findall(r'rel="alternate" hreflang="(pt-BR|en|es)" href="([^"]+)"', pagina)
         data = lastmods.get(url, '2026-10-30')
         if pares:
             linhas = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in pares)
@@ -466,19 +586,13 @@ def main():
         raise SystemExit('consultoria/index.html: o <style> do molde precisa ter o MENU_CSS do gerar_paginas.py, igual')
     mudados = []
     lastmods = dict(re.findall(r'<loc>(.*?)</loc><lastmod>(.*?)</lastmod>', ler('sitemap.xml')))
-    for pasta in sorted(os.listdir(RAIZ)):
-        fonte = os.path.join(pasta, 'index.md')
-        if not os.path.isfile(os.path.join(RAIZ, fonte)):
-            continue
-        md = ler(fonte)
-        dados, _ = cabecalho(md)
-        if dados.get('gerar') != 'sim':
-            continue
-        gravar(os.path.join(pasta, 'index.html'), montar(pasta, md, estilo), conferir, mudados)
+    grupos = versoes()
+    for pasta, dados in pastas_geradas():
+        gravar(os.path.join(pasta, 'index.html'), montar(pasta, ler(os.path.join(pasta, 'index.md')), estilo, grupos), conferir, mudados)
         lastmods[BASE + pasta + '/'] = dados.get('atualizado', '2026-10-30')
     for pagina in MOLDE_A_MAO:
         rel = pagina if pagina.endswith('.html') else os.path.join(pagina, 'index.html')
-        gravar(rel, vestir(ler(rel), estilo, trocar_estilo=pagina != 'consultoria'), conferir, mudados)
+        gravar(rel, vestir(ler(rel), estilo, trocar_estilo=pagina != 'consultoria', idiomas=idiomas_de(f'/{pagina}/', grupos)), conferir, mudados)
     gravar('sitemap.xml', sitemap(lastmods), conferir, mudados)
     if conferir:
         print('Desatualizado: ' + ', '.join(mudados) if mudados else 'Tudo gerado está em dia.')

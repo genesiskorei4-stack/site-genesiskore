@@ -453,6 +453,7 @@ def montar(chave, pasta, meta, md):
     titulo = html.escape(dados['titulo'])
     descricao = html.escape(dados['descricao'])
     conversar = f'/conversar/?setor={chave}'
+    idiomas = gp.idiomas_de(f'/{pasta}/')
     return f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -466,7 +467,7 @@ def montar(chave, pasta, meta, md):
     <meta name="theme-color" content="#120A8F">
     <link rel="canonical" href="{url}">
     <link rel="alternate" type="text/markdown" href="{url}index.md" title="Versão em Markdown para agentes de IA">
-    <meta property="og:type" content="website">
+{gp.alternativos(idiomas)}    <meta property="og:type" content="website">
     <meta property="og:url" content="{url}">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="GenesisKore">
@@ -484,7 +485,7 @@ def montar(chave, pasta, meta, md):
     <style>{ESTILO}</style>
 </head>
 <body>
-{gp.topo('pt', conversar)}
+{gp.topo('pt', conversar, idiomas)}
     <main id="conteudo">
     <section class="heroi" aria-labelledby="titulo-setor">
         <a class="volta" href="/"><span aria-hidden="true">&larr;&nbsp;</span>Escolher outro setor</a>
