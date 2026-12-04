@@ -13,7 +13,7 @@ atualizado: 2026-12-04
 
 # Consultoria de IA para o seu negócio
 
-A Consultoria de IA é o produto principal da Consultoria de gestão da GenesisKore. A equipe levanta como a sua empresa trabalha, confere isso vendo o trabalho acontecer, e mostra onde a inteligência artificial cabe melhor na operação. Você recebe as skills, os agentes, as ferramentas e os conectores que fazem sentido para o seu negócio, já configurados. Antes da aula com a equipe, uma apresentação mostra tudo o que foi montado, quanto tempo e dinheiro isso devolve e quanto custa manter. Em geral, leva três semanas.
+A Consultoria de IA é o produto principal da Consultoria de gestão da GenesisKore. A equipe levanta como a sua empresa trabalha, confere isso vendo o trabalho acontecer, e mostra onde a inteligência artificial cabe melhor na operação. Você recebe as skills, os agentes, as ferramentas e os conectores que fazem sentido para o seu negócio, já configurados. Antes da aula com a equipe, uma apresentação mostra tudo o que foi montado, quanto tempo e dinheiro isso devolve. Em geral, leva três semanas.
 
 ## O problema
 
@@ -28,7 +28,7 @@ O que costuma faltar não é ferramenta. É a IA conhecer a empresa, e a equipe 
 1. **Entender a empresa.** Um pedido curto por escrito, uma conversa de uma hora e meia com o dono e outra, mais curta, com até duas pessoas da equipe. Depois a gente assiste a uma tarefa de cada área sendo feita, e a equipe anota por uma semana quanto tempo as tarefas levam hoje. Você leva o retrato do trabalho que se repete, com as horas medidas.
 2. **Onde a IA cabe.** Cada tarefa ganha um destino. A IA de prateleira resolve (Claude, ChatGPT, Gemini, o Copilot do Office ou a IA que já vem no sistema que vocês usam), uma automação simples resolve, ou a tarefa pede um sistema sob medida. Cada uma vem com a ferramenta indicada, o custo da assinatura por mês e as horas que deve devolver. Você leva o mapa, em ordem de horas economizadas por esforço, e a lista do que não comprar.
 3. **A IA pronta para usar.** A equipe da GenesisKore monta o kit de IA na conta da sua empresa e testa cada peça nas tarefas reais.
-4. **A apresentação.** Uma reunião de uma hora com você e o seu sócio. Mostra onde a IA cabe, o que foi montado, uma tarefa sua feita ao vivo, a economia e o comparativo de custo.
+4. **A apresentação.** Uma reunião de uma hora com você e o seu sócio. Mostra onde a IA cabe, o que foi montado, uma tarefa sua feita ao vivo e a economia.
 5. **A aula.** Duas horas ao vivo com você e a equipe, gravadas, usando o kit no trabalho daquela semana.
 6. **O retorno.** Trinta dias depois, uma hora para medir o que foi usado, ajustar o que não pegou e mostrar o próximo passo.
 
@@ -64,13 +64,9 @@ Por isso cada tarefa do mapa tem três provas: o que foi dito na conversa, o que
 - **A biblioteca de pedidos.** Os pedidos (os prompts) que funcionaram nas tarefas reais, prontos para copiar.
 - **As regras de uso seguro.** O que não colar na IA, conta da empresa no lugar da conta pessoal e como conferir a resposta antes de mandar para fora. Dentro da LGPD.
 
-## A economia e o custo, na mesma tela
+## A economia
 
-A apresentação termina com duas contas.
-
-**A economia.** Quantas horas por mês o kit devolve, tarefa por tarefa, e quanto isso vale em dinheiro pelo custo da hora que você informar. A hora de antes é a medida na sua empresa. A de depois é a do teste com um caso real seu. No retorno de 30 dias a conta é refeita com o uso de verdade.
-
-**O comparativo.** De um lado, quanto custa por ano usar por conta própria tudo o que foi recomendado: as assinaturas por pessoa, os conectores pagos e as horas da sua equipe para manter. Do outro, quanto custaria um sistema sob medida fazendo o mesmo trabalho. Os preços das ferramentas são os públicos, com a data e a página de onde saíram. Se as ferramentas saírem mais baratas para o tamanho da sua empresa, é isso que a tela vai dizer.
+A apresentação termina com a conta da economia. Quantas horas por mês o kit devolve, tarefa por tarefa, e quanto isso vale em dinheiro pelo custo da hora que você informar. A hora de antes é a medida na sua empresa. A de depois é a do teste com um caso real seu. No retorno de 30 dias a conta é refeita com o uso de verdade.
 
 ## A aula
 

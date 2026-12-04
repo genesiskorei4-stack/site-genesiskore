@@ -55,7 +55,7 @@ If the problem is not knowing whether the company is making money, the answer is
 
 ## What is already running
 
-**AUTH**, authentication of luxury goods. The whole company in one system, with one door for the team and another for the store and the customer to follow each item. The certificate comes out with a QR code, and AUTH reports 500% more evaluation capacity without hiring more people. The system tests itself every 5 minutes. The full case is at [AUTH](https://genesiskore.com/cases/auth/) (in Portuguese).
+**AUTH**, authentication of luxury goods. The whole company in one system, with one door for the team and another for the store and the customer to follow each item. The certificate comes out with a QR code, and AUTH reports 500% more evaluation capacity without hiring more people. The system tests itself every 5 minutes. The full case is at [AUTH](/en/case-auth/).
 
 > "GenesisKore made our processes at AUTH much faster, more complete and more secure." Theodoro Janz, founder of AUTH (translated from Portuguese).
 
@@ -98,4 +98,4 @@ With the right question. If the work repeats every day the same way, it is a sys
 
 The diagnosis conversation costs nothing. Tell us where your operation gets stuck and someone from our team will reach out.
 
-[Talk to us](/contact/)
+[Talk to us](/en/talk/)

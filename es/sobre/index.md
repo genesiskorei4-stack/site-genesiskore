@@ -63,4 +63,4 @@ Se ocupa de los números: margen, costo y caja de los clientes de la Consultorí
 
 Primero una conversación de diagnóstico, que no cuesta nada. Después una propuesta con precio cerrado, en tres opciones, y la lista escrita de lo que el sistema va a hacer. El sistema entra en uso por partes, y el plazo de cada una viene escrito en la propuesta. Una vez en marcha, acompañamos, ajustamos y corregimos, y el propio sistema avisa a nuestro equipo cuando algo falla.
 
-[Quiero conversar](/es/contacto/)
+[Quiero conversar](/es/conversar/)

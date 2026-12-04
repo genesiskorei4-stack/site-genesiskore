@@ -5,7 +5,7 @@
 
 Updated on November 13, 2026.
 
-The fastest way to reach us is the diagnosis form. It takes two minutes: you tell us what takes up most of your team's time, and someone from our team reads it and reaches out on WhatsApp to set up the conversation. The conversation costs nothing. The form is in Portuguese, and the conversation can be in Portuguese, English or Spanish.
+The fastest way to reach us is the diagnosis form. It takes two minutes: you tell us what takes up most of your team's time, and someone from our team reads it and reaches out on WhatsApp to set up the conversation. The conversation costs nothing. The form and the conversation can be in English, Portuguese or Spanish.
 
 ## Other channels
 

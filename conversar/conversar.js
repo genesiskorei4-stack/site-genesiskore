@@ -14,6 +14,91 @@
 
 const WEBHOOK_DIAGNOSTICO = 'https://n8n.srv1249694.hstgr.cloud/webhook/401bcc95-ad5d-4576-89f9-1ecb550fa667';
 const TOTAL = 5;
+
+/*
+ * Três idiomas (04/12/2026): a mesma página existe em /en/talk/ e /es/conversar/, e este arquivo serve
+ * as três. O idioma vem do <html lang>. O que segue para o n8n continua em português: cada opção das
+ * páginas traduzidas traz o rótulo em português em data-pt, e o gargalo ganha uma linha com o idioma.
+ */
+const LINGUA = ({ en: 'en', es: 'es' })[(document.documentElement.lang || '').slice(0, 2)] || 'pt';
+const TEXTOS = {
+    pt: {
+        pronto: 'Pronto', etapa: (a, t) => `Etapa ${a} de ${t}`, respondido: (p) => `${p}% respondido`,
+        mes: 'mês', meses: 'meses', numeros: 'pt-BR',
+        semNumero: 'Ainda sem número',
+        semNumeroTexto: 'Quase ninguém mede. Na conversa a gente mede junto com você, e esse é o primeiro número que vale ter.',
+        ate: (h) => `Até ${h} horas`,
+        ateTexto: (sem, meses, hm) => `Menos de 5 horas por semana, vezes ${sem} semanas. Pode chegar a ${meses} de uma pessoa trabalhando só nisso, contando ${hm} horas por mês.`,
+        peloMenos: (h) => `Pelo menos ${h} horas`,
+        peloMenosTexto: (rotulo, sem, meses, hm) => `${rotulo} por semana, vezes ${sem} semanas, contando pelo menor número da faixa. É o mesmo que ${meses} de uma pessoa trabalhando só nisso, a ${hm} horas por mês.`,
+        erroNome: 'Escreva seu nome. Pode ser só o primeiro.',
+        erroEmpresa: 'Escreva o nome da empresa. Se ainda não tiver, vale o ramo, como "distribuidora de bebidas".',
+        erroContato: 'Deixe um WhatsApp ou um e-mail para a gente conseguir responder.',
+        erroNumero: 'Falta número. Coloque o DDD e o número, como (11) 98765-4321.',
+        erroEmail: 'Esse e-mail parece incompleto. Confira o @ e o final, como voce@empresa.com.br.',
+        erroAceite: 'Marque a caixa acima para autorizar o contato. Sem ela a gente não pode responder.',
+        recebido: (n) => `Recebido, ${n}.`,
+        sucessoWhats: 'Uma pessoa da nossa equipe lê o que você mandou e chama você no WhatsApp para marcar a conversa de diagnóstico.',
+        sucessoEmail: 'Uma pessoa da nossa equipe lê o que você mandou e responde por e-mail para marcar a conversa de diagnóstico.',
+        sucessoConfirma: ' Você também recebe um e-mail confirmando que o pedido chegou.',
+        enviando: 'Enviando…', enviar: 'Enviar',
+        franqueza: {
+            'ate-50k': 'Uma coisa com franqueza: com faturamento de até R$ 50 mil por mês, um sistema sob medida provavelmente custaria mais do que o problema. Uma ferramenta pronta, como o Bling ou o Omie, resolve pedido, estoque e financeiro por uma mensalidade. Na conversa a gente indica qual serve para o seu caso, sem proposta nenhuma.',
+            '50k-150k': 'Uma coisa com franqueza: com faturamento entre R$ 50 mil e R$ 150 mil por mês, talvez ainda não seja hora de sistema sob medida, e uma ferramenta pronta, como o Bling ou o Omie, pode bastar. Se uma tarefa específica come horas da equipe toda semana, a conversa serve para ver se um projeto pequeno se paga. Se não se pagar, a gente diz.',
+        },
+    },
+    en: {
+        pronto: 'Done', etapa: (a, t) => `Step ${a} of ${t}`, respondido: (p) => `${p}% answered`,
+        mes: 'month', meses: 'months', numeros: 'en-US',
+        semNumero: 'No number yet',
+        semNumeroTexto: 'Almost nobody measures it. In the conversation we measure it with you, and that is the first number worth having.',
+        ate: (h) => `Up to ${h} hours`,
+        ateTexto: (sem, meses, hm) => `Less than 5 hours per week, times ${sem} weeks. It can reach ${meses} of one person working only on this, at ${hm} hours per month.`,
+        peloMenos: (h) => `At least ${h} hours`,
+        peloMenosTexto: (rotulo, sem, meses, hm) => `${rotulo} per week, times ${sem} weeks, counting the lowest number of the range. That is the same as ${meses} of one person working only on this, at ${hm} hours per month.`,
+        erroNome: 'Write your name. The first name is enough.',
+        erroEmpresa: 'Write the company name. If there is none yet, the line of business will do, such as "beverage distributor".',
+        erroContato: 'Leave a WhatsApp number or an email so we can answer.',
+        erroNumero: 'The number is incomplete. Use the Brazilian area code and number, such as (11) 98765-4321. From another country, leave your email.',
+        erroEmail: 'This email looks incomplete. Check the @ and the ending, such as you@company.com.',
+        erroAceite: 'Tick the box above to authorize the contact. Without it we cannot answer.',
+        recebido: (n) => `Received, ${n}.`,
+        sucessoWhats: 'Someone from our team reads what you sent and reaches out on WhatsApp to set up the diagnosis conversation.',
+        sucessoEmail: 'Someone from our team reads what you sent and answers by email to set up the diagnosis conversation.',
+        sucessoConfirma: ' You also get an email confirming that the request arrived.',
+        enviando: 'Sending…', enviar: 'Send',
+        franqueza: {
+            'ate-50k': 'To be frank: with revenue up to R$ 50 thousand per month, a custom system would probably cost more than the problem. An off-the-shelf tool, such as Bling or Omie, handles orders, stock and finance for a monthly fee. In the conversation we say which one fits your case, with no proposal at all.',
+            '50k-150k': 'To be frank: with revenue between R$ 50 thousand and R$ 150 thousand per month, it may not be time for a custom system yet, and an off-the-shelf tool, such as Bling or Omie, may be enough. If one specific task eats hours of the team every week, the conversation is the place to see whether a small project pays for itself. If it does not, we say so.',
+        },
+    },
+    es: {
+        pronto: 'Listo', etapa: (a, t) => `Paso ${a} de ${t}`, respondido: (p) => `${p}% respondido`,
+        mes: 'mes', meses: 'meses', numeros: 'es',
+        semNumero: 'Todavía sin número',
+        semNumeroTexto: 'Casi nadie lo mide. En la conversación lo medimos junto con usted, y ese es el primer número que vale tener.',
+        ate: (h) => `Hasta ${h} horas`,
+        ateTexto: (sem, meses, hm) => `Menos de 5 horas por semana, por ${sem} semanas. Puede llegar a ${meses} de una persona trabajando solo en esto, contando ${hm} horas por mes.`,
+        peloMenos: (h) => `Por lo menos ${h} horas`,
+        peloMenosTexto: (rotulo, sem, meses, hm) => `${rotulo} por semana, por ${sem} semanas, contando por el número más bajo del rango. Es lo mismo que ${meses} de una persona trabajando solo en esto, a ${hm} horas por mes.`,
+        erroNome: 'Escriba su nombre. Alcanza con el primero.',
+        erroEmpresa: 'Escriba el nombre de la empresa. Si todavía no tiene, vale el rubro, como "distribuidora de bebidas".',
+        erroContato: 'Deje un WhatsApp o un correo para que podamos responder.',
+        erroNumero: 'Falta número. Ponga el código de área de Brasil y el número, como (11) 98765-4321. Desde otro país, deje su correo.',
+        erroEmail: 'Este correo parece incompleto. Revise el @ y el final, como usted@empresa.com.',
+        erroAceite: 'Marque la casilla de arriba para autorizar el contacto. Sin ella no podemos responder.',
+        recebido: (n) => `Recibido, ${n}.`,
+        sucessoWhats: 'Una persona de nuestro equipo lee lo que usted envió y lo contacta por WhatsApp para agendar la conversación de diagnóstico.',
+        sucessoEmail: 'Una persona de nuestro equipo lee lo que usted envió y responde por correo para agendar la conversación de diagnóstico.',
+        sucessoConfirma: ' También recibe un correo confirmando que el pedido llegó.',
+        enviando: 'Enviando…', enviar: 'Enviar',
+        franqueza: {
+            'ate-50k': 'Con franqueza: con una facturación de hasta R$ 50 mil al mes, un sistema a medida probablemente costaría más que el problema. Una herramienta lista, como Bling u Omie, resuelve pedidos, stock y finanzas por una mensualidad. En la conversación indicamos cuál sirve para su caso, sin ninguna propuesta.',
+            '50k-150k': 'Con franqueza: con una facturación de entre R$ 50 mil y R$ 150 mil al mes, quizá todavía no sea hora de un sistema a medida, y una herramienta lista, como Bling u Omie, puede alcanzar. Si una tarea específica le come horas al equipo todas las semanas, la conversación sirve para ver si un proyecto chico se paga. Si no se paga, lo decimos.',
+        },
+    },
+};
+const T = TEXTOS[LINGUA];
 const menosMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // A origem do lead e a contagem moram no contagem.js. Se ele não carregar, a origem vira 'direto'.
@@ -73,8 +158,8 @@ function mostrarProgresso(feitas) {
     [...progresso.children].forEach((traco, i) => traco.classList.toggle('feita', i < feitas));
     const porcento = Math.round((feitas / TOTAL) * 100);
     progresso.setAttribute('aria-valuenow', String(porcento));
-    document.getElementById('progressoEtapa').textContent = feitas >= TOTAL ? 'Pronto' : `Etapa ${atual} de ${TOTAL}`;
-    document.getElementById('progressoFeito').textContent = `${porcento}% respondido`;
+    document.getElementById('progressoEtapa').textContent = feitas >= TOTAL ? T.pronto : T.etapa(atual, TOTAL);
+    document.getElementById('progressoFeito').textContent = T.respondido(porcento);
 }
 
 function irPara(n, { historico = true } = {}) {
@@ -109,7 +194,7 @@ document.querySelectorAll('.opcoes').forEach((grupo) => {
         const botao = e.target.closest('.opcao');
         if (!botao) return;
         grupo.querySelectorAll('.opcao').forEach((b) => b.setAttribute('aria-pressed', String(b === botao)));
-        escolhas[pergunta] = { valor: botao.dataset.valor, rotulo: botao.textContent.trim() };
+        escolhas[pergunta] = { valor: botao.dataset.valor, rotulo: botao.textContent.trim(), rotuloPt: botao.dataset.pt || botao.textContent.trim() };
         const erro = document.getElementById(`${pergunta}Error`);
         if (erro) erro.textContent = '';
         // Nas duas primeiras, o toque já leva para a próxima. No faturamento só marca, porque ainda tem a autorização.
@@ -123,11 +208,11 @@ document.querySelectorAll('.opcoes').forEach((grupo) => {
 const PISO_POR_SEMANA = { '5-15': 5, '15-40': 15, 'mais-40': 40 };
 const SEMANAS = 52;
 const HORAS_POR_MES = 160; // a mesma jornada da calculadora da página inicial
-const um = (v) => new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 }).format(v);
+const um = (v) => new Intl.NumberFormat(T.numeros, { maximumFractionDigits: 1 }).format(v);
 
 function mesesDeTrabalho(horas) {
     const meses = horas / HORAS_POR_MES;
-    return `${um(meses)} ${meses < 2 ? 'mês' : 'meses'}`;
+    return `${um(meses)} ${meses < 2 ? T.mes : T.meses}`;
 }
 
 function montarConta() {
@@ -141,17 +226,17 @@ function montarConta() {
     }
     caixa.hidden = false;
     if (tempo.valor === 'nao-sei') {
-        forte.textContent = 'Ainda sem número';
-        texto.textContent = 'Quase ninguém mede. Na conversa a gente mede junto com você, e esse é o primeiro número que vale ter.';
+        forte.textContent = T.semNumero;
+        texto.textContent = T.semNumeroTexto;
     } else if (tempo.valor === 'ate-5') {
         const horas = 5 * SEMANAS;
-        forte.textContent = `Até ${um(horas)} horas`;
-        texto.textContent = `Menos de 5 horas por semana, vezes ${SEMANAS} semanas. Pode chegar a ${mesesDeTrabalho(horas)} de uma pessoa trabalhando só nisso, contando ${HORAS_POR_MES} horas por mês.`;
+        forte.textContent = T.ate(um(horas));
+        texto.textContent = T.ateTexto(SEMANAS, mesesDeTrabalho(horas), HORAS_POR_MES);
     } else {
         const piso = PISO_POR_SEMANA[tempo.valor];
         const horas = piso * SEMANAS;
-        forte.textContent = `Pelo menos ${um(horas)} horas`;
-        texto.textContent = `${tempo.rotulo} por semana, vezes ${SEMANAS} semanas, contando pelo menor número da faixa. É o mesmo que ${mesesDeTrabalho(horas)} de uma pessoa trabalhando só nisso, a ${HORAS_POR_MES} horas por mês.`;
+        forte.textContent = T.peloMenos(um(horas));
+        texto.textContent = T.peloMenosTexto(tempo.rotulo, SEMANAS, mesesDeTrabalho(horas), HORAS_POR_MES);
     }
 }
 
@@ -174,16 +259,16 @@ function lerFormulario() {
 
 // Cada regra devolve a mensagem de erro, ou vazio quando o campo está certo.
 const REGRAS = {
-    nome: (d) => (d.nome.length >= 2 ? '' : 'Escreva seu nome. Pode ser só o primeiro.'),
-    empresa: (d) => (d.empresa.length >= 2 ? '' : 'Escreva o nome da empresa. Se ainda não tiver, vale o ramo, como "distribuidora de bebidas".'),
+    nome: (d) => (d.nome.length >= 2 ? '' : T.erroNome),
+    empresa: (d) => (d.empresa.length >= 2 ? '' : T.erroEmpresa),
     whatsapp: (d) => {
         const n = digitos(d.whatsapp);
-        if (!n && !d.email) return 'Deixe um WhatsApp ou um e-mail para a gente conseguir responder.';
-        if (n && (n.length < 10 || n.length > 11)) return 'Falta número. Coloque o DDD e o número, como (11) 98765-4321.';
+        if (!n && !d.email) return T.erroContato;
+        if (n && (n.length < 10 || n.length > 11)) return T.erroNumero;
         return '';
     },
-    email: (d) => (d.email && !EMAIL_VALIDO.test(d.email) ? 'Esse e-mail parece incompleto. Confira o @ e o final, como voce@empresa.com.br.' : ''),
-    consent: (d) => (d.consent ? '' : 'Marque a caixa acima para autorizar o contato. Sem ela a gente não pode responder.'),
+    email: (d) => (d.email && !EMAIL_VALIDO.test(d.email) ? T.erroEmail : ''),
+    consent: (d) => (d.consent ? '' : T.erroAceite),
 };
 
 const DA_ETAPA = { 4: ['nome', 'empresa', 'whatsapp', 'email'], 5: ['consent'] };
@@ -243,8 +328,9 @@ Object.keys(REGRAS).forEach((id) => {
 // O texto do campo gargalo: o que a pessoa escreveu e, embaixo, as escolhas das etapas 1 e 2.
 function gargaloComEscolhas(gargalo) {
     const linhas = [
-        escolhas.onde && `Onde mais perde tempo: ${escolhas.onde.rotulo}`,
-        escolhas.tempo && `Tempo por semana: ${escolhas.tempo.rotulo}`,
+        escolhas.onde && `Onde mais perde tempo: ${escolhas.onde.rotuloPt}`,
+        escolhas.tempo && `Tempo por semana: ${escolhas.tempo.rotuloPt}`,
+        LINGUA !== 'pt' && `Idioma do formulário: ${LINGUA === 'en' ? 'inglês' : 'espanhol'}`,
     ].filter(Boolean);
     const bloco = linhas.length ? ['Respostas do formulário do site', ...linhas].join('\n') : '';
     return [gargalo, bloco].filter(Boolean).join('\n\n');
@@ -257,7 +343,7 @@ function montarEmailReserva(d) {
         `Empresa: ${d.empresa}`,
         d.whatsapp && `WhatsApp: ${d.whatsapp}`,
         d.email && `E-mail: ${d.email}`,
-        escolhas.faturamento?.valor && `Faturamento: ${escolhas.faturamento.rotulo}`,
+        escolhas.faturamento?.valor && `Faturamento: ${escolhas.faturamento.rotuloPt}`,
         d.gargalo && `\n${d.gargalo}`,
     ].filter(Boolean);
     const assunto = `Conversa de diagnóstico: ${d.empresa}`;
@@ -265,18 +351,13 @@ function montarEmailReserva(d) {
 }
 
 // Regra da casa: abaixo de R$ 150 mil por mês, dizer com franqueza o que ele não precisa comprar.
-const FRANQUEZA = {
-    'ate-50k': 'Uma coisa com franqueza: com faturamento de até R$ 50 mil por mês, um sistema sob medida provavelmente custaria mais do que o problema. Uma ferramenta pronta, como o Bling ou o Omie, resolve pedido, estoque e financeiro por uma mensalidade. Na conversa a gente indica qual serve para o seu caso, sem proposta nenhuma.',
-    '50k-150k': 'Uma coisa com franqueza: com faturamento entre R$ 50 mil e R$ 150 mil por mês, talvez ainda não seja hora de sistema sob medida, e uma ferramenta pronta, como o Bling ou o Omie, pode bastar. Se uma tarefa específica come horas da equipe toda semana, a conversa serve para ver se um projeto pequeno se paga. Se não se pagar, a gente diz.',
-};
+const FRANQUEZA = T.franqueza;
 
 function mostrarSucesso(d) {
     const primeiroNome = d.nome.split(/\s+/)[0];
-    document.getElementById('formSucessoTitulo').textContent = `Recebido, ${primeiroNome}.`;
-    let texto = d.whatsapp
-        ? 'Uma pessoa da nossa equipe lê o que você mandou e chama você no WhatsApp para marcar a conversa de diagnóstico.'
-        : 'Uma pessoa da nossa equipe lê o que você mandou e responde por e-mail para marcar a conversa de diagnóstico.';
-    if (d.email) texto += ' Você também recebe um e-mail confirmando que o pedido chegou.';
+    document.getElementById('formSucessoTitulo').textContent = T.recebido(primeiroNome);
+    let texto = d.whatsapp ? T.sucessoWhats : T.sucessoEmail;
+    if (d.email) texto += T.sucessoConfirma;
     document.getElementById('formSucessoTexto').textContent = texto;
     const franqueza = document.getElementById('formFranqueza');
     franqueza.textContent = FRANQUEZA[d.faturamento] || '';
@@ -310,7 +391,7 @@ async function enviar() {
 
     botaoEnviar.disabled = true;
     botaoEnviar.setAttribute('aria-busy', 'true');
-    botaoEnviar.textContent = 'Enviando…';
+    botaoEnviar.textContent = T.enviando;
     // Internet ruim no navegador do Instagram não pode deixar o botão girando para sempre.
     const controle = new AbortController();
     const prazo = setTimeout(() => controle.abort(), 20000);
@@ -334,7 +415,7 @@ async function enviar() {
         clearTimeout(prazo);
         botaoEnviar.disabled = false;
         botaoEnviar.removeAttribute('aria-busy');
-        botaoEnviar.textContent = 'Enviar';
+        botaoEnviar.textContent = T.enviar;
     }
 }
 

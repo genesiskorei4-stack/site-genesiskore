@@ -67,7 +67,7 @@ Todo mundo fala de IA. Pouca gente sabe o que ela faz dentro da própria empresa
 1. **Entender a empresa.** Os processos e quem responde por cada um, o caminho do cliente, os sistemas em uso e exemplos reais de documentos. Uma tarefa de cada área é assistida, e a equipe mede uma semana de trabalho.
 2. **Onde a IA cabe.** Cada tarefa ganha um destino: IA de prateleira (Claude, ChatGPT, Gemini, o Copilot do Office), automação simples ou sistema sob medida. E a lista do que não comprar.
 3. **O kit pronto.** Skills do Claude (ou GPTs no ChatGPT), agentes, assistentes prontos por tarefa, as ferramentas recomendadas, conectores, plugins e APIs, a biblioteca de pedidos testados e as regras de uso seguro, dentro da LGPD.
-4. **A apresentação.** O que foi montado, uma tarefa feita ao vivo, a economia em horas e em dinheiro e o comparativo de custo.
+4. **A apresentação.** O que foi montado, uma tarefa feita ao vivo, e a economia em horas e em dinheiro.
 5. **A aula.** Duas horas ao vivo com a equipe, com módulos base e o módulo da operação da empresa.
 6. **O retorno.** Trinta dias depois, para medir o que pegou.
 

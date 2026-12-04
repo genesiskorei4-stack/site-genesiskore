@@ -26,7 +26,7 @@ What is usually missing is not a tool. The AI does not know the company, and the
 - **Understand the company.** A short written request, a ninety-minute conversation with the owner and a shorter one with up to two people from the team. Then we watch one task from each area being done, and the team writes down for a week how long the tasks take.
 - **Where AI fits.** Each task gets a destination: off-the-shelf AI solves it, a simple automation solves it, or it calls for a custom system. You get the map, ranked by hours saved for the effort, and the list of what not to buy.
 - **The AI ready to use.** Our team builds the AI kit in your company's account (skills, agents, assistants and connectors) and tests each piece on real tasks.
-- **The presentation.** One hour with you and your partner: what was built, one of your tasks done live, the savings in hours and in money and the cost comparison.
+- **The presentation.** One hour with you and your partner: what was built, one of your tasks done live, and the savings in hours and in money.
 - **The class.** Two hours live with you and the team, recorded, using the kit on that week's work.
 - **The follow-up.** Thirty days later, one hour to measure what was used and adjust what did not stick.
 

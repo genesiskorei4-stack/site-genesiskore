@@ -55,7 +55,7 @@ Si el problema es no saber si la empresa está ganando dinero, lo que correspond
 
 ## Lo que ya está en operación
 
-**AUTH**, autenticación de piezas de lujo. La empresa entera en un sistema, con una puerta para el equipo y otra para que la tienda y el cliente sigan cada pieza. El certificado sale con código QR, y AUTH divulga un 500% más de capacidad de evaluación sin contratar más gente. El sistema se prueba solo cada 5 minutos. El caso completo está en [AUTH](https://genesiskore.com/cases/auth/) (en portugués).
+**AUTH**, autenticación de piezas de lujo. La empresa entera en un sistema, con una puerta para el equipo y otra para que la tienda y el cliente sigan cada pieza. El certificado sale con código QR, y AUTH divulga un 500% más de capacidad de evaluación sin contratar más gente. El sistema se prueba solo cada 5 minutos. El caso completo está en [AUTH](/es/caso-auth/).
 
 > "GenesisKore hizo nuestros procesos en AUTH mucho más rápidos, completos y seguros." Theodoro Janz, fundador de AUTH (traducido del portugués).
 
@@ -98,4 +98,4 @@ Por la pregunta correcta. Si el trabajo se repite todos los días de la misma ma
 
 La conversación de diagnóstico no cuesta nada. Cuéntenos dónde se traba su operación y una persona del equipo lo contacta.
 
-[Quiero conversar](/es/contacto/)
+[Quiero conversar](/es/conversar/)

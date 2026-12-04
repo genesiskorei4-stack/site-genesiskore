@@ -66,20 +66,21 @@ LINGUAS = ('pt', 'en', 'es')
 HTML_LANG = {'pt': 'pt-BR', 'en': 'en', 'es': 'es'}
 OG_LOCALE = {'pt': 'pt_BR', 'en': 'en_US', 'es': 'es_ES'}
 INICIO = {'pt': '/', 'en': '/en/', 'es': '/es/'}
-CONVERSAR = {'pt': '/conversar/', 'en': '/contact/', 'es': '/es/contacto/'}
+CONVERSAR = {'pt': '/conversar/', 'en': '/en/talk/', 'es': '/es/conversar/'}
 NOME_LINGUA = {'pt': 'Português', 'en': 'English', 'es': 'Español'}
 ROTULO_IDIOMA = {'pt': 'Idioma', 'en': 'Language', 'es': 'Idioma'}
 MESES = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
          'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']}
 TEXTO = {
-    'pt': {'inicio': 'Início', 'md': 'Versão em Markdown para agentes de IA', 'fixa': 'Quero meu diagnóstico', 'pais': 'Brasil'},
-    'en': {'inicio': 'Home', 'md': 'Markdown version for AI agents', 'fixa': 'Talk to us', 'pais': 'Brazil'},
-    'es': {'inicio': 'Inicio', 'md': 'Versión en Markdown para agentes de IA', 'fixa': 'Quiero conversar', 'pais': 'Brasil'},
+    'pt': {'inicio': 'Início', 'md': 'Versão em Markdown para agentes de IA', 'fixa': 'Quero meu diagnóstico', 'pais': 'Brasil', 'leia': 'Leia também'},
+    'en': {'inicio': 'Home', 'md': 'Markdown version for AI agents', 'fixa': 'Talk to us', 'pais': 'Brazil', 'leia': 'Read also'},
+    'es': {'inicio': 'Inicio', 'md': 'Versión en Markdown para agentes de IA', 'fixa': 'Quiero conversar', 'pais': 'Brasil', 'leia': 'Lea también'},
 }
 # Páginas escritas à mão que são a mesma em dois idiomas. As geradas dizem de quem são tradução no cabeçalho
 # do Markdown (`original: <pasta em português>`, ou `original: inicio` para a página de entrada do idioma).
 PARES_A_MAO = {'consultoria': {'en': '/management-consulting/'}, 'sobre': {'en': '/about/'},
-               'contato': {'en': '/contact/'}, 'privacidade': {'en': '/privacy/'}}
+               'contato': {'en': '/contact/'}, 'privacidade': {'en': '/privacy/'},
+               'conversar': {'en': '/en/talk/', 'es': '/es/conversar/'}}
 
 
 def atualizado_em(data, lingua):
@@ -105,10 +106,18 @@ COLUNAS = {
            ('Contato', REDES)],
     'en': [('Pages', [('/en/', 'Home'), ('/en/custom-systems/', 'Custom systems'), ('/management-consulting/', 'Management consulting'),
                       ('/en/ai-consulting/', 'AI Consulting'), ('/about/', 'About'), ('/contact/', 'Contact'), ('/privacy/', 'Privacy')]),
+           ('By industry', [('/en/systems-for-distributors/', 'Distributors and wholesale'), ('/en/automation-for-professional-firms/', 'Professional firms'),
+                            ('/en/systems-for-retail/', 'Retail'), ('/en/systems-for-manufacturers/', 'Manufacturers'),
+                            ('/en/systems-for-real-estate-agencies/', 'Real estate agencies'), ('/en/systems-for-agencies/', 'Agencies and events'),
+                            ('/en/systems-for-schools/', 'Schools and courses'), ('/en/for-startups/', 'Startups')]),
            ('Contact', REDES)],
     'es': [('Páginas', [('/es/', 'Inicio'), ('/es/sistemas-a-medida/', 'Sistemas a medida'), ('/es/consultoria/', 'Consultoría de gestión'),
                         ('/es/consultoria-de-ia/', 'Consultoría de IA'), ('/es/sobre/', 'Quiénes somos'), ('/es/contacto/', 'Contacto'),
                         ('/es/privacidad/', 'Privacidad')]),
+           ('Por sector', [('/es/sistema-para-distribuidoras/', 'Distribuidoras y mayoristas'), ('/es/automatizacion-para-estudios/', 'Estudios profesionales'),
+                           ('/es/sistema-para-comercios/', 'Comercios'), ('/es/sistema-para-industrias/', 'Industrias'),
+                           ('/es/sistema-para-inmobiliarias/', 'Inmobiliarias'), ('/es/sistema-para-agencias/', 'Agencias y eventos'),
+                           ('/es/sistema-para-escuelas/', 'Escuelas y cursos'), ('/es/para-startups/', 'Startups')]),
            ('Contacto', REDES)],
 }
 RODAPE_FIM = {
@@ -404,14 +413,20 @@ RELACIONADAS = {
 }
 
 
-def leia_tambem(pasta):
+def leia_tambem(pasta, lingua='pt', original=None, grupos=None):
+    """As vizinhas da página. Numa tradução, as vizinhas da original que existem no mesmo idioma."""
     itens = []
-    for vizinha in RELACIONADAS.get(pasta, []):
-        dados, _ = cabecalho(ler(os.path.join(vizinha, 'index.md')))
-        itens.append(f'            <li><a href="/{vizinha}/">{html.escape(dados.get("trilha", vizinha))}</a></li>')
+    for vizinha in RELACIONADAS.get(original or pasta, []):
+        endereco = f'/{vizinha}/' if lingua == 'pt' else (grupos or {}).get(vizinha, {}).get(lingua)
+        fonte = os.path.join(RAIZ, (endereco or '').strip('/'), 'index.md')
+        if not endereco or not os.path.isfile(fonte):
+            continue
+        dados, _ = cabecalho(open(fonte, encoding='utf-8').read())
+        if dados.get('trilha'):
+            itens.append(f'            <li><a href="{endereco}">{html.escape(dados["trilha"])}</a></li>')
     if not itens:
         return ''
-    return '\n        <h2>Leia também</h2>\n        <ul class="leia-tambem">\n' + '\n'.join(itens) + '\n        </ul>'
+    return f'\n        <h2>{TEXTO[lingua]["leia"]}</h2>\n        <ul class="leia-tambem">\n' + '\n'.join(itens) + '\n        </ul>'
 
 
 def montar(pasta, md, estilo, grupos=None):
@@ -420,6 +435,13 @@ def montar(pasta, md, estilo, grupos=None):
     lingua = dados.get('lingua', 'pt')
     txt = TEXTO[lingua]
     idiomas = idiomas_de(f'/{pasta}/', grupos)
+    if dados.get('original') and dados['original'] != 'inicio' and not dados.get('tipo_pagina'):
+        # O tipo da página (Article nos guias) vem da original, para a tradução não precisar repetir.
+        fonte_pt = os.path.join(RAIZ, dados['original'], 'index.md')
+        if os.path.isfile(fonte_pt):
+            tipo = cabecalho(open(fonte_pt, encoding='utf-8').read())[0].get('tipo_pagina')
+            if tipo:
+                dados['tipo_pagina'] = tipo
     partes = blocos(corpo)
     h1 = next(c for t, c in partes if t == 'h1')
 
@@ -444,7 +466,7 @@ def montar(pasta, md, estilo, grupos=None):
             else:
                 corpo_html.append(f'\n        <{t}>{em_linha(c)}</{t}>')
         elif t == 'p':
-            botao = re.fullmatch(r'\[([^\]]+)\]\((/conversar/[^)]*|/contact/|/es/contacto/)\)', c)
+            botao = re.fullmatch(r'\[([^\]]+)\]\((/conversar/[^)]*|/en/talk/[^)]*|/es/conversar/[^)]*)\)', c)
             if botao:
                 corpo_html.append(f'        <a class="botao" href="{html.escape(botao.group(2))}">{html.escape(botao.group(1))}</a>')
             else:
@@ -459,7 +481,7 @@ def montar(pasta, md, estilo, grupos=None):
         else:
             itens = '\n'.join(f'            <li>{em_linha(i)}</li>' for i in c)
             corpo_html.append(f'        <{t}>\n{itens}\n        </{t}>')
-    corpo_html.append(leia_tambem(pasta))
+    corpo_html.append(leia_tambem(pasta, lingua, dados.get('original'), grupos))
     atualizado = dados.get('atualizado', '')
     if atualizado:
         corpo_html.insert(2, f'        <p class="suave">{atualizado_em(atualizado, lingua)}</p>')
@@ -579,6 +601,23 @@ def sitemap(lastmods):
             + '\n'.join(entradas) + '\n</urlset>\n')
 
 
+def llms_idiomas(texto):
+    """Refaz a seção "English and Spanish" do llms.txt com toda página traduzida que existe."""
+    nomes = {'en': 'English', 'es': 'Español'}
+    fixas = {'en': [('/management-consulting/', 'Management consulting'), ('/about/', 'About'), ('/contact/', 'Contact'),
+                    ('/privacy/', 'Privacy'), ('/en/talk/', 'Diagnosis form')],
+             'es': [('/es/conversar/', 'Formulario de diagnóstico')]}
+    linhas = ['## English and Spanish', '',
+              'Every page exists in three languages. Portuguese is the original. GenesisKore works with companies in Brazil only.', '']
+    for l in ('en', 'es'):
+        itens = [(f'/{p}/', d.get('trilha', p)) for p, d in pastas_geradas() if d.get('lingua') == l] + fixas[l]
+        linhas.append(f'- {nomes[l]}: ' + ' · '.join(f'[{t}]({BASE[:-1]}{h})' for h, t in itens))
+    bloco = '\n'.join(linhas) + '\n'
+    if '## English and Spanish' not in texto:
+        raise SystemExit('llms.txt: falta a seção "## English and Spanish"')
+    return re.sub(r'## English and Spanish\n.*?(?=\n## |\Z)', lambda m: bloco, texto, flags=re.S)
+
+
 def main():
     conferir = '--conferir' in sys.argv
     estilo = re.search(r'<style>(.*?)</style>', ler('consultoria/index.html'), re.S).group(1)
@@ -593,6 +632,7 @@ def main():
     for pagina in MOLDE_A_MAO:
         rel = pagina if pagina.endswith('.html') else os.path.join(pagina, 'index.html')
         gravar(rel, vestir(ler(rel), estilo, trocar_estilo=pagina != 'consultoria', idiomas=idiomas_de(f'/{pagina}/', grupos)), conferir, mudados)
+    gravar('llms.txt', llms_idiomas(ler('llms.txt')), conferir, mudados)
     gravar('sitemap.xml', sitemap(lastmods), conferir, mudados)
     if conferir:
         print('Desatualizado: ' + ', '.join(mudados) if mudados else 'Tudo gerado está em dia.')

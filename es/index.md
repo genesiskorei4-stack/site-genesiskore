@@ -67,10 +67,28 @@ Depende de lo que se va a hacer, y por eso el plazo viene escrito en la propuest
 Entonces lo decimos. Si la herramienta que usted ya paga alcanza, sale del diagnóstico sabiéndolo, sin ninguna propuesta.
 
 ### ¿Todo el sitio está en español?
-Las páginas principales, sí: esta, [Sistemas a medida](/es/sistemas-a-medida/), [Consultoría de IA](/es/consultoria-de-ia/), [Consultoría de gestión](/es/consultoria/), [Quiénes somos](/es/sobre/), [Contacto](/es/contacto/) y [Privacidad](/es/privacidad/). Las páginas de cada sector, los casos de clientes y las guías están por ahora en portugués, en [genesiskore.com](https://genesiskore.com/).
+Sí. Todas las páginas existen en español, portugués e inglés: los servicios, las páginas de cada sector, los casos de clientes, las guías y el formulario de diagnóstico. Use los enlaces PT, EN y ES en la parte superior de cualquier página para cambiar.
+
+## ¿Cuál es su sector?
+
+- [Distribuidoras y mayoristas](/es/sistema-para-distribuidoras/)
+- [Estudios profesionales](/es/automatizacion-para-estudios/)
+- [Comercios](/es/sistema-para-comercios/)
+- [Industrias](/es/sistema-para-industrias/)
+- [Inmobiliarias](/es/sistema-para-inmobiliarias/)
+- [Agencias y eventos](/es/sistema-para-agencias/)
+- [Escuelas y cursos](/es/sistema-para-escuelas/)
+- [Startups](/es/para-startups/)
+
+## Casos de clientes
+
+- [AUTH, autenticación de piezas de lujo](/es/caso-auth/)
+- [Fazenda CCA, agro y ganadería](/es/caso-fazenda-cca/)
+- [Rastro, logística y flotas](/es/caso-rastro/)
+- [GMF, imprenta y comunicación visual](/es/caso-gmf/)
 
 ## ¿Quiere conversar?
 
 Cuéntenos qué le quita más tiempo a su equipo. La conversación no cuesta nada.
 
-[Quiero conversar](/es/contacto/)
+[Quiero conversar](/es/conversar/)

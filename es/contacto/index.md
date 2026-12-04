@@ -11,7 +11,7 @@ atualizado: 2026-12-04
 
 # Contacto
 
-La forma más rápida de hablar con nosotros es el [formulario de diagnóstico](https://genesiskore.com/conversar/). Lleva dos minutos: usted cuenta qué es lo que más tiempo le quita a su equipo, y una persona nuestra lo lee y lo contacta por WhatsApp para agendar la conversación. La conversación no cuesta nada. El formulario está en portugués, y la conversación puede ser en portugués, inglés o español.
+La forma más rápida de hablar con nosotros es el [formulario de diagnóstico](/es/conversar/). Lleva dos minutos: usted cuenta qué es lo que más tiempo le quita a su equipo, y una persona nuestra lo lee y lo contacta por WhatsApp para agendar la conversación. La conversación no cuesta nada. El formulario y la conversación pueden ser en español, portugués o inglés.
 
 ## Otros canales
 

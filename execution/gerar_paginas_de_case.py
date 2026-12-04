@@ -4,7 +4,8 @@ Uso: python3 execution/gerar_paginas_de_case.py   (rodar de novo sempre que o te
 import re, json, os, html, sys
 # O topo, o rodapé e as fontes da identidade nova vêm do mesmo molde das outras páginas internas (25/11/2026).
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gerar_paginas import topo, rodape, PRELOAD
+from gerar_paginas import topo, rodape, PRELOAD, idiomas_de, alternativos, versoes
+GRUPOS=versoes()  # as traduções de cada página, para o hreflang e o seletor PT/EN/ES
 t=open('index.html',encoding='utf-8').read()
 estilo=re.search(r'<style>.*?</style>',open('consultoria/index.html',encoding='utf-8').read(),re.S).group(0)
 limpa=lambda s: re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',s)).strip()
@@ -55,6 +56,7 @@ for cid,(slug,nome,tit) in CASES.items():
     antes,fez=limpa(hist[0][1]),limpa(hist[1][1])
     itens=[(limpa(a),limpa(b)) for a,b in re.findall(r'<li><strong>(.*?)</strong>(.*?)</li>',art,re.S)]
     U=f'https://genesiskore.com/cases/{slug}/'
+    idi=idiomas_de(f'/cases/{slug}/', GRUPOS)
     desc=DESCRICAO[cid]
     ld={"@context":"https://schema.org","@graph":[
       {"@type":["Organization","ProfessionalService"],"@id":"https://genesiskore.com/#organizacao","name":"GenesisKore","alternateName":"Genesis Kore","url":"https://genesiskore.com/","logo":"https://genesiskore.com/logo.png","foundingDate":"2025-08","email":"contato@genesiskore.com","address":{"@type":"PostalAddress","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"sameAs":["https://www.instagram.com/genesiskore/","https://www.tiktok.com/@genesiskore","https://www.linkedin.com/company/genesiskore"]},
@@ -181,7 +183,7 @@ for cid,(slug,nome,tit) in CASES.items():
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <meta name="theme-color" content="#120A8F">
     <link rel="canonical" href="{U}">
-    <link rel="alternate" type="text/markdown" href="{U}index.md" title="Versão em Markdown para agentes de IA">
+{alternativos(idi)}    <link rel="alternate" type="text/markdown" href="{U}index.md" title="Versão em Markdown para agentes de IA">
     <meta property="og:type" content="article">
     <meta property="og:url" content="{U}">
     <meta property="og:locale" content="pt_BR">
@@ -198,7 +200,7 @@ for cid,(slug,nome,tit) in CASES.items():
     {estilo}
 </head>
 <body>
-{topo()}
+{topo('pt', '/conversar/', idi)}
     <main id="conteudo">
         <p class="etiqueta">Case · {setor}</p>
         <h1>{h3}</h1>
@@ -224,7 +226,7 @@ for cid,(slug,nome,tit) in CASES.items():
         <h2>Outros projetos</h2>
         <p>{outros}</p>
     </main>
-{rodape()}
+{rodape('pt', idi)}
     <script src="/contagem.js" defer></script>{auto}
     <a class="conversa-fixa" href="/conversar/">Quero meu diagnóstico</a>
 </body>

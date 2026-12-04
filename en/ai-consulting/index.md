@@ -15,7 +15,7 @@ atualizado: 2026-12-04
 
 # AI Consulting for your business
 
-AI Consulting is the main product of GenesisKore Management Consulting. Our team maps how your company works, checks it by watching the work being done, and shows where artificial intelligence fits best in the operation. You get the skills, agents, tools and connectors that make sense for your business, already set up. Before the class with your team, a presentation shows everything that was built, how much time and money it gives back and what it costs to keep. It usually takes three weeks.
+AI Consulting is the main product of GenesisKore Management Consulting. Our team maps how your company works, checks it by watching the work being done, and shows where artificial intelligence fits best in the operation. You get the skills, agents, tools and connectors that make sense for your business, already set up. Before the class with your team, a presentation shows everything that was built, how much time and money it gives back. It usually takes three weeks.
 
 ## The problem
 
@@ -28,7 +28,7 @@ The scene is common. The owner opened ChatGPT, asked for a quote, got a generic 
 1. **Understand the company.** A short written request, a ninety-minute conversation with the owner and a shorter one with up to two people from the team. Then we watch one task from each area being done, and the team writes down for a week how long the tasks take today. You get a picture of the work that repeats, with the hours measured.
 2. **Where AI fits.** Each task gets a destination. Off-the-shelf AI solves it (Claude, ChatGPT, Gemini, Microsoft Copilot or the AI that already comes with the system you use), a simple automation solves it, or the task calls for a custom system. Each one comes with the recommended tool, the subscription cost per month and the hours it should give back. You get the map, ranked by hours saved for the effort, and the list of what not to buy.
 3. **The AI ready to use.** The GenesisKore team builds the AI kit in your company's account and tests each piece on real tasks.
-4. **The presentation.** A one-hour meeting with you and your partner. It shows where AI fits, what was built, one of your tasks done live, the savings and the cost comparison.
+4. **The presentation.** A one-hour meeting with you and your partner. It shows where AI fits, what was built, one of your tasks done live and the savings.
 5. **The class.** Two hours live with you and the team, recorded, using the kit on that week's work.
 6. **The follow-up.** Thirty days later, one hour to measure what was used, adjust what did not stick and show the next step.
 
@@ -64,13 +64,9 @@ So each task on the map has three proofs: what was said in the conversation, wha
 - **The request library.** The requests (the prompts) that worked on real tasks, ready to copy.
 - **The safe-use rules.** What not to paste into the AI, the company account instead of a personal one and how to check the answer before sending it out. Within the LGPD, the Brazilian data protection law.
 
-## The savings and the cost, on the same screen
+## The savings
 
-The presentation ends with two calculations.
-
-**The savings.** How many hours per month the kit gives back, task by task, and how much that is worth in money at the hourly cost you provide. The time before is the one measured in your company. The time after comes from the test with a real case of yours. At the 30-day follow-up the calculation is redone with actual use.
-
-**The comparison.** On one side, what it costs per year to use everything that was recommended on your own: the subscriptions per person, the paid connectors and your team's hours to maintain it. On the other, what a custom system doing the same work would cost. Tool prices are the public ones, with the date and the page they came from. If the tools come out cheaper for a company your size, that is what the screen will say.
+The presentation ends with the savings calculation. How many hours per month the kit gives back, task by task, and how much that is worth in money at the hourly cost you provide. The time before is the one measured in your company. The time after comes from the test with a real case of yours. At the 30-day follow-up the calculation is redone with actual use.
 
 ## The class
 
@@ -147,4 +143,4 @@ Usually three weeks, and the timeline of the chosen option comes written in the 
 
 The first conversation costs nothing. Tell us which tasks take up your team's time and someone from GenesisKore will reach out. We work with companies anywhere in Brazil, in Portuguese, English or Spanish.
 
-[Talk to us](/contact/)
+[Talk to us](/en/talk/)

@@ -67,10 +67,28 @@ It depends on what will be built, so the timeline comes written in the proposal,
 Then we say so. If the tool you already pay for handles it, you leave the diagnosis knowing that, with no proposal at all.
 
 ### Is the whole site available in English?
-The main pages are: this one, [Custom systems](/en/custom-systems/), [AI Consulting](/en/ai-consulting/), [Management consulting](/management-consulting/), [About](/about/), [Contact](/contact/) and [Privacy](/privacy/). The pages for each industry, the client cases and the guides are in Portuguese for now, at [genesiskore.com](https://genesiskore.com/).
+Yes. Every page exists in English, Portuguese and Spanish: the services, the pages for each industry, the client cases, the guides and the diagnosis form. Use the PT, EN and ES links at the top of any page to switch.
+
+## Which is your industry?
+
+- [Distributors and wholesale](/en/systems-for-distributors/)
+- [Professional firms](/en/automation-for-professional-firms/)
+- [Retail](/en/systems-for-retail/)
+- [Manufacturers](/en/systems-for-manufacturers/)
+- [Real estate agencies](/en/systems-for-real-estate-agencies/)
+- [Agencies and events](/en/systems-for-agencies/)
+- [Schools and courses](/en/systems-for-schools/)
+- [Startups](/en/for-startups/)
+
+## Client cases
+
+- [AUTH, authentication of luxury goods](/en/case-auth/)
+- [Fazenda CCA, farming and cattle](/en/case-fazenda-cca/)
+- [Rastro, logistics and fleets](/en/case-rastro/)
+- [GMF, printing and visual communication](/en/case-gmf/)
 
 ## Want to talk?
 
 Tell us what takes up most of your team's time. The conversation costs nothing.
 
-[Talk to us](/contact/)
+[Talk to us](/en/talk/)

@@ -643,6 +643,28 @@ h3 {
     text-underline-offset: 6px;
 }
 
+/* No formulário de diagnóstico o seletor aparece sempre, entre a marca e o link de voltar. */
+.idiomas.idiomas-conversa {
+    display: flex;
+    margin-left: auto;
+    margin-right: 12px;
+    color: #fff;
+}
+
+.idiomas.idiomas-conversa a {
+    color: inherit;
+}
+
+.conversa-topo .conversa-sair {
+    white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+    .conversa-topo .marca span {
+        display: none;
+    }
+}
+
 .menu-celular .idiomas-cel {
     display: flex;
     gap: 8px;

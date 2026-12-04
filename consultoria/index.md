@@ -17,7 +17,7 @@ Para empresas a partir de uns R$ 150 mil de faturamento por mês, em distribuiç
 
 “Todo mundo fala de IA. Eu não sei o que ela faria aqui dentro.”
 
-O que você recebe O mapa de onde a IA cabe na sua operação, e do que pede automação ou sistema. A IA configurada com o jeito da empresa (skills, agentes, assistentes prontos, conectores, uma biblioteca de pedidos e as regras de uso seguro), uma apresentação com a economia em horas e em dinheiro e o comparativo de custo, uma aula ao vivo com a equipe e um retorno 30 dias depois. Com Claude, ChatGPT, Gemini ou Copilot. Em geral, três semanas.
+O que você recebe O mapa de onde a IA cabe na sua operação, e do que pede automação ou sistema. A IA configurada com o jeito da empresa (skills, agentes, assistentes prontos, conectores, uma biblioteca de pedidos e as regras de uso seguro), uma apresentação com a economia em horas e em dinheiro, uma aula ao vivo com a equipe e um retorno 30 dias depois. Com Claude, ChatGPT, Gemini ou Copilot. Em geral, três semanas.
 
 [As seis etapas e o que você recebe, em detalhe](https://genesiskore.com/consultoria-de-ia/)
 

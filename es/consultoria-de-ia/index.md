@@ -15,7 +15,7 @@ atualizado: 2026-12-04
 
 # Consultoría de IA para su negocio
 
-La Consultoría de IA es el producto principal de la Consultoría de gestión de GenesisKore. El equipo releva cómo trabaja su empresa, lo comprueba viendo el trabajo en marcha y muestra dónde la inteligencia artificial cabe mejor en la operación. Usted recibe las skills, los agentes, las herramientas y los conectores que tienen sentido para su negocio, ya configurados. Antes de la clase con el equipo, una presentación muestra todo lo que se armó, cuánto tiempo y dinero devuelve y cuánto cuesta mantenerlo. En general, lleva tres semanas.
+La Consultoría de IA es el producto principal de la Consultoría de gestión de GenesisKore. El equipo releva cómo trabaja su empresa, lo comprueba viendo el trabajo en marcha y muestra dónde la inteligencia artificial cabe mejor en la operación. Usted recibe las skills, los agentes, las herramientas y los conectores que tienen sentido para su negocio, ya configurados. Antes de la clase con el equipo, una presentación muestra todo lo que se armó, cuánto tiempo y dinero devuelve. En general, lleva tres semanas.
 
 ## El problema
 
@@ -28,7 +28,7 @@ La escena es común. El dueño abrió ChatGPT, pidió un presupuesto, recibió u
 1. **Entender la empresa.** Un pedido corto por escrito, una conversación de una hora y media con el dueño y otra, más corta, con hasta dos personas del equipo. Después miramos cómo se hace una tarea de cada área, y el equipo anota durante una semana cuánto tiempo llevan hoy las tareas. Usted recibe el retrato del trabajo que se repite, con las horas medidas.
 2. **Dónde cabe la IA.** Cada tarea recibe un destino. La resuelve la IA lista para usar (Claude, ChatGPT, Gemini, el Copilot de Office o la IA que ya viene en el sistema que ustedes usan), la resuelve una automatización simple, o la tarea pide un sistema a medida. Cada una viene con la herramienta indicada, el costo de la suscripción por mes y las horas que debería devolver. Usted recibe el mapa, en orden de horas ahorradas por esfuerzo, y la lista de lo que no hay que comprar.
 3. **La IA lista para usar.** El equipo de GenesisKore arma el kit de IA en la cuenta de su empresa y prueba cada pieza en las tareas reales.
-4. **La presentación.** Una reunión de una hora con usted y su socio. Muestra dónde cabe la IA, lo que se armó, una tarea suya hecha en vivo, el ahorro y el comparativo de costo.
+4. **La presentación.** Una reunión de una hora con usted y su socio. Muestra dónde cabe la IA, lo que se armó, una tarea suya hecha en vivo y el ahorro.
 5. **La clase.** Dos horas en vivo con usted y el equipo, grabadas, usando el kit en el trabajo de esa semana.
 6. **El seguimiento.** Treinta días después, una hora para medir lo que se usó, ajustar lo que no prendió y mostrar el próximo paso.
 
@@ -64,13 +64,9 @@ Por eso cada tarea del mapa tiene tres pruebas: lo que se dijo en la conversaci�
 - **La biblioteca de pedidos.** Los pedidos (los prompts) que funcionaron en las tareas reales, listos para copiar.
 - **Las reglas de uso seguro.** Qué no pegar en la IA, la cuenta de la empresa en lugar de la personal y cómo revisar la respuesta antes de mandarla afuera. Dentro de la LGPD, la ley brasileña de protección de datos.
 
-## El ahorro y el costo, en la misma pantalla
+## El ahorro
 
-La presentación termina con dos cuentas.
-
-**El ahorro.** Cuántas horas por mes devuelve el kit, tarea por tarea, y cuánto vale eso en dinero según el costo de la hora que usted informe. El tiempo de antes es el medido en su empresa. El de después es el de la prueba con un caso real suyo. En el seguimiento de 30 días la cuenta se rehace con el uso de verdad.
-
-**El comparativo.** De un lado, cuánto cuesta por año usar por cuenta propia todo lo recomendado: las suscripciones por persona, los conectores pagos y las horas de su equipo para mantenerlo. Del otro, cuánto costaría un sistema a medida haciendo el mismo trabajo. Los precios de las herramientas son los públicos, con la fecha y la página de donde salieron. Si las herramientas salen más baratas para el tamaño de su empresa, eso es lo que va a decir la pantalla.
+La presentación termina con la cuenta del ahorro. Cuántas horas por mes devuelve el kit, tarea por tarea, y cuánto vale eso en dinero según el costo de la hora que usted informe. El tiempo de antes es el medido en su empresa. El de después es el de la prueba con un caso real suyo. En el seguimiento de 30 días la cuenta se rehace con el uso de verdad.
 
 ## La clase
 
@@ -147,4 +143,4 @@ En general, tres semanas, y el plazo de la opción elegida viene escrito en la p
 
 La primera conversación no cuesta nada. Cuéntenos qué tareas le quitan tiempo al equipo y una persona de GenesisKore lo contacta. Atendemos empresas en todo Brasil, en portugués, inglés o español.
 
-[Quiero conversar](/es/contacto/)
+[Quiero conversar](/es/conversar/)

@@ -12,11 +12,36 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sobre/"/>
   </url>
-  <url><loc>https://genesiskore.com/automacao-de-processos/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/automacao-para-escritorio/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/bling-omie-ou-sistema-sob-medida/</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://genesiskore.com/cobranca-automatica/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/como-escolher-empresa-de-software-sob-medida/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/automacao-de-processos/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/automacao-de-processos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/process-automation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/automatizacion-de-procesos/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/automacao-para-escritorio/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/automacao-para-escritorio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automation-for-professional-firms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/automatizacion-para-estudios/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/bling-omie-ou-sistema-sob-medida/</loc><lastmod>2026-10-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/bling-omie-ou-sistema-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/off-the-shelf-erp-or-custom-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/erp-enlatado-o-sistema-a-medida/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/cobranca-automatica/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cobranca-automatica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automated-collections/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/cobranza-automatica/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/como-escolher-empresa-de-software-sob-medida/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/como-escolher-empresa-de-software-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/how-to-choose-a-custom-software-company/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/como-elegir-empresa-de-software-a-medida/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/consultoria/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/consultoria/"/>
@@ -29,7 +54,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/ai-consulting/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/consultoria-de-ia/"/>
   </url>
-  <url><loc>https://genesiskore.com/consultoria-financeira/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/consultoria-financeira/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/consultoria-financeira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/financial-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/consultoria-financiera/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/contact/</loc><lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/contato/"/>
@@ -42,31 +72,66 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/contacto/"/>
   </url>
-  <url><loc>https://genesiskore.com/conversar/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/documento-automatico/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/dre-gerencial-para-distribuidora/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/conversar/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/conversar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/talk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/conversar/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/documento-automatico/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/documento-automatico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automated-documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/documento-automatico/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/dre-gerencial-para-distribuidora/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/dre-gerencial-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/management-income-statement-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/estado-de-resultados-para-distribuidoras/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/en/</loc><lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/"/>
   </url>
-  <url><loc>https://genesiskore.com/erp-sob-medida-para-distribuidora/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/erp-sob-medida-para-distribuidora/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/erp-sob-medida-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/custom-erp-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/erp-a-medida-para-distribuidoras/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/es/</loc><lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/"/>
   </url>
-  <url><loc>https://genesiskore.com/ficha-de-cliente-para-joalheria/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/lucro-por-produto/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/ficha-de-cliente-para-joalheria/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/ficha-de-cliente-para-joalheria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/client-records-for-jewelers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/ficha-de-cliente-para-joyerias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/lucro-por-produto/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/lucro-por-produto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/profit-per-product/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/ganancia-por-producto/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/management-consulting/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/consultoria/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/management-consulting/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/consultoria/"/>
   </url>
-  <url><loc>https://genesiskore.com/para-startups/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/para-startups/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/para-startups/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/for-startups/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/para-startups/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/privacidade/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/privacidade/"/>
@@ -79,16 +144,66 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/privacidad/"/>
   </url>
-  <url><loc>https://genesiskore.com/quanto-custa-um-sistema-sob-medida/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-de-pedidos-b2b/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-agencia/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-distribuidora/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-distribuidora-de-alimentos/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-escola/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-imobiliaria/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-industria/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-substituir-planilhas/</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://genesiskore.com/sistema-para-varejo/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/quanto-custa-um-sistema-sob-medida/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/quanto-custa-um-sistema-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/custom-system-cost/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/cuanto-cuesta-un-sistema-a-medida/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-de-pedidos-b2b/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-de-pedidos-b2b/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/b2b-ordering-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-de-pedidos-b2b/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-agencia/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-agencia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-agencias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-distribuidora/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-distribuidoras/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-distribuidora-de-alimentos/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-distribuidora-de-alimentos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-food-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-distribuidoras-de-alimentos/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-escola/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-escola/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-schools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-escuelas/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-imobiliaria/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-real-estate-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-inmobiliarias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-industria/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-industria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-industrias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-substituir-planilhas/</loc><lastmod>2026-10-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-substituir-planilhas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/replace-spreadsheets-with-a-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-reemplazar-planillas/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/sistema-para-varejo/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-varejo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-retail/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-comercios/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/sistemas-sob-medida/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistemas-sob-medida/"/>
@@ -101,10 +216,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/about/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sobre/"/>
   </url>
-  <url><loc>https://genesiskore.com/cases/auth/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/cases/fazenda-cca/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/cases/gmf/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://genesiskore.com/cases/rastro/</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://genesiskore.com/cases/auth/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/auth/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-auth/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-auth/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/cases/fazenda-cca/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/fazenda-cca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-fazenda-cca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-fazenda-cca/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/cases/gmf/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/gmf/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-gmf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-gmf/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/cases/rastro/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/rastro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-rastro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-rastro/"/>
+  </url>
   <url>
     <loc>https://genesiskore.com/en/ai-consulting/</loc><lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/consultoria-de-ia/"/>
@@ -112,10 +247,220 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/consultoria-de-ia/"/>
   </url>
   <url>
+    <loc>https://genesiskore.com/en/automated-collections/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cobranca-automatica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automated-collections/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/cobranza-automatica/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/automated-documents/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/documento-automatico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automated-documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/documento-automatico/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/automation-for-professional-firms/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/automacao-para-escritorio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automation-for-professional-firms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/automatizacion-para-estudios/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/b2b-ordering-system/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-de-pedidos-b2b/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/b2b-ordering-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-de-pedidos-b2b/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/case-auth/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/auth/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-auth/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-auth/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/case-fazenda-cca/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/fazenda-cca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-fazenda-cca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-fazenda-cca/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/case-gmf/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/gmf/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-gmf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-gmf/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/case-rastro/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/rastro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-rastro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-rastro/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/client-records-for-jewelers/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/ficha-de-cliente-para-joalheria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/client-records-for-jewelers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/ficha-de-cliente-para-joyerias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/custom-erp-for-distributors/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/erp-sob-medida-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/custom-erp-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/erp-a-medida-para-distribuidoras/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/custom-system-cost/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/quanto-custa-um-sistema-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/custom-system-cost/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/cuanto-cuesta-un-sistema-a-medida/"/>
+  </url>
+  <url>
     <loc>https://genesiskore.com/en/custom-systems/</loc><lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistemas-sob-medida/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/custom-systems/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistemas-a-medida/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/financial-consulting/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/consultoria-financeira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/financial-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/consultoria-financiera/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/for-startups/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/para-startups/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/for-startups/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/para-startups/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/how-to-choose-a-custom-software-company/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/como-escolher-empresa-de-software-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/how-to-choose-a-custom-software-company/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/como-elegir-empresa-de-software-a-medida/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/management-income-statement-for-distributors/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/dre-gerencial-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/management-income-statement-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/estado-de-resultados-para-distribuidoras/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/off-the-shelf-erp-or-custom-system/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/bling-omie-ou-sistema-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/off-the-shelf-erp-or-custom-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/erp-enlatado-o-sistema-a-medida/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/process-automation/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/automacao-de-processos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/process-automation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/automatizacion-de-procesos/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/profit-per-product/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/lucro-por-produto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/profit-per-product/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/ganancia-por-producto/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/replace-spreadsheets-with-a-system/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-substituir-planilhas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/replace-spreadsheets-with-a-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-reemplazar-planillas/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/systems-for-agencies/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-agencia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-agencias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/systems-for-distributors/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-distribuidoras/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/systems-for-food-distributors/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-distribuidora-de-alimentos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-food-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-distribuidoras-de-alimentos/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/systems-for-manufacturers/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-industria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-industrias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/systems-for-real-estate-agencies/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-real-estate-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-inmobiliarias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/systems-for-retail/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-varejo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-retail/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-comercios/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/systems-for-schools/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-escola/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-schools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-escuelas/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/en/talk/</loc><lastmod>2026-10-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/conversar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/talk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/conversar/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/automatizacion-de-procesos/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/automacao-de-processos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/process-automation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/automatizacion-de-procesos/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/automatizacion-para-estudios/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/automacao-para-escritorio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automation-for-professional-firms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/automatizacion-para-estudios/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/caso-auth/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/auth/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-auth/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-auth/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/caso-fazenda-cca/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/fazenda-cca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-fazenda-cca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-fazenda-cca/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/caso-gmf/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/gmf/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-gmf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-gmf/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/caso-rastro/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cases/rastro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/case-rastro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/caso-rastro/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/cobranza-automatica/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/cobranca-automatica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automated-collections/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/cobranza-automatica/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/como-elegir-empresa-de-software-a-medida/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/como-escolher-empresa-de-software-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/how-to-choose-a-custom-software-company/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/como-elegir-empresa-de-software-a-medida/"/>
   </url>
   <url>
     <loc>https://genesiskore.com/es/consultoria/</loc><lastmod>2026-12-04</lastmod>
@@ -130,16 +475,130 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/consultoria-de-ia/"/>
   </url>
   <url>
+    <loc>https://genesiskore.com/es/consultoria-financiera/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/consultoria-financeira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/financial-consulting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/consultoria-financiera/"/>
+  </url>
+  <url>
     <loc>https://genesiskore.com/es/contacto/</loc><lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/contato/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/contacto/"/>
   </url>
   <url>
+    <loc>https://genesiskore.com/es/conversar/</loc><lastmod>2026-10-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/conversar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/talk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/conversar/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/cuanto-cuesta-un-sistema-a-medida/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/quanto-custa-um-sistema-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/custom-system-cost/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/cuanto-cuesta-un-sistema-a-medida/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/documento-automatico/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/documento-automatico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/automated-documents/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/documento-automatico/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/erp-a-medida-para-distribuidoras/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/erp-sob-medida-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/custom-erp-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/erp-a-medida-para-distribuidoras/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/erp-enlatado-o-sistema-a-medida/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/bling-omie-ou-sistema-sob-medida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/off-the-shelf-erp-or-custom-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/erp-enlatado-o-sistema-a-medida/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/estado-de-resultados-para-distribuidoras/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/dre-gerencial-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/management-income-statement-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/estado-de-resultados-para-distribuidoras/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/ficha-de-cliente-para-joyerias/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/ficha-de-cliente-para-joalheria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/client-records-for-jewelers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/ficha-de-cliente-para-joyerias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/ganancia-por-producto/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/lucro-por-produto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/profit-per-product/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/ganancia-por-producto/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/para-startups/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/para-startups/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/for-startups/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/para-startups/"/>
+  </url>
+  <url>
     <loc>https://genesiskore.com/es/privacidad/</loc><lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-de-pedidos-b2b/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-de-pedidos-b2b/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/b2b-ordering-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-de-pedidos-b2b/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-agencias/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-agencia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-agencias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-comercios/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-varejo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-retail/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-comercios/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-distribuidoras/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-distribuidora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-distribuidoras/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-distribuidoras-de-alimentos/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-distribuidora-de-alimentos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-food-distributors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-distribuidoras-de-alimentos/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-escuelas/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-escola/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-schools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-escuelas/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-industrias/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-industria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-manufacturers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-industrias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-inmobiliarias/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-imobiliaria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/systems-for-real-estate-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-inmobiliarias/"/>
+  </url>
+  <url>
+    <loc>https://genesiskore.com/es/sistema-para-reemplazar-planillas/</loc><lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://genesiskore.com/sistema-para-substituir-planilhas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genesiskore.com/en/replace-spreadsheets-with-a-system/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://genesiskore.com/es/sistema-para-reemplazar-planillas/"/>
   </url>
   <url>
     <loc>https://genesiskore.com/es/sistemas-a-medida/</loc><lastmod>2026-12-04</lastmod>

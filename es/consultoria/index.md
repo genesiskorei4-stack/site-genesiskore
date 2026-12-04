@@ -23,7 +23,7 @@ Para empresas que facturan desde unos R$ 150 mil al mes (reales brasileños), en
 
 **Qué recibe.** El equipo releva cómo trabaja su empresa, lo comprueba viendo el trabajo en marcha y muestra dónde cabe mejor la inteligencia artificial en la operación. Son seis etapas: entender la empresa, dónde cabe la IA, la IA lista para usar, la presentación, la clase con el equipo y el seguimiento a los 30 días.
 
-Usted recibe skills, agentes, asistentes listos, las herramientas recomendadas y los conectores, plugins y APIs que tienen sentido para su negocio, ya configurados. La presentación termina con la cuenta del ahorro, en tiempo y en dinero, y el comparativo de costo. Con Claude, ChatGPT, Gemini o Copilot. En general, tres semanas.
+Usted recibe skills, agentes, asistentes listos, las herramientas recomendadas y los conectores, plugins y APIs que tienen sentido para su negocio, ya configurados. La presentación termina con la cuenta del ahorro, en tiempo y en dinero. Con Claude, ChatGPT, Gemini o Copilot. En general, tres semanas.
 
 [Las seis etapas y el kit en detalle](/es/consultoria-de-ia/)
 
@@ -118,4 +118,4 @@ No hay tabla. El valor viene en la propuesta, junto con el alcance y el plazo po
 
 La primera conversación no cuesta nada. Cuéntenos dónde se traba la empresa y una persona de nuestro equipo lo contacta. También puede escribir a [contato@genesiskore.com](mailto:contato@genesiskore.com).
 
-[Quiero conversar](/es/contacto/)
+[Quiero conversar](/es/conversar/)
