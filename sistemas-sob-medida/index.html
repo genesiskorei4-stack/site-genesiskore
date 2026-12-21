@@ -282,11 +282,13 @@ img,svg{max-width:100%}
 .botao{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:28px;background:#fff;color:var(--azul);font:500 13px var(--letra);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:0 26px}
 .botao:hover{background:#0a0a0a;color:#fff}
 
-.rodape{background:#fafafa;border-top:4px solid var(--azul);padding:36px 20px calc(36px + env(safe-area-inset-bottom));font-size:14px;color:var(--suave)}
+.rodape{background:var(--azul);border-top:1px solid rgba(255,255,255,.28);padding:36px 20px 0;font-size:14px;color:rgba(255,255,255,.74);position:relative;overflow:hidden}
+.rodape::after{content:"";display:block;height:min(18.75vw,300px);margin:24px -20px 0;background:url(/rodape-arte.svg) center bottom / auto 100% repeat-x}
+@media (max-width:720px){.rodape::after{height:37.5vw;margin-top:16px;background-image:url(/rodape-arte-cel.svg)}}
 .rodape .dentro{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
-.rodape a{color:var(--tinta);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.rodape a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .rodape a:hover{text-decoration:underline}
-.rodape p{width:100%}
+.rodape p{width:100%;color:rgba(255,255,255,.74)}
 
 @media (min-width:720px){
  .modulos ul{grid-template-columns:1fr 1fr}

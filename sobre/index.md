@@ -3,7 +3,7 @@
 
 # Sobre a GenesisKore
 
-Atualizado em 13/11/2026.
+Atualizado em 21/12/2026.
 
 A empresa cresceu e ainda depende de você. A GenesisKore constrói sistemas e automações sob medida, e organiza a gestão por trás deles, para pequenas e médias empresas que já deram certo e que ainda dependem do dono, ou de uma pessoa só, para tudo funcionar.
 
@@ -31,27 +31,27 @@ A GenesisKore foi fundada em agosto de 2025 por Felipe Concilio e Gustavo Cossig
 
 ### Felipe Concilio
 
-Sócio fundador · sistemas e publicidade
+Sócio fundador
 
-Constrói os sistemas e as automações que a GenesisKore entrega, da tela que a equipe usa ao que roda por trás dela. Também cuida da publicidade da casa e divide as finanças com o João.
+Estuda Economia na FIA Business School e é certificado pela Anthropic, a empresa que criou o Claude, em Claude API e Model Context Protocol. Acompanha de perto a gestão da empresa da família, no agronegócio: preço, custo e logística. No Colégio Bandeirantes, foi medalha de prata e campeão estadual na olimpíada Mathématiques sans Frontières.
 
 ### Gustavo Cossignani
 
-Sócio fundador · comercial
+Sócio fundador
 
-É quem conversa primeiro com o dono. Conduz a conversa de diagnóstico, monta a proposta e acompanha a venda até a assinatura. Com o Vitor, define o que entra em cada produto.
+Estuda Administração na FIA Business School, onde fundou a Liga Agro FIA, hoje com mais de 15 membros. Acompanhou do primeiro contato à entrega a plataforma da AUTH, empresa de autenticação de artigos de luxo que roda a operação inteira num sistema construído pela GenesisKore.
 
 ### Vitor Costa
 
-Sócio · projetos e processos
+Sócio
 
-Responde pelos projetos: escopo, cronograma e entrega no prazo. Vem da FIA Júnior, onde é especialista em projetos de consultoria, e dirige a área de processos da FIA Startups.
+É dono da Só Pesados Truck Center desde janeiro de 2026, e lida todo dia com caixa, equipe, fornecedor e cliente. Na FIA Júnior Consultoria Empresarial foi de trainee a especialista em projetos: liderou o diagnóstico de caixa de uma empresa de embalagens e montou a ferramenta de custo, preço e margem dela. Estuda Administração na FIA Business School.
 
 ### João Cavalcanti
 
-Sócio · finanças e números
+Sócio
 
-Cuida dos números: margem, custo e caixa dos clientes da Consultoria, e as finanças da casa junto com o Felipe. Estuda Ciências Econômicas na FIA, preside a FIA Startups e está nas vendas ao lado do Gustavo.
+Estuda Ciências Econômicas na FIA Business School e preside a FIA Startups, a liga de empreendedorismo da faculdade. Lê balanço e DRE e trabalha com margem de contribuição e ponto de equilíbrio. Na Empresa Júnior da FIA passou pelo comercial e pelo marketing, com prospecção, proposta e atendimento a clientes.
 
 ## Como a GenesisKore trabalha?
 

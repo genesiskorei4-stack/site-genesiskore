@@ -89,10 +89,10 @@ Quando a análise mostra que um sistema resolve parte do problema, os Sistemas s
 
 ## Quem faz
 
-- --> FC **Felipe Concilio** Constrói os sistemas: arquitetura, código e entrega. Quando a análise pede sistema, é com ele.
-- --> GC **Gustavo Cossignani** Conduz a conversa de diagnóstico e a proposta, do primeiro contato ao fechamento.
-- --> VC **Vitor Costa** Projetos de consultoria e processos, do diagnóstico à execução.
-- --> JC **João Cavalcanti** Números e economia: análise de balanço, margem, caixa e cenário econômico.
+- --> FC **Felipe Concilio** Economia na FIA Business School. Certificado pela Anthropic em Claude API e Model Context Protocol.
+- --> GC **Gustavo Cossignani** Administração na FIA Business School, onde fundou a Liga Agro FIA.
+- --> VC **Vitor Costa** Dono da Só Pesados Truck Center e especialista em projetos na FIA Júnior Consultoria Empresarial.
+- --> JC **João Cavalcanti** Ciências Econômicas na FIA Business School. Preside a FIA Startups.
 
 ## Perguntas
 

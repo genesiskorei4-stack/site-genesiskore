@@ -5439,17 +5439,40 @@ p, li, dd, blockquote, figcaption span, .lead {
 }
 
 .lancamento .rodape {
-    background: #fafafa !important;
-    color: #121212 !important;
-    border-top: 4px solid var(--ultramarino);
-    --branco: #121212;
-    --suave-escuro: #4a4a4a;
-    --linha-escura: #e3e3e3;
+    background: var(--ultramarino) !important;
+    color: #fff !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.28);
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 0 !important;
+    --branco: #fff;
+    --suave-escuro: rgba(255, 255, 255, 0.74);
+    --linha-escura: rgba(255, 255, 255, 0.22);
 }
 
-.lancamento .rodape * { color: #121212; border-color: #e3e3e3; }
-.lancamento .rodape .suave { color: #4a4a4a; }
-.lancamento .rodape img { filter: invert(1) !important; }
+.lancamento .rodape * { color: #fff; border-color: rgba(255, 255, 255, 0.28); }
+.lancamento .rodape .suave, .lancamento .rodape .rodape-titulo, .lancamento .rodape .rodape-fim { color: rgba(255, 255, 255, 0.74); }
+.lancamento .rodape img { filter: none !important; }
+
+/* A arte do rodapé (21/12/2026): a rua de uma empresa, no traço das plantas, embaixo das informações.
+   É enfeite, entra pelo CSS e não tem texto. Desenho em execution/arte_do_rodape.py. */
+.lancamento .rodape::after {
+    content: "";
+    display: block;
+    height: min(18.75vw, 300px);
+    margin-top: 28px;
+    background: url(/rodape-arte.svg) center bottom / auto 100% repeat-x;
+}
+
+@media (max-width: 720px) {
+    .lancamento .rodape::after {
+        height: 37.5vw;
+        margin-top: 18px;
+        margin-bottom: calc(64px + env(safe-area-inset-bottom));
+        background-image: url(/rodape-arte-cel.svg);
+    }
+}
+
 .lancamento .rodape .marca span { text-transform: none; letter-spacing: -0.02em; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 18px; }
 
 /* ------------------------------------------------------------ celular: a página fica mais curta */

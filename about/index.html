@@ -125,19 +125,22 @@
         main .leia-tambem a:hover { border-color: var(--azul); color: var(--azul); }
 
         /* O rodapé: o mesmo da página inicial, claro e com o filete azul em cima. */
-        .rodape { background: var(--cinza); border-top: 4px solid var(--azul); color: var(--suave); font-size: 15px; padding: 56px 20px calc(28px + env(safe-area-inset-bottom)); }
+        .rodape { background: var(--azul); color: rgba(255,255,255,.74); font-size: 15px; padding: 56px 20px 0; border-top: 1px solid rgba(255,255,255,.28); position: relative; overflow: hidden; }
+        /* A arte do rodapé (21/12/2026): a rua de uma empresa, no traço das plantas. Enfeite, sem texto. Desenho em execution/arte_do_rodape.py. */
+        .rodape::after { content: ""; display: block; height: min(18.75vw, 300px); margin: 28px -20px 0; background: url(/rodape-arte.svg) center bottom / auto 100% repeat-x; }
+        @media (max-width: 720px) { .rodape::after { height: 37.5vw; margin-top: 18px; background-image: url(/rodape-arte-cel.svg); } }
         .rodape-grade, .rodape-fim { max-width: 1200px; margin: 0 auto; }
         .rodape-grade { display: grid; gap: 36px; }
-        .rodape .marca { color: var(--tinta); font-size: 22px; margin: 0 0 10px; }
-        .rodape .marca img { height: 32px; filter: invert(1); }
-        .rodape-grade p { margin: 0; }
+        .rodape .marca { color: #fff; font-size: 22px; margin: 0 0 10px; }
+        .rodape .marca img { height: 32px; }
+        .rodape-grade p { margin: 0; color: rgba(255,255,255,.74); }
         .rodape-links { list-style: none; padding: 0; margin: 0; }
         .rodape-links li { margin: 0; }
-        .rodape-titulo { font: 500 12px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--suave); padding-bottom: 6px; }
-        .rodape-links a { display: flex; align-items: center; min-height: 44px; color: var(--tinta); text-decoration: none; border-bottom: 1px solid var(--linha); }
-        .rodape a:hover { color: var(--azul); }
-        .rodape-fim { border-top: 1px solid var(--linha); margin-top: 40px; padding-top: 18px; font-size: 14px; }
-        .rodape-fim a { color: var(--tinta); display: inline-flex; align-items: center; min-height: 44px; }
+        .rodape-titulo { font: 500 12px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.74); padding-bottom: 6px; }
+        .rodape-links a { display: flex; align-items: center; min-height: 44px; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.28); }
+        .rodape a:hover { color: #fff; text-decoration: underline; }
+        .rodape-fim { border-top: 1px solid rgba(255,255,255,.28); margin-top: 40px; padding-top: 18px; font-size: 14px; color: rgba(255,255,255,.74); }
+        .rodape-fim a { color: #fff; display: inline-flex; align-items: center; min-height: 44px; }
 
         /* O botão de conversa: no topo no computador, preso embaixo no celular. */
         .conversa-fixa { display: none; }
@@ -153,7 +156,7 @@
             main { padding-top: 40px; padding-bottom: 56px; }
             h2 { margin-top: 48px; }
             blockquote { font-size: 18px; }
-            .conversa-fixa { position: fixed; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 10; min-height: 52px; display: flex; align-items: center; justify-content: center; background: var(--azul); color: #fff; text-decoration: none; letter-spacing: .14em; text-transform: uppercase; font: 500 13px var(--letra); }
+            .conversa-fixa { position: fixed; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 10; min-height: 52px; display: flex; align-items: center; justify-content: center; background: var(--azul); color: #fff; text-decoration: none; letter-spacing: .14em; text-transform: uppercase; font: 500 13px var(--letra);  border: 1px solid rgba(255,255,255,.55);}
             .conversa-fixa:hover { background: var(--tinta); }
         }
         @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
@@ -172,7 +175,7 @@
       "mainEntity": {
         "@id": "https://genesiskore.com/#organizacao"
       },
-      "dateModified": "2026-11-13"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "Organization",
@@ -225,7 +228,7 @@
       "@type": "Person",
       "@id": "https://genesiskore.com/sobre/#felipe",
       "name": "Felipe Concilio",
-      "jobTitle": "Co-founder, systems and automation",
+      "jobTitle": "Co-founder",
       "worksFor": {
         "@id": "https://genesiskore.com/#organizacao"
       },
@@ -238,7 +241,7 @@
       "@type": "Person",
       "@id": "https://genesiskore.com/sobre/#gustavo",
       "name": "Gustavo Cossignani",
-      "jobTitle": "Co-founder, sales",
+      "jobTitle": "Co-founder",
       "worksFor": {
         "@id": "https://genesiskore.com/#organizacao"
       },
@@ -251,7 +254,7 @@
       "@type": "Person",
       "@id": "https://genesiskore.com/sobre/#vitor",
       "name": "Vitor Costa",
-      "jobTitle": "Partner, projects and processes",
+      "jobTitle": "Partner",
       "worksFor": {
         "@id": "https://genesiskore.com/#organizacao"
       },
@@ -264,7 +267,7 @@
       "@type": "Person",
       "@id": "https://genesiskore.com/sobre/#joao",
       "name": "João Cavalcanti",
-      "jobTitle": "Partner, finance and numbers",
+      "jobTitle": "Partner",
       "worksFor": {
         "@id": "https://genesiskore.com/#organizacao"
       },
@@ -306,7 +309,7 @@
     </header>
     <main id="conteudo">
         <h1>About GenesisKore</h1>
-        <p class="suave">Updated on November 13, 2026.</p>
+        <p class="suave">Updated on December 21, 2026.</p>
         <p>The company grew and still depends on you. GenesisKore builds custom systems and automations, and organizes the management behind them, for small and mid-sized Brazilian companies that have already made it and still depend on the owner, or on a single person, for everything to work.</p>
         <p>The company was founded in August 2025 in São Paulo and serves all of Brazil, remotely or on site when needed. The team is small and, on larger projects, works with partner developers. Conversations and proposals can be in Portuguese, English or Spanish.</p>
 
@@ -324,10 +327,10 @@
         <h2 id="partners">Who are the partners?</h2>
         <p>GenesisKore was founded in August 2025 by Felipe Concilio and Gustavo Cossignani. In October 2026, with the Management Consulting product, Vitor Costa and João Cavalcanti joined as partners. In Consulting, the four of them work together on every project.</p>
         <div class="socios">
-            <article class="socio" id="felipe"><h3>Felipe Concilio</h3><p class="cargo">Co-founder · systems and marketing</p><p>Builds the systems and automations GenesisKore delivers, from the screen the team uses to what runs behind it. He also runs the company's marketing and shares the finances with João.</p><a href="https://www.linkedin.com/in/felipe-concilio-genesiskore" target="_blank" rel="noopener noreferrer me">Felipe Concilio on LinkedIn</a></article>
-            <article class="socio" id="gustavo"><h3>Gustavo Cossignani</h3><p class="cargo">Co-founder · sales</p><p>He is the first person the owner talks to. He leads the diagnosis conversation, writes the proposal and follows the sale until it is signed. With Vitor, he decides what goes into each product.</p><a href="https://www.linkedin.com/in/gustavo-cossignani" target="_blank" rel="noopener noreferrer me">Gustavo Cossignani on LinkedIn</a></article>
-            <article class="socio" id="vitor"><h3>Vitor Costa</h3><p class="cargo">Partner · projects and processes</p><p>He is responsible for projects: scope, schedule and on-time delivery. He comes from FIA Júnior, where he is a consulting project specialist, and heads processes at FIA Startups.</p><a href="https://www.linkedin.com/in/vitor-costa-lima-de-sena-araujo-55a736340" target="_blank" rel="noopener noreferrer me">Vitor Costa on LinkedIn</a></article>
-            <article class="socio" id="joao"><h3>João Cavalcanti</h3><p class="cargo">Partner · finance and numbers</p><p>He looks after the numbers: margin, cost and cash for Consulting clients, and the company's own finances together with Felipe. He studies Economics at FIA, presides over FIA Startups and works on sales alongside Gustavo.</p><a href="https://www.linkedin.com/in/cavalcantijo%C3%A3o" target="_blank" rel="noopener noreferrer me">João Cavalcanti on LinkedIn</a></article>
+            <article class="socio" id="felipe"><h3>Felipe Concilio</h3><p class="cargo">Co-founder</p><p>He studies Economics at FIA Business School and is certified by Anthropic, the company behind Claude, in the Claude API and the Model Context Protocol. He follows the management of his family's agribusiness closely: pricing, costs and logistics. At Colégio Bandeirantes he won a silver medal and the state title at the Mathématiques sans Frontières olympiad.</p><a href="https://www.linkedin.com/in/felipe-concilio-genesiskore" target="_blank" rel="noopener noreferrer me">Felipe Concilio on LinkedIn</a></article>
+            <article class="socio" id="gustavo"><h3>Gustavo Cossignani</h3><p class="cargo">Co-founder</p><p>He studies Business Administration at FIA Business School, where he founded the Liga Agro FIA student league, now with more than 15 members. He followed, from first contact to delivery, the platform of AUTH, a luxury goods authentication company that runs its entire operation on a system built by GenesisKore.</p><a href="https://www.linkedin.com/in/gustavo-cossignani" target="_blank" rel="noopener noreferrer me">Gustavo Cossignani on LinkedIn</a></article>
+            <article class="socio" id="vitor"><h3>Vitor Costa</h3><p class="cargo">Partner</p><p>He has owned Só Pesados Truck Center since January 2026 and deals with cash, staff, suppliers and customers every day. At FIA Júnior Consultoria Empresarial he went from trainee to project specialist: he led the cash diagnosis of a packaging company and built its cost, pricing and margin tool. He studies Business Administration at FIA Business School.</p><a href="https://www.linkedin.com/in/vitor-costa-lima-de-sena-araujo-55a736340" target="_blank" rel="noopener noreferrer me">Vitor Costa on LinkedIn</a></article>
+            <article class="socio" id="joao"><h3>João Cavalcanti</h3><p class="cargo">Partner</p><p>He studies Economics at FIA Business School and is president of FIA Startups, the school's entrepreneurship league. He reads balance sheets and income statements and works with contribution margin and break-even. At FIA's junior enterprise he worked in sales and marketing, on prospecting, proposals and client service.</p><a href="https://www.linkedin.com/in/cavalcantijo%C3%A3o" target="_blank" rel="noopener noreferrer me">João Cavalcanti on LinkedIn</a></article>
         </div>
 
         <h2>How does GenesisKore work?</h2>

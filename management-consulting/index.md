@@ -102,10 +102,10 @@ When the analysis shows that a system solves part of the problem, the Custom Sys
 
 ## Who does it
 
-- FC **Felipe Concilio** Builds the systems: architecture, code and delivery. When the analysis calls for a system, it's with him.
-- GC **Gustavo Cossignani** Leads the diagnosis conversation and the proposal, from first contact to closing.
-- VC **Vitor Costa** Consulting and process projects, from diagnosis to execution.
-- JC **João Cavalcanti** Numbers and economics: balance sheet analysis, margin, cash and economic scenarios.
+- FC **Felipe Concilio** Economics at FIA Business School. Certified by Anthropic in the Claude API and the Model Context Protocol.
+- GC **Gustavo Cossignani** Business Administration at FIA Business School, where he founded the Liga Agro FIA.
+- VC **Vitor Costa** Owner of Só Pesados Truck Center and project specialist at FIA Júnior Consultoria Empresarial.
+- JC **João Cavalcanti** Economics at FIA Business School. President of FIA Startups.
 
 ## Questions
 

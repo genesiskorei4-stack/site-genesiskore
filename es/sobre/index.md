@@ -6,7 +6,7 @@ titulo: Quiénes somos y los cuatro socios | GenesisKore
 titulo_curto: Quiénes somos | GenesisKore
 descricao: Quién es GenesisKore, quiénes son los cuatro socios, para quién hace sistemas a medida y consultoría de gestión, y cómo trabaja.
 trilha: Quiénes somos
-atualizado: 2026-12-04
+atualizado: 2026-12-21
 ---
 
 # Sobre GenesisKore
@@ -37,27 +37,27 @@ GenesisKore fue fundada en agosto de 2025 por Felipe Concilio y Gustavo Cossigna
 
 ### Felipe Concilio
 
-Socio fundador · sistemas y publicidad
+Socio fundador
 
-Construye los sistemas y las automatizaciones que GenesisKore entrega, desde la pantalla que usa el equipo hasta lo que corre por detrás. También se ocupa de la publicidad de la casa y comparte las finanzas con João.
+Estudia Economía en la FIA Business School y está certificado por Anthropic, la empresa que creó Claude, en Claude API y Model Context Protocol. Sigue de cerca la gestión de la empresa de su familia, en el agronegocio: precio, costo y logística. En el Colégio Bandeirantes fue medalla de plata y campeón estatal en la olimpiada Mathématiques sans Frontières.
 
 ### Gustavo Cossignani
 
-Socio fundador · comercial
+Socio fundador
 
-Es quien conversa primero con el dueño. Conduce la conversación de diagnóstico, arma la propuesta y acompaña la venta hasta la firma. Con Vitor, define qué entra en cada producto.
+Estudia Administración en la FIA Business School, donde fundó la Liga Agro FIA, hoy con más de 15 miembros. Acompañó del primer contacto a la entrega la plataforma de AUTH, empresa de autenticación de artículos de lujo que opera por completo en un sistema construido por GenesisKore.
 
 ### Vitor Costa
 
-Socio · proyectos y procesos
+Socio
 
-Responde por los proyectos: alcance, cronograma y entrega a tiempo. Viene de FIA Júnior, donde es especialista en proyectos de consultoría, y dirige el área de procesos de FIA Startups.
+Es dueño de Só Pesados Truck Center desde enero de 2026 y lidia todos los días con caja, equipo, proveedor y cliente. En FIA Júnior Consultoria Empresarial pasó de trainee a especialista en proyectos: lideró el diagnóstico de caja de una empresa de embalajes y armó su herramienta de costo, precio y margen. Estudia Administración en la FIA Business School.
 
 ### João Cavalcanti
 
-Socio · finanzas y números
+Socio
 
-Se ocupa de los números: margen, costo y caja de los clientes de la Consultoría, y las finanzas de la casa junto con Felipe. Estudia Ciencias Económicas en la FIA, preside FIA Startups y está en ventas al lado de Gustavo.
+Estudia Ciencias Económicas en la FIA Business School y preside FIA Startups, la liga de emprendimiento de la facultad. Lee balances y estados de resultados y trabaja con margen de contribución y punto de equilibrio. En la Empresa Júnior de la FIA pasó por el área comercial y por marketing, con prospección, propuesta y atención a clientes.
 
 ## ¿Cómo trabaja GenesisKore?
 

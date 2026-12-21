@@ -43,7 +43,7 @@ O extrato do banco mostra o que já aconteceu. O fluxo de caixa projetado mostra
 
 ## Quem faz
 
-Os quatro sócios da GenesisKore. João Cavalcanti cuida dos números e da economia: balanço, margem, caixa e cenário econômico. Vitor Costa responde pelos projetos e pelos processos. Gustavo Cossignani conduz a conversa e a proposta, e Felipe Concilio entra quando a análise mostra que um sistema resolve parte do problema. Mais em [quem somos](https://genesiskore.com/sobre/).
+Os quatro sócios da GenesisKore. João Cavalcanti estuda Ciências Econômicas na FIA Business School e preside a FIA Startups. Vitor Costa é dono de uma empresa e especialista em projetos na FIA Júnior Consultoria Empresarial. Gustavo Cossignani estuda Administração na FIA, e Felipe Concilio estuda Economia na FIA e é certificado pela Anthropic em Claude API. Mais em [quem somos](https://genesiskore.com/sobre/).
 
 ## Para quem não é
 

@@ -45,7 +45,7 @@ El extracto del banco muestra lo que ya pasó. El flujo de caja proyectado muest
 
 ## Quién lo hace
 
-Los cuatro socios de GenesisKore. João Cavalcanti se ocupa de los números y de la economía: balance, margen, caja y escenario económico. Vitor Costa responde por los proyectos y por los procesos. Gustavo Cossignani conduce la conversación y la propuesta, y Felipe Concilio entra cuando el análisis muestra que un sistema resuelve parte del problema. Más en [quiénes somos](/es/sobre/).
+Los cuatro socios de GenesisKore. João Cavalcanti estudia Ciencias Económicas en la FIA Business School y preside FIA Startups. Vitor Costa es dueño de una empresa y especialista en proyectos en FIA Júnior Consultoria Empresarial. Gustavo Cossignani estudia Administración en la FIA, y Felipe Concilio estudia Economía en la FIA y está certificado por Anthropic en Claude API. Más en [quiénes somos](/es/sobre/).
 
 ## Para quién no es
 

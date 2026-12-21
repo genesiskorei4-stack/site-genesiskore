@@ -3,7 +3,7 @@
 
 # About GenesisKore
 
-Updated on November 13, 2026.
+Updated on December 21, 2026.
 
 The company grew and still depends on you. GenesisKore builds custom systems and automations, and organizes the management behind them, for small and mid-sized Brazilian companies that have already made it and still depend on the owner, or on a single person, for everything to work.
 
@@ -31,27 +31,27 @@ GenesisKore was founded in August 2025 by Felipe Concilio and Gustavo Cossignani
 
 ### Felipe Concilio
 
-Co-founder · systems and marketing
+Co-founder
 
-Builds the systems and automations GenesisKore delivers, from the screen the team uses to what runs behind it. He also runs the company's marketing and shares the finances with João.
+He studies Economics at FIA Business School and is certified by Anthropic, the company behind Claude, in the Claude API and the Model Context Protocol. He follows the management of his family's agribusiness closely: pricing, costs and logistics. At Colégio Bandeirantes he won a silver medal and the state title at the Mathématiques sans Frontières olympiad.
 
 ### Gustavo Cossignani
 
-Co-founder · sales
+Co-founder
 
-He is the first person the owner talks to. He leads the diagnosis conversation, writes the proposal and follows the sale until it is signed. With Vitor, he decides what goes into each product.
+He studies Business Administration at FIA Business School, where he founded the Liga Agro FIA student league, now with more than 15 members. He followed, from first contact to delivery, the platform of AUTH, a luxury goods authentication company that runs its entire operation on a system built by GenesisKore.
 
 ### Vitor Costa
 
-Partner · projects and processes
+Partner
 
-He is responsible for projects: scope, schedule and on-time delivery. He comes from FIA Júnior, where he is a consulting project specialist, and heads processes at FIA Startups.
+He has owned Só Pesados Truck Center since January 2026 and deals with cash, staff, suppliers and customers every day. At FIA Júnior Consultoria Empresarial he went from trainee to project specialist: he led the cash diagnosis of a packaging company and built its cost, pricing and margin tool. He studies Business Administration at FIA Business School.
 
 ### João Cavalcanti
 
-Partner · finance and numbers
+Partner
 
-He looks after the numbers: margin, cost and cash for Consulting clients, and the company's own finances together with Felipe. He studies Economics at FIA, presides over FIA Startups and works on sales alongside Gustavo.
+He studies Economics at FIA Business School and is president of FIA Startups, the school's entrepreneurship league. He reads balance sheets and income statements and works with contribution margin and break-even. At FIA's junior enterprise he worked in sales and marketing, on prospecting, proposals and client service.
 
 ## How does GenesisKore work?
 

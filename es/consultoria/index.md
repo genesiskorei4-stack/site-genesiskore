@@ -95,10 +95,10 @@ Cuando el análisis muestra que un sistema resuelve parte del problema, entran l
 
 ## Quién lo hace
 
-- **Felipe Concilio.** Construye los sistemas: arquitectura, código y entrega. Cuando el análisis pide sistema, es con él.
-- **Gustavo Cossignani.** Conduce la conversación de diagnóstico y la propuesta, del primer contacto al cierre.
-- **Vitor Costa.** Proyectos de consultoría y procesos, del diagnóstico a la ejecución.
-- **João Cavalcanti.** Números y economía: análisis de balance, margen, caja y escenario económico.
+- **Felipe Concilio.** Economía en la FIA Business School. Certificado por Anthropic en Claude API y Model Context Protocol.
+- **Gustavo Cossignani.** Administración en la FIA Business School, donde fundó la Liga Agro FIA.
+- **Vitor Costa.** Dueño de Só Pesados Truck Center y especialista en proyectos en FIA Júnior Consultoria Empresarial.
+- **João Cavalcanti.** Ciencias Económicas en la FIA Business School. Preside FIA Startups.
 
 ## Preguntas
 

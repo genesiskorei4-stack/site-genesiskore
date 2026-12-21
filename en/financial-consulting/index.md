@@ -45,7 +45,7 @@ The bank statement shows what has already happened. Projected cash flow shows wh
 
 ## Who does it
 
-The four partners of GenesisKore. João Cavalcanti handles the numbers and the economics: balance sheet, margin, cash and the economic outlook. Vitor Costa answers for the projects and the processes. Gustavo Cossignani leads the conversation and the proposal, and Felipe Concilio comes in when the analysis shows that a system solves part of the problem. More in [about us](/about/).
+The four partners of GenesisKore. João Cavalcanti studies Economics at FIA Business School and is president of FIA Startups. Vitor Costa owns a company and is a project specialist at FIA Júnior Consultoria Empresarial. Gustavo Cossignani studies Business Administration at FIA, and Felipe Concilio studies Economics at FIA and is certified by Anthropic in the Claude API. More in [about us](/about/).
 
 ## Who it is not for
 
