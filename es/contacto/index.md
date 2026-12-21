@@ -19,6 +19,7 @@ La forma más rápida de hablar con nosotros es el [formulario de diagnóstico](
 - Instagram: [@genesiskore](https://www.instagram.com/genesiskore/)
 - TikTok: [@genesiskore](https://www.tiktok.com/@genesiskore)
 - LinkedIn: [GenesisKore](https://www.linkedin.com/company/genesiskore)
+- Facebook: [GenesisKore](https://www.facebook.com/genesiskore)
 
 ## Dónde estamos
 
