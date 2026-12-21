@@ -5454,7 +5454,7 @@ p, li, dd, blockquote, figcaption span, .lead {
 .lancamento .rodape .suave, .lancamento .rodape .rodape-titulo, .lancamento .rodape .rodape-fim { color: rgba(255, 255, 255, 0.74); }
 .lancamento .rodape img { filter: none !important; }
 
-/* A arte do rodapé (21/12/2026): a rua de uma empresa, no traço das plantas, embaixo das informações.
+/* A arte do rodapé (20/12/2026): a rua de uma empresa, no traço das plantas, embaixo das informações.
    É enfeite, entra pelo CSS e não tem texto. Desenho em execution/arte_do_rodape.py. */
 .lancamento .rodape::after {
     content: "";

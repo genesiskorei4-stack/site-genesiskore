@@ -1,5 +1,5 @@
 """Desenha a arte do rodapé: a rua de uma empresa, em traço branco sobre o azul, com as mesmas peças das
-plantas (escritório, galpão, caminhão, furgão, árvores). Pedido de 21/12/2026: uma arte embaixo das
+plantas (escritório, galpão, caminhão, furgão, árvores). Pedido de 20/12/2026: uma arte embaixo das
 informações do rodapé, em todas as páginas.
 
 Uso: python3 execution/arte_do_rodape.py   grava rodape-arte.svg (computador) e rodape-arte-cel.svg (celular)

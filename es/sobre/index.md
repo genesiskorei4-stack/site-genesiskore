@@ -6,7 +6,7 @@ titulo: Quiénes somos y los cuatro socios | GenesisKore
 titulo_curto: Quiénes somos | GenesisKore
 descricao: Quién es GenesisKore, quiénes son los cuatro socios, para quién hace sistemas a medida y consultoría de gestión, y cómo trabaja.
 trilha: Quiénes somos
-atualizado: 2026-12-21
+atualizado: 2026-12-20
 ---
 
 # Sobre GenesisKore

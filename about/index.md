@@ -3,7 +3,7 @@
 
 # About GenesisKore
 
-Updated on December 21, 2026.
+Updated on December 20, 2026.
 
 The company grew and still depends on you. GenesisKore builds custom systems and automations, and organizes the management behind them, for small and mid-sized Brazilian companies that have already made it and still depend on the owner, or on a single person, for everything to work.
 

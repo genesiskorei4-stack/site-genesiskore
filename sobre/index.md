@@ -3,7 +3,7 @@
 
 # Sobre a GenesisKore
 
-Atualizado em 21/12/2026.
+Atualizado em 20/12/2026.
 
 A empresa cresceu e ainda depende de você. A GenesisKore constrói sistemas e automações sob medida, e organiza a gestão por trás deles, para pequenas e médias empresas que já deram certo e que ainda dependem do dono, ou de uma pessoa só, para tudo funcionar.
 
