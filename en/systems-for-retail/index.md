@@ -9,7 +9,7 @@ trilha: Systems for stores and retail
 servico: Custom systems for stores and retail
 tipo_servico: Custom software development
 publico: High-value stores and retailers with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # The customer stops asking where the order is
@@ -55,10 +55,6 @@ AUTH authenticates luxury items and has its whole operation in a system built by
 2. **A fixed-price proposal**, in three options, with the written list of what the system will do and the timeline for each part.
 3. **The first part in use before the rest.** Almost always, the status the customer sees.
 4. **After go-live, we stay with you**, with monitoring and support directly from the people who built it.
-
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
 
 ## Questions
 

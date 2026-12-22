@@ -9,7 +9,7 @@ trilha: Para startups
 servico: Sistemas a medida y consultoría de IA para startups
 tipo_servico: Desarrollo de software a medida
 publico: Startups y fundadores, con o sin ingresos, de 1 a 50 personas
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Más clientes cada mes sin agrandar la planilla
@@ -51,10 +51,6 @@ Todavía no tenemos una startup en operación para mostrar. El sistema que lleva
 2. **Propuesta con precio cerrado**, en tres opciones, con lo que se va a hacer y el plazo de cada parte.
 3. **Un paso a la vez.** La primera entrega es pequeña y entra en uso enseguida. La siguiente solo viene cuando tenga sentido para la caja.
 4. **Después de la puesta en marcha, seguimos juntos**, con monitoreo y soporte directo con quien lo construyó.
-
-## La garantía
-
-Si, a los 30 días del sistema en funcionamiento, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
 
 ## Preguntas
 

@@ -56,10 +56,6 @@ Closer to those who make to order, the system GenesisKore built for [GMF Gráfic
 3. **The first part in use before the rest.** Usually the one that costs most today: the production order or the product cost.
 4. **After go-live, we stay with you**, with monitoring and support directly from the people who built it.
 
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
-
 ## Questions
 
 ### Does the manufacturer need to change ERPs to have a custom system?

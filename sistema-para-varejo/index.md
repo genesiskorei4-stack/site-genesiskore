@@ -9,7 +9,7 @@ servico: Sistema sob medida para lojas e varejo
 tipo_servico: Desenvolvimento de software sob medida
 publico: Lojas e varejo de alto valor que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma loja, em traço branco sobre azul: a fachada com toldo e vitrines, o manequim, uma cliente na calçada e a moto da entrega.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # O cliente para de perguntar cadê o meu pedido
@@ -55,10 +55,6 @@ A AUTH autentica peças de luxo e tem a operação inteira num sistema feito pel
 2. **Proposta com preço fechado**, em três opções, com a lista escrita do que o sistema vai fazer e o prazo de cada parte.
 3. **A primeira parte em uso antes do resto.** Quase sempre, o andamento que o cliente vê.
 4. **Depois do ar, a gente continua junto**, com monitoramento e suporte direto com quem construiu.
-
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
 
 ## Perguntas
 

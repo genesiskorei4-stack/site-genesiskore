@@ -9,7 +9,7 @@ trilha: Sistema para agencias y eventos
 servico: Sistema a medida para agencias y empresas de eventos
 tipo_servico: Desarrollo de software a medida
 publico: Agencias y empresas de eventos que facturan desde unos R$ 150 mil al mes (reales brasileños)
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Cada evento a tiempo y cada proveedor en su lugar
@@ -53,10 +53,6 @@ Más cerca de una agencia está el sistema que GenesisKore construyó para [GMF 
 2. **Propuesta con precio cerrado**, en tres opciones, con la lista escrita de lo que el sistema va a hacer y el plazo de cada parte.
 3. **La primera parte en uso antes que el resto.** En general, el presupuesto o el cronograma.
 4. **Después de la puesta en marcha, seguimos juntos**, con monitoreo y soporte directo con quien lo construyó.
-
-## La garantía
-
-Si, a los 30 días del sistema en funcionamiento, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
 
 ## Preguntas
 

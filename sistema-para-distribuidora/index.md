@@ -70,10 +70,6 @@ Para quem entrega com caminhão próprio, o aplicativo de frota e pneus da [Rast
 
 O passo a passo completo está em [sistemas sob medida](https://genesiskore.com/sistemas-sob-medida/).
 
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
-
 ## Perguntas
 
 ### Preciso trocar de ERP para ter um sistema sob medida?

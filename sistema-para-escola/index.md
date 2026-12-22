@@ -9,7 +9,7 @@ servico: Sistema sob medida para escolas e cursos
 tipo_servico: Desenvolvimento de software sob medida
 publico: Escolas particulares e cursos que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma escola, em traço branco sobre azul: o prédio com relógio, a secretaria, o ônibus escolar e o responsável chegando com o aluno.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # A matrícula entra sozinha e a mensalidade também
@@ -51,10 +51,6 @@ Ainda não temos escola em operação para mostrar. O sistema no ar há mais tem
 2. **Proposta com preço fechado**, em três opções, com a lista escrita do que o sistema vai fazer e o prazo de cada parte.
 3. **A primeira parte em uso antes do resto.** Se a matrícula está perto, começa por ela.
 4. **Depois do ar, a gente continua junto**, com monitoramento e suporte direto com quem construiu.
-
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
 
 ## Perguntas
 

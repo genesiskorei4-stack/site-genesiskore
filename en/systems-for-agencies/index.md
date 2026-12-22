@@ -9,7 +9,7 @@ trilha: Systems for agencies and events
 servico: Custom systems for agencies and event companies
 tipo_servico: Custom software development
 publico: Agencies and event companies with revenue from about R$ 150 thousand per month (Brazilian reais)
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Every event on schedule and every supplier in place
@@ -53,10 +53,6 @@ Closer to an agency is the system GenesisKore built for [GMF Gráfica](/en/case-
 2. **Fixed-price proposal**, in three options, with the written list of what the system will do and the timeline of each part.
 3. **The first part in use before the rest.** Usually the quote or the schedule.
 4. **After it goes live, we stay with you**, with monitoring and support directly from the people who built it.
-
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
 
 ## Questions
 

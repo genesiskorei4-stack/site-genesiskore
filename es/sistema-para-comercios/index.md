@@ -9,7 +9,7 @@ trilha: Sistema para tiendas y comercios
 servico: Sistema a medida para tiendas y comercios
 tipo_servico: Desarrollo de software a medida
 publico: Tiendas y comercios de alto valor que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # El cliente deja de preguntar dónde está su pedido
@@ -55,10 +55,6 @@ AUTH autentica piezas de lujo y tiene la operación entera en un sistema hecho p
 2. **Propuesta con precio cerrado**, en tres opciones, con la lista escrita de lo que el sistema va a hacer y el plazo de cada parte.
 3. **La primera parte en uso antes del resto.** Casi siempre, el avance que el cliente ve.
 4. **Después de salir al aire, seguimos juntos**, con monitoreo y soporte directo con quien lo construyó.
-
-## La garantía
-
-Si, a los 30 días del sistema en el aire, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
 
 ## Preguntas
 

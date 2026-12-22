@@ -70,10 +70,6 @@ Para quien entrega con camión propio, la aplicación de flota y neumáticos de 
 
 El paso a paso completo está en [sistemas a medida](/es/sistemas-a-medida/).
 
-## La garantía
-
-Si, a los 30 días del sistema en el aire, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
-
 ## Preguntas
 
 ### ¿Necesito cambiar de ERP para tener un sistema a medida?

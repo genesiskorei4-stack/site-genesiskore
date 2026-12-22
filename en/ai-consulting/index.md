@@ -15,7 +15,7 @@ atualizado: 2026-12-22
 
 # AI Consulting for your business
 
-AI Consulting by GenesisKore, based in São Paulo, Brazil, is for owners of small and mid-sized companies who want to use artificial intelligence at work and do not know where to start. It is the main product of our Management Consulting. Our team maps how your company works, checks it by watching the work being done, and shows where artificial intelligence fits best in the operation. You get the skills, agents, tools and connectors that make sense for your business, already set up. Before the class with your team, a presentation shows everything that was built, how much time and money it gives back. It usually takes three weeks.
+AI Consulting by GenesisKore, based in São Paulo, Brazil, is for owners of small and mid-sized companies who want to use artificial intelligence at work and do not know where to start. It is the main product of our Management Consulting. Our team maps how your company works, checks it by watching the work being done, and shows where artificial intelligence fits best in the operation. You get the skills, agents, tools and connectors that make sense for your business, already set up. Before the class with your team, a presentation shows everything that was built, how much time and money it gives back.
 
 ## The problem
 
@@ -105,7 +105,7 @@ Up to four areas and up to eight people in the class. Ten ready-made assistants,
 ### Whole company
 Every area. Fifteen ready-made assistants, plus skills made to measure for the company, one class per area and follow-ups at 30 and 60 days.
 
-The timeline of each option comes written in the proposal. Team usually takes three weeks, Essential a little less and Whole company a little more.
+The timeline of each option comes written in the proposal. Essential is the shortest, and Whole company the longest.
 
 ## When the task calls for a system
 
@@ -137,7 +137,7 @@ The kit goes in the company's account, not in anyone's personal account, and com
 There is no price list. The price comes in the proposal, in three scope options, after the first conversation, which costs nothing. The AI tool subscription is separate, in the company's name.
 
 ### How long does AI consulting take?
-Usually three weeks, and the timeline of the chosen option comes written in the proposal.
+It depends on the size of the company and on the option chosen. The timeline comes written in the proposal.
 
 ## Want to know what AI does in your company?
 

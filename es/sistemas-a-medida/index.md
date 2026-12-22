@@ -10,7 +10,7 @@ trilha: Sistemas a medida
 servico: Desarrollo de sistemas a medida
 tipo_servico: Desarrollo de software a medida
 publico: Pequeñas y medianas empresas que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Del primer pedido al dinero en la cuenta, sin depender de que alguien se acuerde
@@ -72,10 +72,6 @@ Si el problema es no saber si la empresa está ganando dinero, lo que correspond
 4. **Después de salir al aire, seguimos juntos.** La mensualidad cubre alojamiento, monitoreo, corrección y soporte. Si algo falla, el propio sistema avisa a nuestro equipo.
 
 Sin porcentaje sobre la facturación y sin cargo escondido. Cada cliente tiene su propia base de datos, separada de las demás, dentro de la LGPD, la ley brasileña de protección de datos.
-
-## La garantía
-
-Si, a los 30 días del sistema en el aire, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
 
 ## Preguntas
 

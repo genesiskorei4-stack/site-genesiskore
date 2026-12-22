@@ -10,7 +10,7 @@ trilha: Custom systems
 servico: Custom software development
 tipo_servico: Custom software development
 publico: Small and mid-sized companies with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # From the first order to the money in the account, without depending on someone remembering
@@ -72,10 +72,6 @@ If the problem is not knowing whether the company is making money, the answer is
 4. **After launch, we stay with you.** The monthly fee covers hosting, monitoring, fixes and support. If something fails, the system itself warns our team.
 
 No percentage of revenue and no hidden fee. Each client has its own database, separate from the others, within the LGPD, the Brazilian data protection law.
-
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
 
 ## Questions
 

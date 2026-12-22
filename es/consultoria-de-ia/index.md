@@ -15,7 +15,7 @@ atualizado: 2026-12-22
 
 # Consultoría de IA para su negocio
 
-La Consultoría de IA de GenesisKore, de São Paulo, Brasil, es para el dueño de una pequeña o mediana empresa que quiere usar inteligencia artificial en el trabajo y no sabe por dónde empezar. Es el producto principal de la Consultoría de gestión. El equipo releva cómo trabaja su empresa, lo comprueba viendo el trabajo en marcha y muestra dónde la inteligencia artificial cabe mejor en la operación. Usted recibe las skills, los agentes, las herramientas y los conectores que tienen sentido para su negocio, ya configurados. Antes de la clase con el equipo, una presentación muestra todo lo que se armó, cuánto tiempo y dinero devuelve. En general, lleva tres semanas.
+La Consultoría de IA de GenesisKore, de São Paulo, Brasil, es para el dueño de una pequeña o mediana empresa que quiere usar inteligencia artificial en el trabajo y no sabe por dónde empezar. Es el producto principal de la Consultoría de gestión. El equipo releva cómo trabaja su empresa, lo comprueba viendo el trabajo en marcha y muestra dónde la inteligencia artificial cabe mejor en la operación. Usted recibe las skills, los agentes, las herramientas y los conectores que tienen sentido para su negocio, ya configurados. Antes de la clase con el equipo, una presentación muestra todo lo que se armó, cuánto tiempo y dinero devuelve.
 
 ## El problema
 
@@ -105,7 +105,7 @@ Hasta cuatro áreas y hasta ocho personas en la clase. Diez asistentes listos, d
 ### Toda la empresa
 Todas las áreas. Quince asistentes listos, más skills hechas a medida para la empresa, una clase por área y seguimientos a los 30 y a los 60 días.
 
-El plazo de cada opción viene escrito en la propuesta. En general, Equipo lleva tres semanas, Esencial un poco menos y Toda la empresa un poco más.
+El plazo de cada opción viene escrito en la propuesta. Esencial es la más corta, y Toda la empresa, la más larga.
 
 ## Cuando la tarea pide sistema
 
@@ -137,7 +137,7 @@ El kit va en la cuenta de la empresa, no en la cuenta personal de nadie, y viene
 No hay lista de precios. El valor viene en la propuesta, en tres opciones de alcance, después de la primera conversación, que no cuesta nada. La suscripción de la herramienta de IA es aparte, a nombre de la empresa.
 
 ### ¿Cuánto tiempo lleva una consultoría de IA?
-En general, tres semanas, y el plazo de la opción elegida viene escrito en la propuesta.
+Depende del tamaño de la empresa y de la opción elegida. El plazo viene escrito en la propuesta.
 
 ## ¿Quiere saber qué hace la IA en su empresa?
 

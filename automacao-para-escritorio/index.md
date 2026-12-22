@@ -9,7 +9,7 @@ servico: Automação para escritórios de serviço
 tipo_servico: Automação de processos
 publico: Escritórios de advocacia, contabilidade e engenharia que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de um escritório de dois andares em corte, em traço branco sobre azul: as mesas da equipe, o quadro de prazos, a estante, a recepção, o arquivo e a sala de reunião.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # O escritório anda sem você conferir cada prazo
@@ -61,10 +61,6 @@ Na [Fazenda CCA](https://genesiskore.com/cases/fazenda-cca/), quem está no camp
 2. **Proposta com preço fechado**, em três opções, com a lista escrita do que vai ser automatizado e o prazo de cada parte.
 3. **A primeira automação em uso antes do resto.** As outras entram em fases.
 4. **Depois do ar, a gente continua junto**, com monitoramento e suporte direto com quem construiu.
-
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
 
 ## Perguntas
 

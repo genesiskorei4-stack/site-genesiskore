@@ -9,7 +9,7 @@ trilha: Sistema para escuelas y cursos
 servico: Sistema a medida para escuelas y cursos
 tipo_servico: Desarrollo de software a medida
 publico: Escuelas privadas y cursos que facturan desde unos R$ 150 mil al mes (reales brasileños)
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # La matrícula entra sola y la cuota mensual también
@@ -51,10 +51,6 @@ Todavía no tenemos una escuela en operación para mostrar. El sistema que lleva
 2. **Propuesta con precio cerrado**, en tres opciones, con la lista escrita de lo que el sistema va a hacer y el plazo de cada parte.
 3. **La primera parte en uso antes que el resto.** Si la matrícula está cerca, se empieza por ella.
 4. **Después de la puesta en marcha, seguimos juntos**, con monitoreo y soporte directo con quien lo construyó.
-
-## La garantía
-
-Si, a los 30 días del sistema en funcionamiento, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
 
 ## Preguntas
 

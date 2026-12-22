@@ -9,7 +9,7 @@ trilha: For startups
 servico: Custom systems and AI consulting for startups
 tipo_servico: Custom software development
 publico: Startups and founders, with or without revenue, from 1 to 50 people
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # More customers every month without growing the spreadsheet
@@ -51,10 +51,6 @@ We do not have a startup running to show yet. The system that has been live the 
 2. **Fixed-price proposal**, in three options, with what will be done and the timeline of each part.
 3. **One step at a time.** The first delivery is small and goes into use soon. The next one only comes when it makes sense for your cash.
 4. **After it goes live, we stay with you**, with monitoring and support directly from the people who built it.
-
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
 
 ## Questions
 

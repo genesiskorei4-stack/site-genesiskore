@@ -9,7 +9,7 @@ trilha: Automatización para estudios
 servico: Automatización para estudios de servicios
 tipo_servico: Automatización de procesos
 publico: Estudios de abogacía, contabilidad e ingeniería que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # El estudio anda sin que usted revise cada plazo
@@ -61,10 +61,6 @@ En la [Fazenda CCA](/es/caso-fazenda-cca/), quien está en el campo manda audio,
 2. **Propuesta con precio cerrado**, en tres opciones, con la lista escrita de lo que se va a automatizar y el plazo de cada parte.
 3. **La primera automatización en uso antes del resto.** Las demás entran por fases.
 4. **Después de salir al aire, seguimos juntos**, con monitoreo y soporte directo con quien lo construyó.
-
-## La garantía
-
-Si, a los 30 días del sistema en el aire, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
 
 ## Preguntas
 

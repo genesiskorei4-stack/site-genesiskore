@@ -56,10 +56,6 @@ Mais perto de quem produz sob pedido, o sistema que a GenesisKore construiu para
 3. **A primeira parte em uso antes do resto.** Em geral, a que mais custa hoje: a ordem de produção ou o custo do produto.
 4. **Depois do ar, a gente continua junto**, com monitoramento e suporte direto com quem construiu.
 
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
-
 ## Perguntas
 
 ### A indústria precisa trocar de ERP para ter um sistema sob medida?

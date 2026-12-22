@@ -9,7 +9,7 @@ servico: Sistema sob medida para agências e empresas de eventos
 tipo_servico: Desenvolvimento de software sob medida
 publico: Agências e empresas de eventos que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de um evento sendo montado, em traço branco sobre azul: o palco com treliça e luzes, o telão com o cronograma, as mesas e a van do fornecedor chegando.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Cada evento no prazo e cada fornecedor no lugar
@@ -53,10 +53,6 @@ Mais perto de agência é o sistema que a GenesisKore construiu para a [GMF Grá
 2. **Proposta com preço fechado**, em três opções, com a lista escrita do que o sistema vai fazer e o prazo de cada parte.
 3. **A primeira parte em uso antes do resto.** Em geral, o orçamento ou o cronograma.
 4. **Depois do ar, a gente continua junto**, com monitoramento e suporte direto com quem construiu.
-
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
 
 ## Perguntas
 

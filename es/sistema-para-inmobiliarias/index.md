@@ -9,7 +9,7 @@ trilha: Sistema para inmobiliarias
 servico: Sistema a medida para inmobiliarias
 tipo_servico: Desarrollo de software a medida
 publico: Inmobiliarias y administradoras de alquileres que facturan desde unos R$ 150 mil al mes (reales brasileños)
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Del anuncio a la liquidación sin planilla en el medio
@@ -51,10 +51,6 @@ Inmobiliarias, todavía ninguna en operación con nosotros. El sistema que lleva
 2. **Propuesta con precio cerrado**, en tres opciones, con la lista escrita de lo que el sistema va a hacer y el plazo de cada parte.
 3. **La primera parte en uso antes que el resto.** En general, la cobranza del alquiler o el interesado del portal.
 4. **Después de la puesta en marcha, seguimos juntos**, con monitoreo y soporte directo con quien lo construyó.
-
-## La garantía
-
-Si, a los 30 días del sistema en funcionamiento, no hace lo que está escrito en la propuesta, devolvemos el 100% de la implementación.
 
 ## Preguntas
 

@@ -9,7 +9,7 @@ trilha: Automation for professional firms
 servico: Automation for professional service firms
 tipo_servico: Process automation
 publico: Law, accounting and engineering firms with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # The firm runs without you checking every deadline
@@ -61,10 +61,6 @@ At [Fazenda CCA](/en/case-fazenda-cca/), whoever is in the field sends audio, a 
 2. **A fixed-price proposal**, in three options, with the written list of what will be automated and the timeline for each part.
 3. **The first automation in use before the rest.** The others come in phases.
 4. **After go-live, we stay with you**, with monitoring and support directly from the people who built it.
-
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
 
 ## Questions
 

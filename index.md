@@ -62,7 +62,7 @@ Quando o problema é não saber se a empresa está ganhando dinheiro, quem entra
 
 ### Consultoria de IA para o seu negócio (o produto principal da Consultoria)
 
-Todo mundo fala de IA. Pouca gente sabe o que ela faz dentro da própria empresa. A equipe levanta como a sua empresa trabalha, confere vendo o trabalho acontecer e mostra onde a IA cabe na operação. Em geral, três semanas.
+Todo mundo fala de IA. Pouca gente sabe o que ela faz dentro da própria empresa. A equipe levanta como a sua empresa trabalha, confere vendo o trabalho acontecer e mostra onde a IA cabe na operação.
 
 1. **Entender a empresa.** Os processos e quem responde por cada um, o caminho do cliente, os sistemas em uso e exemplos reais de documentos. Uma tarefa de cada área é assistida, e a equipe mede uma semana de trabalho.
 2. **Onde a IA cabe.** Cada tarefa ganha um destino: IA de prateleira (Claude, ChatGPT, Gemini, o Copilot do Office), automação simples ou sistema sob medida. E a lista do que não comprar.
@@ -146,7 +146,7 @@ Não. Cada um é contratado sozinho. Quando a análise mostra que um sistema res
 
 ### O que é a Consultoria de IA?
 
-É o produto principal da Consultoria: a gente mostra quais tarefas a IA pode assumir, entrega a IA configurada com o jeito da empresa e dá uma aula ao vivo para a equipe, com um retorno 30 dias depois. Em geral, leva três semanas.
+É o produto principal da Consultoria: a gente mostra quais tarefas a IA pode assumir, entrega a IA configurada com o jeito da empresa e dá uma aula ao vivo para a equipe, com um retorno 30 dias depois.
 
 ### Quais ferramentas de IA vocês usam?
 

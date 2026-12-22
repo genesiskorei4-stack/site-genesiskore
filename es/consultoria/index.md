@@ -6,7 +6,7 @@ titulo: Consultoría de gestión para pequeñas y medianas empresas | GenesisKor
 titulo_curto: Consultoría de gestión | GenesisKore
 descricao: Consultoría de gestión para pequeñas y medianas empresas: IA, contabilidad de gestión, finanzas, procesos, mercado y cliente, para decidir con números.
 trilha: Consultoría de gestión
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Lo que hoy se decide por intuición pasa a tener número.
@@ -23,7 +23,7 @@ Para empresas que facturan desde unos R$ 150 mil al mes (reales brasileños), en
 
 **Qué recibe.** El equipo releva cómo trabaja su empresa, lo comprueba viendo el trabajo en marcha y muestra dónde cabe mejor la inteligencia artificial en la operación. Son seis etapas: entender la empresa, dónde cabe la IA, la IA lista para usar, la presentación, la clase con el equipo y el seguimiento a los 30 días.
 
-Usted recibe skills, agentes, asistentes listos, las herramientas recomendadas y los conectores, plugins y APIs que tienen sentido para su negocio, ya configurados. La presentación termina con la cuenta del ahorro, en tiempo y en dinero. Con Claude, ChatGPT, Gemini o Copilot. En general, tres semanas.
+Usted recibe skills, agentes, asistentes listos, las herramientas recomendadas y los conectores, plugins y APIs que tienen sentido para su negocio, ya configurados. La presentación termina con la cuenta del ahorro, en tiempo y en dinero. Con Claude, ChatGPT, Gemini o Copilot.
 
 [Las seis etapas y el kit en detalle](/es/consultoria-de-ia/)
 

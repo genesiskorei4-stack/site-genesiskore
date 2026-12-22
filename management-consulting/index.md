@@ -17,7 +17,7 @@ For companies with revenue from about R$ 150 thousand per month, in distribution
 
 “Everybody talks about AI. I have no idea what it would do in here.”
 
-What you get A map of where AI fits in your operation, and what calls for automation or a system. The AI set up the way your company works (skills, agents and connectors), a presentation with the savings in hours and in money, a live class with your team and a follow-up 30 days later. With Claude, ChatGPT, Gemini or Microsoft Copilot. Usually three weeks.
+What you get A map of where AI fits in your operation, and what calls for automation or a system. The AI set up the way your company works (skills, agents and connectors), a presentation with the savings in hours and in money, a live class with your team and a follow-up 30 days later. With Claude, ChatGPT, Gemini or Microsoft Copilot.
 
 What is usually missing is not a tool. The AI does not know the company, and the team does not know which task to use it for.
 

@@ -9,7 +9,7 @@ trilha: Systems for real estate agencies
 servico: Custom systems for real estate agencies
 tipo_servico: Custom software development
 publico: Real estate agencies and rental managers with revenue from about R$ 150 thousand per month (Brazilian reais)
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # From the listing to the owner payout with no spreadsheet in between
@@ -51,10 +51,6 @@ Real estate agencies: none running with us yet. The system that has been live th
 2. **Fixed-price proposal**, in three options, with the written list of what the system will do and the timeline of each part.
 3. **The first part in use before the rest.** Usually rent collection or the portal lead.
 4. **After it goes live, we stay with you**, with monitoring and support directly from the people who built it.
-
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
 
 ## Questions
 

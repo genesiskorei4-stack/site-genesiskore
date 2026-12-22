@@ -9,7 +9,7 @@ servico: Desenvolvimento de sistema sob medida
 tipo_servico: Desenvolvimento de software sob medida
 publico: Pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo do caminho de uma demanda, em traço branco sobre azul: o cliente pede pelo celular, o sistema da empresa registra, e saem a proposta, a tarefa da equipe e a cobrança paga.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Do primeiro pedido ao dinheiro na conta, sem depender de alguém lembrar
@@ -75,10 +75,6 @@ Se o problema é não saber se a empresa está ganhando dinheiro, quem entra é 
 4. **Depois do ar, a gente continua junto.** A mensalidade cobre hospedagem, monitoramento, correção e suporte. Se algo falha, o próprio sistema avisa a nossa equipe.
 
 Sem porcentagem sobre o faturamento e sem taxa escondida. Cada cliente tem o próprio banco de dados, separado dos outros, dentro da LGPD.
-
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
 
 ## Perguntas
 

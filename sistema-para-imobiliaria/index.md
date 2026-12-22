@@ -9,7 +9,7 @@ servico: Sistema sob medida para imobiliárias
 tipo_servico: Desenvolvimento de software sob medida
 publico: Imobiliárias e administradoras de aluguel que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma imobiliária em ação, em traço branco sobre azul: um prédio, duas casas, a placa de aluga, o corretor com o interessado e o carro.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Do anúncio ao repasse sem planilha no meio
@@ -51,10 +51,6 @@ Imobiliária, ainda nenhuma em operação com a gente. O sistema no ar há mais 
 2. **Proposta com preço fechado**, em três opções, com a lista escrita do que o sistema vai fazer e o prazo de cada parte.
 3. **A primeira parte em uso antes do resto.** Em geral, a cobrança do aluguel ou o interessado do portal.
 4. **Depois do ar, a gente continua junto**, com monitoramento e suporte direto com quem construiu.
-
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
 
 ## Perguntas
 

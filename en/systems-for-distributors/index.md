@@ -70,10 +70,6 @@ For those who deliver with their own trucks, the fleet and tire app from [Rastro
 
 The full step by step is in [custom systems](/en/custom-systems/).
 
-## The guarantee
-
-If, within 30 days of the system going live, it does not do what is written in the proposal, we refund 100% of the implementation.
-
 ## Questions
 
 ### Do I need to change ERPs to have a custom system?

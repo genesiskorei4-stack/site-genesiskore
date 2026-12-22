@@ -9,7 +9,7 @@ servico: Sistemas sob medida e consultoria de IA para startups
 tipo_servico: Desenvolvimento de software sob medida
 publico: Startups e fundadores, com ou sem receita, de 1 a 50 pessoas
 desenho: Desenho ilustrativo de uma startup em corte, em traço branco sobre azul: o escritório aberto com o quadro de tarefas, o telão da receita recorrente, a mesa com notebooks e as ferramentas ligadas entre si.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Mais clientes todo mês sem crescer a planilha
@@ -51,10 +51,6 @@ Ainda não temos startup em operação para mostrar. O sistema no ar há mais te
 2. **Proposta com preço fechado**, em três opções, com o que vai ser feito e o prazo de cada parte.
 3. **Um passo de cada vez.** A primeira entrega é pequena e entra em uso logo. A próxima só vem quando fizer sentido para o caixa.
 4. **Depois do ar, a gente continua junto**, com monitoramento e suporte direto com quem construiu.
-
-## A garantia
-
-Se, em 30 dias do sistema no ar, ele não fizer o que está escrito na proposta, a gente devolve 100% da implementação.
 
 ## Perguntas
 
