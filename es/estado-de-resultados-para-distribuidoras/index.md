@@ -7,7 +7,7 @@ titulo_curto: DRE de gestión para distribuidoras | GenesisKore
 descricao: Cómo armar el estado de resultados de gestión de una distribuidora en Brasil: el orden de las líneas, lo que queda fuera del margen y un modelo en planilla.
 etiqueta: Gestión financiera
 trilha: DRE de gestión para distribuidoras
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # DRE de gestión para distribuidoras: cómo armarlo y modelo para descargar
@@ -43,7 +43,7 @@ Con muchos productos, hacer eso a mano todos los meses se vuelve pesado. Ahí co
 
 ## Qué cambia en 2027
 
-En enero de 2027 la CBS empieza a cobrarse en lugar del PIS y de la Cofins, tributos federales brasileños sobre la venta ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). La línea de impuesto sobre la venta cambia de cuenta, y con ella el margen de cada producto. Para saber cómo queda la regla de cada producto de su distribuidora, confírmelo con su contador: este modelo es de gestión y no reemplaza la liquidación de impuestos.
+El 1 de marzo de 2027 la CBS empieza a cobrarse en lugar del PIS y de la Cofins, tributos federales brasileños sobre la venta ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). El inicio estaba previsto para enero, y el [acuerdo homologado en el Supremo Tribunal Federal el 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) lo postergó dos meses. La línea de impuesto sobre la venta cambia de cuenta, y con ella el margen de cada producto. Para saber cómo queda la regla de cada producto de su distribuidora, confírmelo con su contador: este modelo es de gestión y no reemplaza la liquidación de impuestos.
 
 ## Cómo usar el modelo
 

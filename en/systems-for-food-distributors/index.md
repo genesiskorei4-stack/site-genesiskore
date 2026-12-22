@@ -10,12 +10,12 @@ trilha: Food distributors
 servico: Custom system for food distributors
 tipo_servico: Custom software development
 publico: Food distributors with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # System for food distributors, with the profit of each sale
 
-GenesisKore builds custom systems for food distributors with revenue from about R$ 150 thousand per month (Brazilian reais). For a food company, we built a dashboard that reads the notas fiscais (the Brazilian electronic invoices) and shows the profit of each sale, by product and point of sale, with nobody typing anything. That is where most food distributors start.
+GenesisKore, based in São Paulo, Brazil, builds custom systems for food distributors with revenue from about R$ 150 thousand per month (Brazilian reais). For a food company, we built a dashboard that reads the notas fiscais (the Brazilian electronic invoices) and shows the profit of each sale, by product and point of sale, with nobody typing anything. That is where most food distributors start.
 
 ## What weighs on a food distributor
 
@@ -47,7 +47,7 @@ If the distributor sells few products, to few customers, and the ERP report alre
 
 ## What changes in 2027
 
-In January 2027 the CBS (a new federal tax) starts being charged in place of PIS and Cofins, two current federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), and the calculation of each product's cost changes. The system reads the invoice's IBS and CBS fields from day one. As for the rule for each product, confirm it with your accountant.
+On March 1, 2027 the CBS (a new federal tax) starts being charged in place of PIS and Cofins, two current federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), and the calculation of each product's cost changes. It was due to start in January, and a [settlement approved at the Brazilian Supreme Court on December 21, 2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) pushed it back by two months. The system reads the invoice's IBS and CBS fields from day one. As for the rule for each product, confirm it with your accountant.
 
 ## Questions
 

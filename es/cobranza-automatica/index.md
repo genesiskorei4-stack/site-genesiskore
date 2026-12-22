@@ -10,12 +10,12 @@ trilha: Cobranza automática
 servico: Secuencia de cobranza automática con baja
 tipo_servico: Automatización de cobranza a medida
 publico: Pequeñas y medianas empresas que venden a plazo y facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Cobranza automática de clientes, con aviso antes del vencimiento y baja cuando se paga
 
-GenesisKore construye la secuencia de cobranza de la empresa: el cliente recibe un aviso antes del vencimiento, un recordatorio después, y la cuenta se da por pagada cuando entra el dinero. El equipo solo interviene en el caso que pide una conversación.
+GenesisKore, de São Paulo, Brasil, construye la secuencia de cobranza de la empresa: el cliente recibe un aviso antes del vencimiento, un recordatorio después, y la cuenta se da por pagada cuando entra el dinero. El equipo solo interviene en el caso que pide una conversación.
 
 ## Cómo suele andar la cobranza hoy
 

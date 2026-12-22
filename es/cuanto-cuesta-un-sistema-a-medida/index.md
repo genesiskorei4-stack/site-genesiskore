@@ -7,12 +7,12 @@ titulo_curto: Cuánto cuesta un sistema a medida | GenesisKore
 descricao: Precio bajo consulta: qué pesa en el valor de un sistema a medida, qué entra en la implementación y la mensualidad y qué preguntar al comparar propuestas.
 etiqueta: Precio
 trilha: Cuánto cuesta
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Cuánto cuesta un sistema a medida para una empresa
 
-En GenesisKore el precio es bajo consulta, porque cada sistema se hace a medida: depende de cuántos procesos cubre el sistema, con cuántos sistemas conversa y cuántas personas lo usan. Después de la conversación de diagnóstico, la propuesta viene en tres opciones con precio cerrado. La primera resuelve el dolor principal, la del medio resuelve el dolor principal y dos más, y la de arriba cubre la operación entera. Está la implementación, que se paga una vez, y la mensualidad, que mantiene el sistema en funcionamiento.
+En GenesisKore, de São Paulo, Brasil, el precio es bajo consulta, porque cada sistema se hace a medida: depende de cuántos procesos cubre el sistema, con cuántos sistemas conversa y cuántas personas lo usan. Después de la conversación de diagnóstico, la propuesta viene en tres opciones con precio cerrado. La primera resuelve el dolor principal, la del medio resuelve el dolor principal y dos más, y la de arriba cubre la operación entera. Está la implementación, que se paga una vez, y la mensualidad, que mantiene el sistema en funcionamiento.
 
 ## Qué entra en la implementación
 

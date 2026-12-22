@@ -27,4 +27,4 @@ Na conversa de diagnóstico você mostra como o trabalho acontece hoje, e sai de
 
 Ajuda muito saber duas coisas: o faturamento mensal aproximado da empresa e a tarefa que mais toma o tempo da equipe hoje. Com isso a gente já chega na conversa sabendo se faz sentido, e diz logo se não fizer.
 
-Resumo: Como falar com a GenesisKore: formulário de diagnóstico, e-mail, Instagram e LinkedIn.
+Resumo: Fale com a GenesisKore, de São Paulo, que faz sistemas sob medida e consultoria de gestão: formulário de diagnóstico, e-mail e redes.

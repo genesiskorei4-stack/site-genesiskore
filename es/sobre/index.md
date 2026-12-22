@@ -6,7 +6,7 @@ titulo: Quiénes somos y los cuatro socios | GenesisKore
 titulo_curto: Quiénes somos | GenesisKore
 descricao: Quién es GenesisKore, quiénes son los cuatro socios, para quién hace sistemas a medida y consultoría de gestión, y cómo trabaja.
 trilha: Quiénes somos
-atualizado: 2026-12-20
+atualizado: 2026-12-22
 ---
 
 # Sobre GenesisKore
@@ -58,6 +58,16 @@ Es dueño de Só Pesados Truck Center desde enero de 2026 y lidia todos los día
 Socio
 
 Estudia Ciencias Económicas en la FIA Business School y preside FIA Startups, la liga de emprendimiento de la facultad. Lee balances y estados de resultados y trabaja con margen de contribución y punto de equilibrio. En la Empresa Júnior de la FIA pasó por el área comercial y por marketing, con prospección, propuesta y atención a clientes.
+
+## ¿GenesisKore es confiable? Lo que se puede comprobar
+
+GenesisKore es una empresa nueva, de agosto de 2025. Antes de la primera conversación, usted puede comprobar:
+
+- Lo que dice el cliente: Theodoro Janz, fundador de AUTH, recomendó a GenesisKore con su nombre en LinkedIn el 29/10/2026. AUTH nos contrató tres veces: el emisor de certificados, el sistema del equipo y la plataforma general. El texto está en la [página de AUTH](https://genesiskore.com/es/caso-auth/).
+- Los sistemas, con el nombre de quien los encargó: AUTH y [Rastro](https://genesiskore.com/es/caso-rastro/), en operación, y los que construimos para [Fazenda CCA](https://genesiskore.com/es/caso-fazenda-cca/) y [GMF Gráfica](https://genesiskore.com/es/caso-gmf/).
+- Quién lo hace: los cuatro socios están en esta página, con nombre, formación y LinkedIn.
+- Lo que falta: todavía no tenemos una distribuidora en operación para mostrar, y la [página del sector](https://genesiskore.com/es/sistema-para-distribuidoras/) lo dice.
+- Lo que queda por escrito: la propuesta trae el precio cerrado y la lista de lo que hará el sistema.
 
 ## ¿Cómo trabaja GenesisKore?
 

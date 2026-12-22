@@ -8,12 +8,12 @@ trilha: Ficha de cliente e peças
 servico: Ficha de cliente e controle de peças fora da vitrine
 tipo_servico: Sistema sob medida para varejo de alto valor
 publico: Joalherias, relojoarias e lojas de luxo com mais de uma vendedora
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Ficha de cliente e controle de peças fora da vitrine, para joalheria e loja de luxo
 
-A GenesisKore constrói o sistema que guarda duas coisas que hoje moram na cabeça da equipe: o que cada cliente gosta e comprou, e onde está cada peça que saiu da loja.
+A GenesisKore, de São Paulo, constrói o sistema que guarda duas coisas que hoje moram na cabeça da equipe: o que cada cliente gosta e comprou, e onde está cada peça que saiu da loja.
 
 ## O que se perde sem isso
 

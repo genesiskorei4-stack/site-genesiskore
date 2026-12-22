@@ -6,7 +6,7 @@ descricao: Como montar o DRE gerencial de uma distribuidora: a ordem das linhas,
 etiqueta: Gestão financeira
 trilha: DRE gerencial para distribuidora
 tipo_pagina: Article
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # DRE gerencial para distribuidora: como montar e modelo para baixar
@@ -42,7 +42,7 @@ Com muitos produtos, fazer isso na mão todo mês fica pesado. Daí vale ler a m
 
 ## O que muda em 2027
 
-Em janeiro de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). A linha de imposto sobre a venda muda de conta, e com ela a margem de cada produto. Para saber como fica a regra de cada produto da sua distribuidora, confirme com o seu contador: este modelo é gerencial e não substitui a apuração.
+Em 1º de março de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). O começo seria em janeiro, e o [acordo homologado no STF em 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) adiou a cobrança por dois meses. A linha de imposto sobre a venda muda de conta, e com ela a margem de cada produto. Para saber como fica a regra de cada produto da sua distribuidora, confirme com o seu contador: este modelo é gerencial e não substitui a apuração.
 
 ## Como usar o modelo
 

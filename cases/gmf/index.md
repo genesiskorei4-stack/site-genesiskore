@@ -71,4 +71,4 @@ Quem produz sob pedido encontra na página de [sistema para indústria](https://
 
 [AUTH](https://genesiskore.com/cases/auth/) · [Fazenda CCA](https://genesiskore.com/cases/fazenda-cca/) · [Rastro](https://genesiskore.com/cases/rastro/)
 
-Resumo: O sistema de pedidos que a GenesisKore construiu para a GMF Gráfica Rápida: cada pedido no seu passo, a arte com versão e aprovação, o link para o cliente acompanhar e o caixa dos próximos 30 dias.
+Resumo: O sistema de pedidos que a GenesisKore construiu para a GMF Gráfica Rápida: cada pedido no seu passo, a arte com aprovação e o link para o cliente acompanhar.

@@ -27,4 +27,4 @@ In the diagnosis conversation you show how the work happens today, and you leave
 
 It helps a lot to know two things: the company's approximate monthly revenue and the task that takes up most of the team's time today. With that we already come to the conversation knowing whether it makes sense, and we say so right away if it doesn't.
 
-Resumo: How to reach GenesisKore: diagnosis form, e-mail, Instagram, TikTok and LinkedIn.
+Resumo: Contact GenesisKore, a custom systems and management consulting company in São Paulo, Brazil: diagnosis form, e-mail and social profiles.

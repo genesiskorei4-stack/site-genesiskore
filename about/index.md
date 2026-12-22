@@ -3,7 +3,7 @@
 
 # About GenesisKore
 
-Updated on December 20, 2026.
+Updated on December 22, 2026.
 
 The company grew and still depends on you. GenesisKore builds custom systems and automations, and organizes the management behind them, for small and mid-sized Brazilian companies that have already made it and still depend on the owner, or on a single person, for everything to work.
 
@@ -52,6 +52,16 @@ He has owned Só Pesados Truck Center since January 2026 and deals with cash, st
 Partner
 
 He studies Economics at FIA Business School and is president of FIA Startups, the school's entrepreneurship league. He reads balance sheets and income statements and works with contribution margin and break-even. At FIA's junior enterprise he worked in sales and marketing, on prospecting, proposals and client service.
+
+## Is GenesisKore reliable? What you can check
+
+GenesisKore is a young company, founded in August 2025. Before the first conversation, you can check:
+
+- What the client says: Theodoro Janz, founder of AUTH, recommended GenesisKore under his own name on LinkedIn on October 29, 2026. AUTH hired us three times: the certificate issuer, the team system and the general platform. The text is on the [AUTH page](https://genesiskore.com/en/case-auth/).
+- The systems, with the name of who ordered them: AUTH and [Rastro](https://genesiskore.com/en/case-rastro/), in operation, and the ones we built for [Fazenda CCA](https://genesiskore.com/en/case-fazenda-cca/) and [GMF Gráfica](https://genesiskore.com/en/case-gmf/).
+- Who does the work: the four partners are on this page, with name, education and LinkedIn.
+- What is missing: we do not have a distributor in operation to show yet, and the [page for that sector](https://genesiskore.com/en/systems-for-distributors/) says so.
+- What is put in writing: the proposal has the fixed price and the list of what the system will do.
 
 ## How does GenesisKore work?
 

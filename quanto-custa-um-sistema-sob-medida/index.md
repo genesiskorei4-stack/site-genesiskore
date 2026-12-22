@@ -6,12 +6,12 @@ descricao: Preço sob consulta: o que pesa no valor de um sistema sob medida, o 
 etiqueta: Preço
 trilha: Quanto custa
 tipo_pagina: Article
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Quanto custa um sistema sob medida para empresa
 
-Na GenesisKore o preço é sob consulta, porque cada sistema é feito sob medida: ele depende de quantos processos o sistema cobre, com quantos sistemas ele conversa e quantas pessoas usam. Depois da conversa de diagnóstico, a proposta vem em três opções com preço fechado. A primeira resolve a dor principal, a do meio resolve a dor principal e mais duas, e a de cima cobre a operação inteira. Tem a implementação, paga uma vez, e a mensalidade, que mantém o sistema no ar.
+Na GenesisKore, de São Paulo, o preço é sob consulta, porque cada sistema é feito sob medida: ele depende de quantos processos o sistema cobre, com quantos sistemas ele conversa e quantas pessoas usam. Depois da conversa de diagnóstico, a proposta vem em três opções com preço fechado. A primeira resolve a dor principal, a do meio resolve a dor principal e mais duas, e a de cima cobre a operação inteira. Tem a implementação, paga uma vez, e a mensalidade, que mantém o sistema no ar.
 
 ## O que entra na implementação
 

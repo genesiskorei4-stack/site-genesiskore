@@ -10,12 +10,12 @@ trilha: Automated documents
 servico: Automatic generation of certificates, technical reports and receipts
 tipo_servico: Custom document automation
 publico: Service companies and high-value retailers that issue one document per job
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Certificates, technical reports and receipts generated automatically, the moment the work ends
 
-GenesisKore builds the system that puts the document together on its own: whoever did the work fills in the data once, and the certificate, the technical report or the receipt comes out ready, with a QR code to verify it, and reaches the customer without anyone assembling it.
+GenesisKore, based in São Paulo, Brazil, builds the system that puts the document together on its own: whoever did the work fills in the data once, and the certificate, the technical report or the receipt comes out ready, with a QR code to verify it, and reaches the customer without anyone assembling it.
 
 ## For those who issue one document per job
 

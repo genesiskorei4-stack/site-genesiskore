@@ -8,12 +8,12 @@ trilha: Sistema de pedidos B2B
 servico: Sistema de pedidos B2B sob medida
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras, atacados e fabricantes que vendem para lojistas e revendas
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Sistema de pedidos B2B para lojistas, revendas e representantes
 
-A GenesisKore constrói sistemas de pedidos B2B sob medida. Cada lojista ou revenda entra com o próprio acesso, vê a tabela de preço dele, faz o pedido, acompanha cada etapa e baixa a nota e o boleto sem precisar perguntar a ninguém. O pedido cai no ERP sem digitação. Na AUTH, em operação, as lojas parceiras mandam as peças e acompanham cada etapa, com prazo, por um portal assim.
+A GenesisKore, de São Paulo, constrói sistemas de pedidos B2B sob medida. Cada lojista ou revenda entra com o próprio acesso, vê a tabela de preço dele, faz o pedido, acompanha cada etapa e baixa a nota e o boleto sem precisar perguntar a ninguém. O pedido cai no ERP sem digitação. Na AUTH, em operação, as lojas parceiras mandam as peças e acompanham cada etapa, com prazo, por um portal assim.
 
 ## O que o portal tem
 

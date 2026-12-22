@@ -9,7 +9,7 @@ trilha: Systems for distributors
 servico: Custom systems for distributors and wholesalers
 tipo_servico: Custom software development
 publico: Distributors and wholesalers with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Every order becomes an invoice and you see how much was left
@@ -44,7 +44,7 @@ If what holds you back is stock in more than one warehouse, with bin locations a
 
 ## What changes in 2027
 
-In January 2027 the CBS starts being charged in place of PIS and Cofins, all of them Brazilian federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). For anyone who calculates margin from the invoice, the cost of each product is worked out differently. The systems GenesisKore builds read the IBS and CBS fields (the new Brazilian consumption taxes) of the invoice from day one. As for the tax rule of each product, confirm it with your accountant: we do not give tax opinions.
+On March 1, 2027 the CBS starts being charged in place of PIS and Cofins, all of them Brazilian federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). It was due to start in January, and a [settlement approved at the Brazilian Supreme Court on December 21, 2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) pushed it back by two months. For anyone who calculates margin from the invoice, the cost of each product is worked out differently. The systems GenesisKore builds read the IBS and CBS fields (the new Brazilian consumption taxes) of the invoice from day one. As for the tax rule of each product, confirm it with your accountant: we do not give tax opinions.
 
 ## By line of business
 

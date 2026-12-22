@@ -8,12 +8,12 @@ trilha: Consultoria financeira
 servico: Consultoria financeira para pequenas e médias empresas
 tipo_servico: Consultoria de gestão financeira
 publico: Donos de pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Consultoria financeira para o dono que vende bem e não sabe quanto sobra
 
-A Consultoria de gestão da GenesisKore faz consultoria financeira para pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês. Ela refaz o resultado dos últimos 12 meses num DRE gerencial, mostra onde a margem vaza por produto, cliente e canal, e projeta o caixa dos próximos meses. Trabalha junto com o contador, nunca no lugar dele.
+A Consultoria de gestão da GenesisKore, de São Paulo, faz consultoria financeira para pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês. Ela refaz o resultado dos últimos 12 meses num DRE gerencial, mostra onde a margem vaza por produto, cliente e canal, e projeta o caixa dos próximos meses. Trabalha junto com o contador, nunca no lugar dele.
 
 ## O que você recebe
 

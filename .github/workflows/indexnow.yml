@@ -9,8 +9,8 @@ on:
     paths:
       - 'index.html'
       - 'index.md'
-      - '*/index.html'
-      - '*/index.md'
+      - '**/index.html'
+      - '**/index.md'
       - 'llms.txt'
       - 'sitemap.xml'
   workflow_dispatch:

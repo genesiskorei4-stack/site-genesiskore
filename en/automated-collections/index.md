@@ -10,12 +10,12 @@ trilha: Automated collections
 servico: Automated collections sequence with payment posting
 tipo_servico: Custom collections automation
 publico: Small and mid-sized companies that sell on credit, with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Automated customer collections, with a notice before the due date and the invoice closed when it is paid
 
-GenesisKore builds the company's collections sequence: the customer is notified before the due date, reminded after it, and the receivable is marked as paid when the money comes in. The team only steps in on the cases that call for a conversation.
+GenesisKore, based in São Paulo, Brazil, builds the company's collections sequence: the customer is notified before the due date, reminded after it, and the receivable is marked as paid when the money comes in. The team only steps in on the cases that call for a conversation.
 
 ## How collections usually run today
 

@@ -9,7 +9,7 @@ servico: Sistema sob medida para indústrias
 tipo_servico: Desenvolvimento de software sob medida
 publico: Indústrias pequenas que faturam a partir de uns R$ 150 mil por mês
 desenho: Desenho ilustrativo de uma indústria, em traço branco sobre azul: os silos, a fábrica com chaminé e a linha de produção em corte, com a prensa, a esteira, o braço robótico e o palete pronto.
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # A fábrica produz o que vendeu e você sabe quanto custou
@@ -41,7 +41,7 @@ Tem ERP pronto com ordem de produção e ficha técnica. Se o seu já tem e a eq
 
 Máquina ligada direto ao sistema, sensor de parada e coleta automática do chão de fábrica são outro tipo de projeto. Se é disso que a sua fábrica precisa, a gente diz na conversa e não vende o que não é nosso.
 
-Em janeiro de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), e o custo de cada produto muda de conta. A regra de cada produto, confirme com o seu contador: a gente não dá parecer tributário.
+Em 1º de março de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), e o custo de cada produto muda de conta. O começo seria em janeiro, e o [acordo homologado no STF em 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) adiou a cobrança por dois meses. A regra de cada produto, confirme com o seu contador: a gente não dá parecer tributário.
 
 ## O que já está em operação
 

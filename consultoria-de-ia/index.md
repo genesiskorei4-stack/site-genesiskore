@@ -8,12 +8,12 @@ trilha: Consultoria de IA
 servico: Consultoria de IA para pequenas e médias empresas
 tipo_servico: Consultoria de inteligência artificial para empresas
 publico: Donos de pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Consultoria de IA para o seu negócio
 
-A Consultoria de IA é o produto principal da Consultoria de gestão da GenesisKore. A equipe levanta como a sua empresa trabalha, confere isso vendo o trabalho acontecer, e mostra onde a inteligência artificial cabe melhor na operação. Você recebe as skills, os agentes, as ferramentas e os conectores que fazem sentido para o seu negócio, já configurados. Antes da aula com a equipe, uma apresentação mostra tudo o que foi montado, quanto tempo e dinheiro isso devolve. Em geral, leva três semanas.
+A Consultoria de IA da GenesisKore, de São Paulo, é para o dono de pequena ou média empresa que quer usar inteligência artificial no trabalho e não sabe por onde começar. É o produto principal da Consultoria de gestão. A equipe levanta como a sua empresa trabalha, confere isso vendo o trabalho acontecer, e mostra onde a inteligência artificial cabe melhor na operação. Você recebe as skills, os agentes, as ferramentas e os conectores que fazem sentido para o seu negócio, já configurados. Antes da aula com a equipe, uma apresentação mostra tudo o que foi montado, quanto tempo e dinheiro isso devolve. Em geral, leva três semanas.
 
 ## O problema
 

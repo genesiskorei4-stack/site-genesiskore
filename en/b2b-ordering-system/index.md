@@ -10,12 +10,12 @@ trilha: B2B ordering system
 servico: Custom B2B ordering system
 tipo_servico: Custom software development
 publico: Distributors, wholesalers and manufacturers that sell to retailers and resellers
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # B2B ordering system for retailers, resellers and sales reps
 
-GenesisKore builds custom B2B ordering systems. Each retailer or reseller logs in with their own access, sees their own price list, places the order, follows each step and downloads the nota fiscal (the Brazilian electronic invoice) and the boleto (a Brazilian bank payment slip) without having to ask anyone. The order lands in the ERP with no typing. At AUTH, in operation, partner stores send in their pieces and follow each step, with a deadline, through a portal like this.
+GenesisKore, based in São Paulo, Brazil, builds custom B2B ordering systems. Each retailer or reseller logs in with their own access, sees their own price list, places the order, follows each step and downloads the nota fiscal (the Brazilian electronic invoice) and the boleto (a Brazilian bank payment slip) without having to ask anyone. The order lands in the ERP with no typing. At AUTH, in operation, partner stores send in their pieces and follow each step, with a deadline, through a portal like this.
 
 ## What the portal has
 

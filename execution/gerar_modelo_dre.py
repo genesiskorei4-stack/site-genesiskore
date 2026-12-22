@@ -182,7 +182,7 @@ def aba_como_usar(wb):
         ('6. Compare os meses lado a lado: a pergunta não é quanto vendeu, é quanto sobrou e por quê.', False),
         ('', False),
         ('Regime tributário e regra de cada produto são com o seu contador. Este modelo é gerencial: serve para decidir, e não substitui o DRE contábil.', False),
-        ('A partir de janeiro de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins (Lei Complementar 214/2025). A linha de impostos sobre a venda muda de conta: confirme com o contador.', False),
+        ('A partir de 1º de março de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins (Lei Complementar 214/2025). A linha de impostos sobre a venda muda de conta: confirme com o contador.', False),
         ('', False),
         ('Modelo da GenesisKore, de São Paulo. Sistemas sob medida e consultoria de gestão: https://genesiskore.com/dre-gerencial-para-distribuidora/', False),
     ]

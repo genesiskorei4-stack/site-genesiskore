@@ -10,12 +10,12 @@ trilha: Distribuidoras de alimentos
 servico: Sistema a medida para distribuidoras de alimentos
 tipo_servico: Desarrollo de software a medida
 publico: Distribuidoras de alimentos que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Sistema para distribuidoras de alimentos, con la ganancia de cada venta
 
-GenesisKore construye sistemas a medida para distribuidoras de alimentos que facturan desde unos R$ 150 mil al mes (reales brasileños). Para una empresa de alimentos, construimos un panel que lee las notas fiscales (las facturas electrónicas brasileñas) y muestra la ganancia de cada venta, por producto y punto de venta, sin que nadie cargue nada. Por ahí empieza la mayoría de las distribuidoras de alimentos.
+GenesisKore, de São Paulo, Brasil, construye sistemas a medida para distribuidoras de alimentos que facturan desde unos R$ 150 mil al mes (reales brasileños). Para una empresa de alimentos, construimos un panel que lee las notas fiscales (las facturas electrónicas brasileñas) y muestra la ganancia de cada venta, por producto y punto de venta, sin que nadie cargue nada. Por ahí empieza la mayoría de las distribuidoras de alimentos.
 
 ## Lo que pesa en una distribuidora de alimentos
 
@@ -47,7 +47,7 @@ Si la distribuidora vende pocos productos, a pocos clientes, y el informe del ER
 
 ## Qué cambia en 2027
 
-En enero de 2027 la CBS (el nuevo tributo federal brasileño sobre el consumo) pasa a cobrarse en lugar del PIS y de la Cofins ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), y la cuenta del costo de cada producto cambia. El sistema lee los campos del IBS y de la CBS de la nota desde el primer día. La regla de cada producto, confírmela con su contador.
+El 1 de marzo de 2027 la CBS (el nuevo tributo federal brasileño sobre el consumo) pasa a cobrarse en lugar del PIS y de la Cofins ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), y la cuenta del costo de cada producto cambia. El inicio estaba previsto para enero, y el [acuerdo homologado en el Supremo Tribunal Federal el 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) lo postergó dos meses. El sistema lee los campos del IBS y de la CBS de la nota desde el primer día. La regla de cada producto, confírmela con su contador.
 
 ## Preguntas
 

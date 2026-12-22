@@ -7,12 +7,12 @@ titulo_curto: How much a custom system costs | GenesisKore
 descricao: Price on request: what weighs on the price of a custom system, what goes into setup and the monthly fee, and what to ask when comparing proposals.
 etiqueta: Price
 trilha: How much it costs
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # How much a custom system costs for a company
 
-At GenesisKore the price is on request, because each system is custom-built: it depends on how many processes the system covers, how many systems it talks to and how many people use it. After the diagnostic conversation, the proposal comes in three options with a fixed price. The first solves the main pain, the middle one solves the main pain and two more, and the top one covers the whole operation. There is the setup, paid once, and the monthly fee, which keeps the system running.
+At GenesisKore, based in São Paulo, Brazil, the price is on request, because each system is custom-built: it depends on how many processes the system covers, how many systems it talks to and how many people use it. After the diagnostic conversation, the proposal comes in three options with a fixed price. The first solves the main pain, the middle one solves the main pain and two more, and the top one covers the whole operation. There is the setup, paid once, and the monthly fee, which keeps the system running.
 
 ## What goes into the setup
 

@@ -10,12 +10,12 @@ trilha: AI Consulting
 servico: AI Consulting for small and mid-sized companies
 tipo_servico: Artificial intelligence consulting for businesses
 publico: Owners of small and mid-sized companies with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # AI Consulting for your business
 
-AI Consulting is the main product of GenesisKore Management Consulting. Our team maps how your company works, checks it by watching the work being done, and shows where artificial intelligence fits best in the operation. You get the skills, agents, tools and connectors that make sense for your business, already set up. Before the class with your team, a presentation shows everything that was built, how much time and money it gives back. It usually takes three weeks.
+AI Consulting by GenesisKore, based in São Paulo, Brazil, is for owners of small and mid-sized companies who want to use artificial intelligence at work and do not know where to start. It is the main product of our Management Consulting. Our team maps how your company works, checks it by watching the work being done, and shows where artificial intelligence fits best in the operation. You get the skills, agents, tools and connectors that make sense for your business, already set up. Before the class with your team, a presentation shows everything that was built, how much time and money it gives back. It usually takes three weeks.
 
 ## The problem
 

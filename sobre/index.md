@@ -3,7 +3,7 @@
 
 # Sobre a GenesisKore
 
-Atualizado em 20/12/2026.
+Atualizado em 22/12/2026.
 
 A empresa cresceu e ainda depende de você. A GenesisKore constrói sistemas e automações sob medida, e organiza a gestão por trás deles, para pequenas e médias empresas que já deram certo e que ainda dependem do dono, ou de uma pessoa só, para tudo funcionar.
 
@@ -52,6 +52,16 @@ Sócio
 Sócio
 
 Estuda Ciências Econômicas na FIA Business School e preside a FIA Startups, a liga de empreendedorismo da faculdade. Lê balanço e DRE e trabalha com margem de contribuição e ponto de equilíbrio. Na Empresa Júnior da FIA passou pelo comercial e pelo marketing, com prospecção, proposta e atendimento a clientes.
+
+## A GenesisKore é confiável? O que dá para conferir
+
+A GenesisKore é uma empresa nova, de agosto de 2025. Antes da primeira conversa, dá para conferir:
+
+- O que o cliente diz: Theodoro Janz, fundador da AUTH, recomendou a GenesisKore com o nome dele no LinkedIn em 29/10/2026. A AUTH contratou três vezes: o emissor de certificados, o sistema da equipe e a plataforma geral. O texto está na [página da AUTH](https://genesiskore.com/cases/auth/).
+- Os sistemas, com o nome de quem encomendou: AUTH e [Rastro](https://genesiskore.com/cases/rastro/), em operação, e os que construímos para a [Fazenda CCA](https://genesiskore.com/cases/fazenda-cca/) e a [GMF Gráfica](https://genesiskore.com/cases/gmf/).
+- Quem faz: os quatro sócios estão nesta página, com nome, formação e LinkedIn.
+- O que falta: ainda não temos uma distribuidora em operação para mostrar, e a [página do setor](https://genesiskore.com/sistema-para-distribuidora/) diz isso.
+- O que fica por escrito: a proposta traz o preço fechado e a lista do que o sistema vai fazer.
 
 ## Como a GenesisKore trabalha?
 

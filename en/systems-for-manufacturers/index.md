@@ -9,7 +9,7 @@ trilha: Systems for manufacturers
 servico: Custom systems for manufacturers
 tipo_servico: Custom software development
 publico: Small manufacturers with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # The factory makes what was sold and you know what it cost
@@ -41,7 +41,7 @@ There are off-the-shelf ERPs with production orders and bills of materials. If y
 
 Machines connected directly to the system, downtime sensors and automatic data collection from the shop floor are another kind of project. If that is what your factory needs, we say so in the conversation and do not sell what is not ours.
 
-In January 2027 the CBS starts being charged in place of PIS and Cofins, all of them Brazilian federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), and the cost of each product is worked out differently. As for the rule of each product, confirm it with your accountant: we do not give tax opinions.
+On March 1, 2027 the CBS starts being charged in place of PIS and Cofins, all of them Brazilian federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), and the cost of each product is worked out differently. It was due to start in January, and a [settlement approved at the Brazilian Supreme Court on December 21, 2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) pushed it back by two months. As for the rule of each product, confirm it with your accountant: we do not give tax opinions.
 
 ## What is already in operation
 

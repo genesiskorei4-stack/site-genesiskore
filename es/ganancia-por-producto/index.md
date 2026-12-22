@@ -10,12 +10,12 @@ trilha: Ganancia por producto
 servico: Panel de ganancia por producto a partir de las notas fiscales
 tipo_servico: Panel financiero a medida
 publico: Pequeñas y medianas empresas que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Panel de ganancia por producto, cliente y canal, leído de las notas fiscales
 
-GenesisKore construye paneles financieros a medida que leen el XML de las notas fiscales (las facturas electrónicas brasileñas) de venta y de compra y muestran la ganancia de cada producto, cliente, vendedor y canal, sin que nadie cargue nada. Para una empresa de alimentos, el panel muestra la ganancia de cada venta por producto y punto de venta. Funciona con Bling, Omie, Tiny (ERP muy usados en Brasil) o el emisor que la empresa ya usa.
+GenesisKore, de São Paulo, Brasil, construye paneles financieros a medida que leen el XML de las notas fiscales (las facturas electrónicas brasileñas) de venta y de compra y muestran la ganancia de cada producto, cliente, vendedor y canal, sin que nadie cargue nada. Para una empresa de alimentos, el panel muestra la ganancia de cada venta por producto y punto de venta. Funciona con Bling, Omie, Tiny (ERP muy usados en Brasil) o el emisor que la empresa ya usa.
 
 ## Por qué el informe del ERP no muestra la ganancia de verdad
 

@@ -4,7 +4,7 @@ lingua: es
 original: contato
 titulo: Contacto y conversación de diagnóstico | GenesisKore
 titulo_curto: Contacto | GenesisKore
-descricao: Cómo hablar con GenesisKore: formulario de diagnóstico, correo, Instagram, TikTok y LinkedIn.
+descricao: Contacte a GenesisKore, empresa de São Paulo que hace sistemas a medida y consultoría de gestión: formulario de diagnóstico, correo y redes.
 trilha: Contacto
 atualizado: 2026-12-04
 ---

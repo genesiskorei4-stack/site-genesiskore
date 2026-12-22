@@ -8,12 +8,12 @@ trilha: Documento automático
 servico: Geração automática de certificado, laudo e recibo
 tipo_servico: Automação de documentos sob medida
 publico: Empresas de serviço e de varejo de alto valor que emitem um documento por atendimento
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Certificado, laudo e recibo gerados automaticamente, na hora em que o trabalho termina
 
-A GenesisKore constrói o sistema que monta o documento sozinho: quem fez o trabalho preenche os dados uma vez, e o certificado, o laudo ou o recibo sai pronto, com QR code para conferir, e chega ao cliente sem ninguém montar.
+A GenesisKore, de São Paulo, constrói o sistema que monta o documento sozinho: quem fez o trabalho preenche os dados uma vez, e o certificado, o laudo ou o recibo sai pronto, com QR code para conferir, e chega ao cliente sem ninguém montar.
 
 ## Para quem emite um documento por atendimento
 

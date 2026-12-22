@@ -9,7 +9,7 @@ tipo_pagina: Article
 servico: Sistema sob medida para distribuidora por cima do ERP
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras e atacadistas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # ERP sob medida para distribuidora: quando vale fazer um
@@ -59,7 +59,7 @@ Não costuma fazer. A nota e o fiscal ficam num ERP pronto, e a GenesisKore cons
 Sim. O sistema lê e escreve no ERP que você já usa, e a nota continua saindo de lá.
 
 ### O que muda no sistema da distribuidora com a reforma tributária?
-Em janeiro de 2027 a CBS entra no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). O ERP emite a nota com os campos novos, e o sistema lê esses campos para a conta da margem. A regra de cada produto é com o seu contador.
+Em 1º de março de 2027 a CBS entra no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). O começo seria em janeiro, e o [acordo homologado no STF em 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) adiou a cobrança por dois meses. O ERP emite a nota com os campos novos, e o sistema lê esses campos para a conta da margem. A regra de cada produto é com o seu contador.
 
 ### Quanto custa um ERP sob medida para distribuidora?
 O preço vem fechado, em três opções que mudam pelo tamanho do que vai ser feito, depois da conversa de diagnóstico, que não custa nada. O que pesa no preço está em [quanto custa um sistema sob medida](https://genesiskore.com/quanto-custa-um-sistema-sob-medida/).

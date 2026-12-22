@@ -37,13 +37,18 @@ CASES={'auth':('auth','AUTH','Sistema sob medida para autenticação de peças d
 DESCRICAO={'auth':'Como a AUTH, que autentica peças de luxo, ganhou 500% de capacidade de avaliação sem contratar: certificado automático e uma plataforma para equipe, loja e cliente.',
            'cca':'Como a Fazenda CCA trocou o bloquinho por um aplicativo só: pastos, lotes, entradas, saídas e o caixa, preenchidos pelo celular, direto do pasto.',
            'rastro':'Como a Rastro passou a controlar frota e pneus pelo celular: cada pneu com história, desgaste calculado na medição e relatório do que trocar todo mês.',
-           'gmf':'O sistema de pedidos que a GenesisKore construiu para a GMF Gráfica Rápida: cada pedido no seu passo, a arte com versão e aprovação, o link para o cliente acompanhar e o caixa dos próximos 30 dias.'}
+           'gmf':'O sistema de pedidos que a GenesisKore construiu para a GMF Gráfica Rápida: cada pedido no seu passo, a arte com aprovação e o link para o cliente acompanhar.'}
 # 25/11/2026 (lançamento de 05/01/2027): cada case aponta para a página de setor mais próxima, e a página de setor
 # aponta de volta para ele. Só texto que já está no case ou na página de setor, sem número novo.
 VOLTA_AO_SETOR={'auth':'A página de <a href="/sistema-para-varejo/">sistema para loja e varejo de alto valor</a> mostra o que a GenesisKore constrói para quem vende peça de valor e não pode errar com o cliente.',
                 'cca':'Empresa de outro setor, como o agro, começa pela página de <a href="/sistemas-sob-medida/">sistemas sob medida</a>, que mostra o caminho de qualquer operação.',
                 'rastro':'Quem entrega com caminhão próprio encontra na página de <a href="/sistema-para-distribuidora/">sistema para distribuidora e atacado</a> o pedido, a nota e o lucro de cada entrega.',
                 'gmf':'Quem produz sob pedido encontra na página de <a href="/sistema-para-industria/">sistema para indústria</a> o caminho do pedido à ordem de produção e ao custo de cada produto.'}
+# 22/12/2026: a imagem do case é a tela do sistema, e o vídeo da tela entra nos dados estruturados, com a data em que foi para a página.
+# A Fazenda CCA não tem tela publicada, então fica com a imagem da casa.
+TELA={'auth':('tela-auth-fila.webp','tela-auth.mp4','2026-11-13','A plataforma da AUTH em uso','Fila, checklist, certificado e conferência pelo celular, com dados de exemplo.'),
+      'rastro':('tela-rastro.webp','tela-rastro.mp4','2026-11-15','O aplicativo de pneus da Rastro em uso','O aplicativo de frota e pneus que a GenesisKore construiu para a Rastro, com dados de exemplo.'),
+      'gmf':('tela-gmf.webp','tela-gmf.mp4','2026-11-18','O sistema de pedidos da GMF Gráfica Rápida em uso','O sistema de pedidos que a GenesisKore construiu para a GMF Gráfica Rápida, com dados de exemplo.')}
 feitos=[]
 for cid,(slug,nome,tit) in CASES.items():
     art=re.search(r'<(?:article|section) class="case" id="case-%s".*?</(?:article|section)>'%cid,t,re.S).group(0)
@@ -61,13 +66,17 @@ for cid,(slug,nome,tit) in CASES.items():
     ld={"@context":"https://schema.org","@graph":[
       {"@type":["Organization","ProfessionalService"],"@id":"https://genesiskore.com/#organizacao","name":"GenesisKore","alternateName":"Genesis Kore","url":"https://genesiskore.com/","logo":"https://genesiskore.com/logo.png","foundingDate":"2025-08","email":"contato@genesiskore.com","address":{"@type":"PostalAddress","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"sameAs":["https://www.instagram.com/genesiskore/","https://www.tiktok.com/@genesiskore","https://www.linkedin.com/company/genesiskore","https://www.facebook.com/genesiskore"]},
       {"@type":"Article","@id":U+"#case","headline":h3,"description":f"{antes} {fez}","inLanguage":"pt-BR","url":U,"mainEntityOfPage":U,"articleSection":setor,
-       "image":"https://genesiskore.com/previa-link.png","datePublished":PUBLICADO_CASE.get(cid,"2026-11-10"),"dateModified":ATUALIZADO_CASE.get(cid,ATUALIZADO),
+       "image":"https://genesiskore.com/"+TELA.get(cid,('previa-link.png',))[0],"datePublished":PUBLICADO_CASE.get(cid,"2026-11-10"),"dateModified":ATUALIZADO_CASE.get(cid,ATUALIZADO),
        "author":{"@id":"https://genesiskore.com/#organizacao"},"publisher":{"@id":"https://genesiskore.com/#organizacao"},
        "about":[{"@type":"Thing","name":"sistema sob medida"},{"@type":"Thing","name":setor}]},
       {"@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"GenesisKore","item":"https://genesiskore.com/"},
         {"@type":"ListItem","position":2,"name":"Sistemas sob medida","item":"https://genesiskore.com/sistemas-sob-medida/"},
         {"@type":"ListItem","position":3,"name":nome,"item":U}]}]}
+    if cid in TELA:
+        img,mp4,dia,nome_video,sobre_video=TELA[cid]
+        ld['@graph'][1]['video']={"@type":"VideoObject","name":nome_video,"description":sobre_video,"thumbnailUrl":f"https://genesiskore.com/{img}",
+                                  "contentUrl":f"https://genesiskore.com/{mp4}","uploadDate":f"{dia}T12:00:00-03:00","inLanguage":"pt-BR"}
     outros=' · '.join(f'<a href="../{s}/">{n}</a>' for k,(s,n,_) in CASES.items() if k!=cid)
     lis='\n'.join(f'        <section class="produto">\n            <h3>{a}</h3>\n            <p>{b}</p>\n        </section>' for a,b in itens)
     insta='\n        <p class="suave"><a href="https://www.instagram.com/auth.br/" target="_blank" rel="noopener noreferrer">Ver a AUTH no Instagram</a></p>' if cid=='auth' else ''

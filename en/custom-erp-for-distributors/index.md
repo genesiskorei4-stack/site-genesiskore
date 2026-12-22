@@ -10,7 +10,7 @@ trilha: Custom ERP for distributors
 servico: Custom system for distributors on top of the ERP
 tipo_servico: Custom software development
 publico: Distributors and wholesalers with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Custom ERP for distributors: when it is worth building one
@@ -60,7 +60,7 @@ Not as a rule. Invoicing and tax stay in an off-the-shelf ERP, and GenesisKore b
 Yes. The system reads from and writes to the ERP you already use, and the invoice keeps coming out of it.
 
 ### What changes in a distributor's system with the Brazilian tax reform?
-In January 2027 the CBS (a new federal tax) replaces PIS and Cofins, two current federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). The ERP issues the invoice with the new fields, and the system reads those fields for the margin calculation. The rule for each product is a matter for your accountant.
+On March 1, 2027 the CBS (a new federal tax) replaces PIS and Cofins, two current federal taxes ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). It was due to start in January, and a [settlement approved at the Brazilian Supreme Court on December 21, 2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) pushed it back by two months. The ERP issues the invoice with the new fields, and the system reads those fields for the margin calculation. The rule for each product is a matter for your accountant.
 
 ### How much does a custom ERP for a distributor cost?
 The price is fixed, in three options that change with the size of what will be built, after the diagnostic conversation, which costs nothing. What weighs on the price is in [how much a custom system costs](/en/custom-system-cost/).

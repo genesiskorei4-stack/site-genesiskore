@@ -8,12 +8,12 @@ trilha: Lucro por produto
 servico: Painel de lucro por produto a partir das notas fiscais
 tipo_servico: Painel financeiro sob medida
 publico: Pequenas e médias empresas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Painel de lucro por produto, cliente e canal, lido das notas fiscais
 
-A GenesisKore constrói painéis financeiros sob medida que leem o XML das notas fiscais de venda e de compra e mostram o lucro de cada produto, cliente, vendedor e canal, sem ninguém digitar. Para uma empresa de alimentos, o painel mostra o lucro de cada venda por produto e ponto de venda. Funciona com o Bling, o Omie, o Tiny ou o emissor que a empresa já usa.
+A GenesisKore, de São Paulo, constrói painéis financeiros sob medida que leem o XML das notas fiscais de venda e de compra e mostram o lucro de cada produto, cliente, vendedor e canal, sem ninguém digitar. Para uma empresa de alimentos, o painel mostra o lucro de cada venda por produto e ponto de venda. Funciona com o Bling, o Omie, o Tiny ou o emissor que a empresa já usa.
 
 ## Por que o relatório do ERP não mostra o lucro de verdade
 

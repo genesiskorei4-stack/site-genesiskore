@@ -10,7 +10,7 @@ trilha: ERP a medida para distribuidoras
 servico: Sistema a medida para distribuidoras sobre el ERP
 tipo_servico: Desarrollo de software a medida
 publico: Distribuidoras y mayoristas que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # ERP a medida para distribuidoras: cuándo conviene hacer uno
@@ -60,7 +60,7 @@ No suele hacerlo. La nota fiscal y lo fiscal quedan en un ERP listo, y GenesisKo
 Sí. El sistema lee y escribe en el ERP que usted ya usa, y la nota fiscal sigue saliendo de ahí.
 
 ### ¿Qué cambia en el sistema de la distribuidora con la reforma tributaria?
-En enero de 2027 la CBS (el nuevo tributo federal brasileño sobre el consumo) entra en lugar del PIS y de la Cofins ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). El ERP emite la nota fiscal con los campos nuevos, y el sistema lee esos campos para la cuenta del margen. La regla de cada producto la define su contador.
+El 1 de marzo de 2027 la CBS (el nuevo tributo federal brasileño sobre el consumo) entra en lugar del PIS y de la Cofins ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). El inicio estaba previsto para enero, y el [acuerdo homologado en el Supremo Tribunal Federal el 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) lo postergó dos meses. El ERP emite la nota fiscal con los campos nuevos, y el sistema lee esos campos para la cuenta del margen. La regla de cada producto la define su contador.
 
 ### ¿Cuánto cuesta un ERP a medida para una distribuidora?
 El precio viene cerrado, en tres opciones que cambian según el tamaño de lo que se va a hacer, después de la conversación de diagnóstico, que no cuesta nada. Lo que pesa en el precio está en [cuánto cuesta un sistema a medida](/es/cuanto-cuesta-un-sistema-a-medida/).

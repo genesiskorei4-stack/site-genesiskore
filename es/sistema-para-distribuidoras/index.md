@@ -9,7 +9,7 @@ trilha: Sistema para distribuidoras
 servico: Sistema a medida para distribuidoras y mayoristas
 tipo_servico: Desarrollo de software a medida
 publico: Distribuidoras y mayoristas que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Cada pedido se vuelve factura y usted ve cuánto quedó
@@ -44,7 +44,7 @@ Si lo que traba es el stock en más de un depósito, con ubicaciones y preparaci
 
 ## Lo que cambia en 2027
 
-En enero de 2027 la CBS pasa a cobrarse en lugar del PIS y de la Cofins, tributos brasileños ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). Para quien calcula el margen por la factura, el costo de cada producto cambia de cuenta. Los sistemas que GenesisKore construye leen los campos del IBS y de la CBS de la factura desde el primer día. La regla tributaria de cada producto, confírmela con su contador: nosotros no emitimos dictamen tributario.
+El 1 de marzo de 2027 la CBS pasa a cobrarse en lugar del PIS y de la Cofins, tributos brasileños ([Ley Complementaria 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). El inicio estaba previsto para enero, y el [acuerdo homologado en el Supremo Tribunal Federal el 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) lo postergó dos meses. Para quien calcula el margen por la factura, el costo de cada producto cambia de cuenta. Los sistemas que GenesisKore construye leen los campos del IBS y de la CBS de la factura desde el primer día. La regla tributaria de cada producto, confírmela con su contador: nosotros no emitimos dictamen tributario.
 
 ## Por rubro
 

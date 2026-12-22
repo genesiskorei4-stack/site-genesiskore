@@ -7,7 +7,7 @@ titulo_curto: Management DRE for distributors | GenesisKore
 descricao: How to build a distributor's management DRE (income statement) in Brazil: the order of the lines, what gets left out of margin and a spreadsheet template.
 etiqueta: Financial management
 trilha: Management DRE for distributors
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Management DRE for distributors: how to build it and a template to download
@@ -43,7 +43,7 @@ With many products, doing this by hand every month gets heavy. At that point it 
 
 ## What changes in 2027
 
-In January 2027, CBS (the new Brazilian federal tax on goods and services) starts being charged in place of PIS and Cofins, two federal taxes on revenue ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). The sales tax line changes, and with it the margin of each product. To know how the rule applies to each product of your distributor, confirm with your accountant: this template is for management purposes and does not replace the tax calculation.
+On March 1, 2027, CBS (the new Brazilian federal tax on goods and services) starts being charged in place of PIS and Cofins, two federal taxes on revenue ([Complementary Law 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). It was due to start in January, and a [settlement approved at the Brazilian Supreme Court on December 21, 2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) pushed it back by two months. The sales tax line changes, and with it the margin of each product. To know how the rule applies to each product of your distributor, confirm with your accountant: this template is for management purposes and does not replace the tax calculation.
 
 ## How to use the template
 

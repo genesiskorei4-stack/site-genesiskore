@@ -8,12 +8,12 @@ trilha: Cobrança automática
 servico: Régua de cobrança automática com baixa
 tipo_servico: Automação de cobrança sob medida
 publico: Pequenas e médias empresas que vendem a prazo e faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-12-02
+atualizado: 2026-12-22
 ---
 
 # Cobrança automática de clientes, com aviso antes do vencimento e baixa quando paga
 
-A GenesisKore constrói a régua de cobrança da empresa: o cliente é avisado antes de vencer, lembrado depois, e o título é dado como pago quando o dinheiro entra. A equipe só entra no caso que pede conversa.
+A GenesisKore, de São Paulo, constrói a régua de cobrança da empresa: o cliente é avisado antes de vencer, lembrado depois, e o título é dado como pago quando o dinheiro entra. A equipe só entra no caso que pede conversa.
 
 ## Como a cobrança costuma andar hoje
 

@@ -10,12 +10,12 @@ trilha: Consultoría financiera
 servico: Consultoría financiera para pequeñas y medianas empresas
 tipo_servico: Consultoría de gestión financiera
 publico: Dueños de pequeñas y medianas empresas que facturan desde unos R$ 150 mil al mes
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Consultoría financiera para el dueño que vende bien y no sabe cuánto le queda
 
-La Consultoría de gestión de GenesisKore hace consultoría financiera para pequeñas y medianas empresas que facturan desde unos R$ 150 mil al mes (reales brasileños). Rehace el resultado de los últimos 12 meses en un DRE de gestión (el DRE es el estado de resultados brasileño), muestra dónde se escapa el margen por producto, cliente y canal, y proyecta la caja de los próximos meses. Trabaja junto con el contador, nunca en su lugar.
+La Consultoría de gestión de GenesisKore, de São Paulo, Brasil, hace consultoría financiera para pequeñas y medianas empresas que facturan desde unos R$ 150 mil al mes (reales brasileños). Rehace el resultado de los últimos 12 meses en un DRE de gestión (el DRE es el estado de resultados brasileño), muestra dónde se escapa el margen por producto, cliente y canal, y proyecta la caja de los próximos meses. Trabaja junto con el contador, nunca en su lugar.
 
 ## Lo que usted recibe
 

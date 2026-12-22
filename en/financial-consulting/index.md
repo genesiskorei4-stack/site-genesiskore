@@ -10,12 +10,12 @@ trilha: Financial consulting
 servico: Financial consulting for small and mid-sized companies
 tipo_servico: Financial management consulting
 publico: Owners of small and mid-sized companies with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Financial consulting for the owner who sells well and does not know how much is left
 
-GenesisKore Management Consulting does financial consulting for small and mid-sized companies with revenue from about R$ 150 thousand per month (Brazilian reais). It rebuilds the results of the last 12 months in a management DRE (the DRE is the Brazilian income statement), shows where margin leaks by product, customer and channel, and projects cash for the coming months. It works alongside the accountant, never in the accountant's place.
+GenesisKore Management Consulting, based in São Paulo, Brazil, does financial consulting for small and mid-sized companies with revenue from about R$ 150 thousand per month (Brazilian reais). It rebuilds the results of the last 12 months in a management DRE (the DRE is the Brazilian income statement), shows where margin leaks by product, customer and channel, and projects cash for the coming months. It works alongside the accountant, never in the accountant's place.
 
 ## What you get
 

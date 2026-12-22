@@ -10,12 +10,12 @@ trilha: Documento automático
 servico: Generación automática de certificado, informe técnico y recibo
 tipo_servico: Automatización de documentos a medida
 publico: Empresas de servicios y de comercio de alto valor que emiten un documento por atención
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Certificado, informe técnico y recibo generados automáticamente, en el momento en que el trabajo termina
 
-GenesisKore construye el sistema que arma el documento solo: quien hizo el trabajo completa los datos una vez, y el certificado, el informe técnico o el recibo sale listo, con código QR para verificarlo, y le llega al cliente sin que nadie lo arme.
+GenesisKore, de São Paulo, Brasil, construye el sistema que arma el documento solo: quien hizo el trabajo completa los datos una vez, y el certificado, el informe técnico o el recibo sale listo, con código QR para verificarlo, y le llega al cliente sin que nadie lo arme.
 
 ## Para quien emite un documento por atención
 

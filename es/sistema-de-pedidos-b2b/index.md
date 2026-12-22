@@ -10,12 +10,12 @@ trilha: Sistema de pedidos B2B
 servico: Sistema de pedidos B2B a medida
 tipo_servico: Desarrollo de software a medida
 publico: Distribuidoras, mayoristas y fabricantes que venden a comerciantes y revendedores
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Sistema de pedidos B2B para comerciantes, revendedores y representantes
 
-GenesisKore construye sistemas de pedidos B2B a medida. Cada comerciante o revendedor entra con su propio acceso, ve su lista de precios, hace el pedido, sigue cada etapa y descarga la nota fiscal (la factura electrónica brasileña) y el boleto (el comprobante de pago bancario brasileño) sin tener que preguntarle a nadie. El pedido cae en el ERP sin carga manual. En AUTH, en operación, las tiendas asociadas envían las piezas y siguen cada etapa, con plazo, por un portal así.
+GenesisKore, de São Paulo, Brasil, construye sistemas de pedidos B2B a medida. Cada comerciante o revendedor entra con su propio acceso, ve su lista de precios, hace el pedido, sigue cada etapa y descarga la nota fiscal (la factura electrónica brasileña) y el boleto (el comprobante de pago bancario brasileño) sin tener que preguntarle a nadie. El pedido cae en el ERP sin carga manual. En AUTH, en operación, las tiendas asociadas envían las piezas y siguen cada etapa, con plazo, por un portal así.
 
 ## Lo que tiene el portal
 

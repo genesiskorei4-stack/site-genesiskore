@@ -10,12 +10,12 @@ trilha: Profit per product
 servico: Profit per product dashboard built from invoices
 tipo_servico: Custom financial dashboard
 publico: Small and mid-sized companies with revenue from about R$ 150 thousand per month
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Dashboard of profit per product, customer and channel, read from the invoices
 
-GenesisKore builds custom financial dashboards that read the XML of sales and purchase notas fiscais (the Brazilian electronic invoices) and show the profit of each product, customer, salesperson and channel, with nobody typing anything. For a food company, the dashboard shows the profit of each sale by product and point of sale. It works with Bling, Omie, Tiny (ERPs widely used in Brazil) or the invoicing software the company already uses.
+GenesisKore, based in São Paulo, Brazil, builds custom financial dashboards that read the XML of sales and purchase notas fiscais (the Brazilian electronic invoices) and show the profit of each product, customer, salesperson and channel, with nobody typing anything. For a food company, the dashboard shows the profit of each sale by product and point of sale. It works with Bling, Omie, Tiny (ERPs widely used in Brazil) or the invoicing software the company already uses.
 
 ## Why the ERP report does not show the real profit
 

@@ -10,12 +10,12 @@ trilha: Client records and pieces
 servico: Client records and tracking of pieces out of the display case
 tipo_servico: Custom system for high-value retail
 publico: Jewelers, watch stores and luxury stores with more than one salesperson
-atualizado: 2026-12-04
+atualizado: 2026-12-22
 ---
 
 # Client records and tracking of pieces out of the display case, for jewelers and luxury stores
 
-GenesisKore builds the system that keeps two things that today live in the team's heads: what each client likes and has bought, and where each piece that left the store is.
+GenesisKore, based in São Paulo, Brazil, builds the system that keeps two things that today live in the team's heads: what each client likes and has bought, and where each piece that left the store is.
 
 ## What gets lost without it
 
