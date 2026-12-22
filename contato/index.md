@@ -14,6 +14,7 @@ O jeito mais rápido de falar com a gente é o formulário de diagnóstico. Leva
 - TikTok: [@genesiskore](https://www.tiktok.com/@genesiskore)
 - LinkedIn: [GenesisKore](https://www.linkedin.com/company/genesiskore)
 - Facebook: [GenesisKore](https://www.facebook.com/genesiskore)
+- X: [GenesisKore](https://x.com/genesiskore)
 
 ## Onde a gente está
 

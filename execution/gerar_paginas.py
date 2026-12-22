@@ -41,7 +41,7 @@ ORGANIZACAO = {
     'email': 'contato@genesiskore.com',
     'address': {'@type': 'PostalAddress', 'addressLocality': 'São Paulo', 'addressRegion': 'SP', 'addressCountry': 'BR'},
     'areaServed': {'@type': 'Country', 'name': 'Brasil'},
-    'sameAs': ['https://www.instagram.com/genesiskore/', 'https://www.tiktok.com/@genesiskore', 'https://www.linkedin.com/company/genesiskore', 'https://www.facebook.com/genesiskore'],
+    'sameAs': ['https://www.instagram.com/genesiskore/', 'https://www.tiktok.com/@genesiskore', 'https://www.linkedin.com/company/genesiskore', 'https://www.facebook.com/genesiskore', 'https://x.com/genesiskore'],
 }
 
 
@@ -94,7 +94,8 @@ REDES = [('mailto:contato@genesiskore.com', 'contato@genesiskore.com'),
          ('https://www.instagram.com/genesiskore/', 'Instagram @genesiskore'),
          ('https://www.tiktok.com/@genesiskore', 'TikTok @genesiskore'),
          ('https://www.linkedin.com/company/genesiskore', 'LinkedIn GenesisKore'),
-         ('https://www.facebook.com/genesiskore', 'Facebook GenesisKore')]
+         ('https://www.facebook.com/genesiskore', 'Facebook GenesisKore'),
+         ('https://x.com/genesiskore', 'X GenesisKore')]
 REL = ' rel="noopener"'
 COLUNAS = {
     'pt': [('Sistemas sob medida', [('/sistemas-sob-medida/', 'Como funciona'), ('/sistema-para-distribuidora/', 'Para distribuidora e atacado'),

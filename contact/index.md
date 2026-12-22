@@ -14,6 +14,7 @@ The fastest way to reach us is the diagnosis form. It takes two minutes: you tel
 - TikTok: [@genesiskore](https://www.tiktok.com/@genesiskore)
 - LinkedIn: [GenesisKore](https://www.linkedin.com/company/genesiskore)
 - Facebook: [GenesisKore](https://www.facebook.com/genesiskore)
+- X: [GenesisKore](https://x.com/genesiskore)
 
 ## Where we are
 

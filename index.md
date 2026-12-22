@@ -195,3 +195,4 @@ Mais em https://genesiskore.com/sobre/#socios
 - TikTok: https://www.tiktok.com/@genesiskore
 - LinkedIn: https://www.linkedin.com/company/genesiskore
 - Facebook: https://www.facebook.com/genesiskore
+- X: https://x.com/genesiskore
