@@ -8,7 +8,7 @@ trilha: Distribuidora de alimentos
 servico: Sistema sob medida para distribuidora de alimentos
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras de alimentos que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-10-30
+atualizado: 2026-12-22
 ---
 
 # Sistema para distribuidora de alimentos, com o lucro de cada venda
@@ -45,7 +45,7 @@ Se a distribuidora vende poucos produtos, para poucos clientes, e o relatório d
 
 ## O que muda em 2027
 
-Em janeiro de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), e a conta do custo de cada produto muda. O sistema lê os campos do IBS e da CBS da nota desde o primeiro dia. A regra de cada produto, confirme com o seu contador.
+Em 1º de março de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)), e a conta do custo de cada produto muda. O começo seria em janeiro, e o [acordo homologado no STF em 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) adiou a cobrança por dois meses. O sistema lê os campos do IBS e da CBS da nota desde o primeiro dia. A regra de cada produto, confirme com o seu contador.
 
 ## Perguntas
 

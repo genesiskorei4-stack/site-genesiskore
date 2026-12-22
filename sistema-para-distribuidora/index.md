@@ -8,7 +8,7 @@ trilha: Sistema para distribuidora
 servico: Sistema sob medida para distribuidora e atacado
 tipo_servico: Desenvolvimento de software sob medida
 publico: Distribuidoras e atacadistas que faturam a partir de uns R$ 150 mil por mês
-atualizado: 2026-11-13
+atualizado: 2026-12-22
 ---
 
 # Sistema para distribuidora e atacado, feito do jeito da sua operação
@@ -40,7 +40,7 @@ Se o que trava é estoque em mais de um galpão, com endereçamento e separaçã
 
 ## O que muda em 2027
 
-Em janeiro de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). Para quem calcula margem pela nota, o custo de cada produto muda de conta. Os sistemas que a GenesisKore constrói leem os campos do IBS e da CBS da nota desde o primeiro dia. A regra tributária de cada produto, confirme com o seu contador: a gente não dá parecer tributário.
+Em 1º de março de 2027 a CBS passa a ser cobrada no lugar do PIS e da Cofins ([Lei Complementar 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm)). O começo seria em janeiro, e o [acordo homologado no STF em 21/12/2026](https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses) adiou a cobrança por dois meses. Para quem calcula margem pela nota, o custo de cada produto muda de conta. Os sistemas que a GenesisKore constrói leem os campos do IBS e da CBS da nota desde o primeiro dia. A regra tributária de cada produto, confirme com o seu contador: a gente não dá parecer tributário.
 
 ## Por ramo
 
